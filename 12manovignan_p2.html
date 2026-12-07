@@ -1,0 +1,2757 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ધોરણ 12 : મનોવિજ્ઞાન (ગુજરાતી માધ્યમ) | ઉચ્ચ સ્તરીય MCQ પ્રશ્નબેંક — ભાગ-2 (57 પ્રશ્નો)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%);
+            --header-gradient: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #0284c7 100%);
+            --card-gradient: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 50%, #fdf2f8 100%);
+            --bg-color: #f1f5f9;
+            --container-bg: #ffffff;
+            --text-color: #0f172a;
+            --heading-color: #1e3a8a;
+            --subheading-color: #64748b;
+            --border-color: #cbd5e1;
+            --card-border: #e2e8f0;
+            --option-bg: #f8fafc;
+            --option-hover: #ede9fe;
+            --option-border: #cbd5e1;
+            --badge-bg: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            --correct-bg: #ecfdf5;
+            --correct-border: #34d399;
+            --correct-text: #065f46;
+            --wrong-bg: #fff1f2;
+            --wrong-border: #fb7185;
+            --wrong-text: #9f1239;
+            --exp-box-bg: #f8fafc;
+            --input-bg: #ffffff;
+            --shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.12), 0 8px 10px -6px rgba(30, 58, 138, 0.08);
+            
+            /* Status Colors */
+            --color-answered: #10b981;
+            --color-flagged: #f59e0b;
+            --color-unanswered: #94a3b8;
+            --color-current: #2563eb;
+        }
+
+        body.dark-mode {
+            --primary-gradient: linear-gradient(135deg, #3b82f6 0%, #6366f1 50%, #ec4899 100%);
+            --header-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%);
+            --card-gradient: linear-gradient(135deg, #1e1b4b 0%, #1e293b 50%, #0f172a 100%);
+            --bg-color: #030712;
+            --container-bg: #0b1329;
+            --text-color: #f8fafc;
+            --heading-color: #93c5fd;
+            --subheading-color: #94a3b8;
+            --border-color: #334155;
+            --card-border: #1e293b;
+            --option-bg: #1e293b;
+            --option-hover: #2e1065;
+            --option-border: #475569;
+            --badge-bg: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            --correct-bg: #064e3b;
+            --correct-border: #059669;
+            --correct-text: #a7f3d0;
+            --wrong-bg: #881337;
+            --wrong-border: #e11d48;
+            --wrong-text: #fecdd3;
+            --exp-box-bg: #0f172a;
+            --input-bg: #1e293b;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body { 
+            font-family: 'Noto Sans Gujarati', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+            padding: 14px; 
+            display: flex; 
+            justify-content: center; 
+            transition: all 0.3s ease;
+            min-height: 100vh;
+        }
+
+        .container { 
+            background-color: var(--container-bg); 
+            max-width: 1000px; 
+            width: 100%; 
+            border-radius: 18px; 
+            box-shadow: var(--shadow); 
+            padding: 24px; 
+            position: relative;
+            border: 1.5px solid var(--border-color);
+            transition: all 0.3s ease;
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 6px; }
+            .container { padding: 14px; border-radius: 12px; }
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--border-color);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag-pill {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 6px 14px;
+            font-size: 12px;
+            font-weight: 800;
+            border-radius: 30px;
+            letter-spacing: 0.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .theme-toggle-btn {
+            background: var(--option-bg);
+            color: var(--text-color);
+            border: 1.5px solid var(--border-color);
+            padding: 6px 14px;
+            font-size: 13px;
+            font-weight: 700;
+            border-radius: 20px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s;
+        }
+        .theme-toggle-btn:hover {
+            transform: scale(1.04);
+            border-color: #3b82f6;
+        }
+
+        .banner-title {
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 900;
+            margin: 5px 0 8px 0;
+            line-height: 1.3;
+        }
+
+        .banner-sub {
+            color: var(--subheading-color);
+            text-align: center;
+            font-size: 13.5px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        /* Login Screen */
+        #loginScreen {
+            max-width: 480px;
+            margin: 15px auto;
+            background: var(--card-gradient);
+            padding: 24px;
+            border-radius: 16px;
+            border: 1.5px solid var(--border-color);
+        }
+        .form-group { margin-bottom: 16px; }
+        label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 13.5px; color: var(--heading-color); }
+        input[type="text"], input[type="tel"], input[type="email"] { 
+            width: 100%; 
+            padding: 11px 14px; 
+            border: 1.5px solid var(--border-color); 
+            border-radius: 8px; 
+            font-size: 14.5px; 
+            background-color: var(--input-bg);
+            color: var(--text-color);
+            transition: border-color 0.2s;
+            font-family: inherit;
+        }
+        input:focus { outline: none; border-color: #2563eb; }
+
+        .btn-gradient { 
+            background: var(--primary-gradient); 
+            color: white; 
+            border: none; 
+            padding: 12px 18px; 
+            font-size: 15px; 
+            font-weight: 800; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            width: 100%; 
+            transition: all 0.25s; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+            font-family: inherit;
+        }
+        .btn-gradient:hover { opacity: 0.95; transform: translateY(-1.5px); }
+        .btn-gradient:disabled { background: #94a3b8; cursor: not-allowed; transform: none; box-shadow: none; }
+
+        .otp-box { 
+            background: var(--container-bg); 
+            border: 2px dashed #3b82f6; 
+            padding: 16px; 
+            border-radius: 10px; 
+            margin-top: 16px; 
+            display: none; 
+            text-align: center;
+        }
+
+        /* Test Main Layout: Single column (Questions on Top, Palette at Bottom) */
+        .quiz-layout {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .quiz-main-card {
+            background: var(--container-bg);
+            border: 1.5px solid var(--border-color);
+            border-radius: 14px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 420px;
+            justify-content: space-between;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .quiz-header { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            border-bottom: 1.5px solid var(--border-color); 
+            padding-bottom: 12px; 
+            margin-bottom: 18px; 
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .timer-badge { 
+            font-size: 15px; 
+            font-weight: 800; 
+            color: #ef4444; 
+            background: #fee2e2;
+            padding: 6px 14px;
+            border-radius: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        body.dark-mode .timer-badge { background: #450a0a; color: #fca5a5; }
+
+        .unit-badge { 
+            display: inline-block; 
+            background: var(--badge-bg); 
+            color: white; 
+            padding: 5px 12px; 
+            border-radius: 20px; 
+            font-size: 12px; 
+            font-weight: 700; 
+            margin-bottom: 14px; 
+        }
+
+        .question-text {
+            font-size: 18px;
+            line-height: 1.65;
+            margin-bottom: 22px;
+            font-weight: 700;
+            color: var(--text-color);
+            white-space: pre-wrap;
+            tab-size: 4;
+        }
+
+        .option-label { 
+            display: flex;
+            align-items: center;
+            background: var(--option-bg); 
+            padding: 14px 18px; 
+            margin-bottom: 12px; 
+            border-radius: 10px; 
+            cursor: pointer; 
+            line-height: 1.5; 
+            border: 1.5px solid var(--option-border); 
+            transition: all 0.2s;
+            font-size: 15.5px;
+        }
+        .option-label:hover { 
+            background: var(--option-hover); 
+            border-color: #3b82f6;
+            transform: translateX(4px);
+        }
+        .option-label input[type="radio"] {
+            margin-right: 14px;
+            transform: scale(1.25);
+            accent-color: #2563eb;
+            cursor: pointer;
+        }
+
+        .quiz-actions-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1.5px solid var(--border-color);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .nav-buttons-group {
+            display: flex;
+            gap: 10px;
+        }
+        .btn-prev, .btn-next, .btn-flag {
+            padding: 10px 18px;
+            font-size: 14.5px;
+            font-weight: 700;
+            border-radius: 8px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: inherit;
+        }
+        .btn-prev { background: #64748b; color: white; }
+        .btn-prev:hover { background: #475569; }
+        .btn-next { background: var(--primary-gradient); color: white; }
+        .btn-next:hover { opacity: 0.95; }
+
+        .btn-flag {
+            background: #fef3c7;
+            color: #b45309;
+            border: 1.5px solid #f59e0b;
+        }
+        body.dark-mode .btn-flag {
+            background: #451a03;
+            color: #fde68a;
+            border-color: #d97706;
+        }
+        .btn-flag.active-flag {
+            background: #f59e0b;
+            color: white;
+            border-color: #b45309;
+        }
+
+        /* Question Palette at the Bottom */
+        .palette-bottom-card {
+            background: var(--card-gradient);
+            border: 1.5px solid var(--border-color);
+            border-radius: 14px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .palette-title {
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--heading-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .legend-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-size: 12px;
+            font-weight: 700;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed var(--border-color);
+        }
+        .legend-item { display: flex; align-items: center; gap: 6px; }
+        .legend-dot { width: 11px; height: 11px; border-radius: 50%; }
+
+        /* Multi-column grid for 100 questions */
+        .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+            gap: 8px;
+            max-height: 250px;
+            overflow-y: auto;
+            padding: 6px 4px;
+        }
+        .q-pill {
+            padding: 8px 0;
+            border-radius: 7px;
+            font-size: 12.5px;
+            font-weight: 800;
+            text-align: center;
+            cursor: pointer;
+            border: 1.5px solid var(--border-color);
+            background: var(--container-bg);
+            color: var(--text-color);
+            transition: all 0.15s ease;
+            position: relative;
+        }
+        .q-pill:hover { transform: scale(1.08); z-index: 2; }
+        .q-pill.status-current {
+            border-color: #2563eb !important;
+            box-shadow: 0 0 0 2.5px #2563eb;
+            font-weight: 900;
+        }
+        .q-pill.status-answered {
+            background: #10b981 !important;
+            color: white !important;
+            border-color: #059669 !important;
+        }
+        .q-pill.status-flagged {
+            background: #f59e0b !important;
+            color: white !important;
+            border-color: #d97706 !important;
+        }
+        .q-pill.status-flagged::after {
+            content: '🚩';
+            position: absolute;
+            top: -6px;
+            right: -3px;
+            font-size: 9px;
+        }
+
+        /* Result Screen Styles */
+        .result-summary-card {
+            background: var(--card-gradient);
+            border: 2px solid var(--border-color);
+            padding: 20px;
+            border-radius: 14px;
+            margin-bottom: 20px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        .score-pill {
+            display: inline-block;
+            font-size: 32px;
+            font-weight: 900;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 6px 0;
+        }
+
+        .res-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-top: 14px;
+        }
+        @media (max-width: 600px) {
+            .res-stats-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        .res-stat-box {
+            padding: 8px;
+            border-radius: 8px;
+            font-weight: 700;
+            color: white;
+            font-size: 12px;
+        }
+
+        /* Result Tabs Navigation */
+        .result-tabs-nav {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .res-tab-btn {
+            padding: 9px 16px;
+            font-size: 13.5px;
+            font-weight: 800;
+            border-radius: 8px;
+            cursor: pointer;
+            border: 1.5px solid var(--border-color);
+            background: var(--option-bg);
+            color: var(--text-color);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+        .res-tab-btn:hover { border-color: #2563eb; }
+        .res-tab-btn.active-tab {
+            background: var(--primary-gradient);
+            color: white;
+            border-color: transparent;
+        }
+
+        /* Review Item Style */
+        .review-item {
+            padding: 16px;
+            border-radius: 10px;
+            margin-bottom: 14px;
+            border: 1.5px solid var(--card-border);
+            transition: all 0.2s;
+            background: var(--container-bg);
+        }
+        .review-item.is-correct {
+            background-color: var(--correct-bg);
+            border-color: var(--correct-border);
+            color: var(--correct-text);
+        }
+        .review-item.is-wrong {
+            background-color: var(--wrong-bg);
+            border-color: var(--wrong-border);
+            color: var(--wrong-text);
+        }
+
+        .exp-box {
+            background: var(--exp-box-bg);
+            color: var(--text-color);
+            padding: 10px 12px;
+            border-radius: 6px;
+            margin-top: 8px;
+            font-size: 13.5px;
+            line-height: 1.5;
+            border-left: 4px solid #2563eb;
+        }
+
+        .blank-q-card {
+            background: var(--container-bg);
+            border: 1.5px solid var(--border-color);
+            border-radius: 8px;
+            padding: 14px;
+            margin-bottom: 12px;
+        }
+
+        .msg-box {
+            display: none;
+            padding: 10px 14px;
+            border-radius: 8px;
+            margin: 10px 0;
+            font-size: 13.5px;
+            font-weight: 700;
+            text-align: center;
+        }
+        .msg-error { background-color: #fee2e2; color: #991b1b; border: 1px solid #f87171; }
+        .msg-info { background-color: #dcfce7; color: #166534; border: 1px solid #4ade80; }
+
+        /* Setup Screen Styles */
+        #setupScreen {
+            max-width: 520px;
+            margin: 15px auto;
+            background: var(--card-gradient);
+            padding: 24px;
+            border-radius: 16px;
+            border: 1.5px solid var(--border-color);
+            text-align: center;
+        }
+        .progress-info-box {
+            background: var(--container-bg);
+            padding: 16px;
+            border-radius: 12px;
+            border: 1.5px solid var(--border-color);
+            margin-bottom: 18px;
+            font-size: 14.5px;
+            line-height: 1.7;
+        }
+        .progress-bar-wrap {
+            width: 100%;
+            height: 10px;
+            background: var(--border-color);
+            border-radius: 99px;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+        .progress-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #10b981, #2563eb);
+            border-radius: 99px;
+            transition: width 0.4s ease;
+        }
+        input[type="number"] {
+            width: 100%;
+            padding: 12px 14px;
+            border: 2px solid #2563eb;
+            border-radius: 8px;
+            font-size: 20px;
+            font-weight: 800;
+            text-align: center;
+            background-color: var(--input-bg);
+            color: var(--text-color);
+            font-family: inherit;
+        }
+        .quick-btns-wrap {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+        .quick-btn {
+            padding: 6px 13px;
+            border-radius: 8px;
+            border: 1.5px solid #3b82f6;
+            background: var(--container-bg);
+            color: var(--heading-color);
+            font-weight: 700;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+        .quick-btn:hover {
+            background: #2563eb;
+            color: #ffffff;
+        }
+        .btn-logout {
+            margin-top: 14px;
+            background: transparent;
+            border: none;
+            color: #ef4444;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 13px;
+            font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn-logout:hover { text-decoration: underline; }
+        .cumulative-banner {
+            margin-top: 16px;
+            padding: 14px;
+            border-radius: 10px;
+            background: var(--container-bg);
+            border: 1.5px dashed #2563eb;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Quiz Active Focus / Lock Mode */
+        body.quiz-locked {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+        .kbd-hint-bar {
+            margin-top: 12px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            background: var(--option-bg);
+            border: 1px dashed var(--border-color);
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--subheading-color);
+            text-align: center;
+        }
+        .practice-mode-banner {
+            display: none;
+            background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);
+            color: #ffffff;
+            padding: 10px 14px;
+            border-radius: 10px;
+            margin-bottom: 14px;
+            font-size: 13.5px;
+            font-weight: 800;
+            text-align: center;
+        }
+        .draft-resume-box {
+            display: none;
+            background: #fffbeb;
+            border: 2px solid #f59e0b;
+            color: #92400e;
+            padding: 16px;
+            border-radius: 12px;
+            margin-bottom: 18px;
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        body.dark-mode .draft-resume-box {
+            background: #451a03;
+            border-color: #d97706;
+            color: #fde68a;
+        }
+        .unit-report-card {
+            margin-top: 16px;
+            padding: 16px;
+            border-radius: 12px;
+            background: var(--container-bg);
+            border: 1.5px solid var(--border-color);
+            text-align: left;
+        }
+        .unit-report-title {
+            font-size: 15px;
+            font-weight: 900;
+            color: var(--heading-color);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .unit-row {
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed var(--border-color);
+        }
+        .unit-row:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .unit-row-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        .unit-status-pill {
+            font-size: 11.5px;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 12px;
+            color: #ffffff;
+        }
+        .unit-bar-bg {
+            width: 100%;
+            height: 8px;
+            background: var(--border-color);
+            border-radius: 99px;
+            overflow: hidden;
+        }
+        .unit-bar-fill {
+            height: 100%;
+            border-radius: 99px;
+            transition: width 0.4s ease;
+        }
+        .retry-wrong-banner {
+            background: var(--card-gradient);
+            border: 1.5px solid #ef4444;
+            padding: 14px;
+            border-radius: 12px;
+            margin-bottom: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        html, body {
+            overscroll-behavior-y: contain;
+        }
+        .btn-fullscreen {
+            background: var(--option-bg);
+            color: var(--heading-color);
+            border: 1.5px solid var(--border-color);
+            padding: 5px 12px;
+            font-size: 12.5px;
+            font-weight: 700;
+            border-radius: 20px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-family: inherit;
+        }
+        .btn-fullscreen:hover { border-color: #2563eb; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- હેડર અને થીમ ટોગલ -->
+    <header class="header-top">
+        <span class="tag-pill"><i class="fa-solid fa-graduation-cap"></i> ધોરણ 12 : મનોવિજ્ઞાન (ગુજરાતી માધ્યમ) | ઉચ્ચ સ્તરીય MCQ પ્રશ્નબેંક — ભાગ-2 (57 પ્રશ્નો)</span>
+        <div style="display: flex; gap: 8px; align-items: center;">
+            <button id="themeToggleBtn" class="theme-toggle-btn" onclick="toggleDarkMode()">
+                <i class="fa-solid fa-moon"></i> ડાર્ક મોડ
+            </button>
+            <button class="theme-toggle-btn" onclick="logoutStudent()" style="color: #ef4444; border-color: #fca5a5;">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </button>
+        </div>
+    </header>
+
+    <!-- નોટિસ બોક્સ -->
+    <div id="noticeMsg" class="msg-box"></div>
+
+    <!-- ૧. પ્રવેશ અને OTP સ્ક્રીન -->
+    <section id="loginScreen">
+        <div style="text-align: center; margin-bottom: 18px;">
+            <div style="font-size: 32px; color: #2563eb; margin-bottom: 4px;"><i class="fa-solid fa-book-open-reader"></i></div>
+            <h1 class="banner-title" style="font-size: 20px;">ધોરણ 12 : મનોવિજ્ઞાન (ગુજરાતી માધ્યમ) | ઉચ્ચ સ્તરીય MCQ પ્રશ્નબેંક — ભાગ-2 (57 પ્રશ્નો)</h1>
+            <p class="banner-sub" style="margin-bottom: 10px;">કુલ 57 પ્રશ્નો | બહુવિકલ્પીય પ્રશ્નબેંક (જવાબ અને સમજૂતી સહિત)</p>
+        </div>
+
+        <div class="form-group">
+            <label for="name">👤 પૂરું નામ:</label>
+            <input type="text" id="name" placeholder="તમારું પૂરું નામ દાખલ કરો">
+        </div>
+        <div class="form-group">
+            <label for="phone">📱 મોબાઇલ નંબર:</label>
+            <input type="tel" id="phone" placeholder="૧૦ અંકનો સાચો મોબાઇલ નંબર" maxlength="10">
+        </div>
+        <div class="form-group">
+            <label for="email">📧 ઇમેઇલ આઇડી:</label>
+            <input type="email" id="email" placeholder="તમારું સાચું ઈમેઈલ આઈડી લખો">
+        </div>
+
+        <button id="getOtpBtn" class="btn-gradient" onclick="requestOTP()">
+            <i class="fa-solid fa-paper-plane"></i> OTP મેળવો અને આગળ વધો
+        </button>
+
+        <div id="otpContainer" class="otp-box">
+            <p style="margin: 0 0 10px 0; color: var(--heading-color); font-weight: 700; font-size: 13px;">
+                📩 આપના ઈમેઈલ પર ૪ અંકનો સુરક્ષિત OTP મોકલવામાં આવ્યો છે:
+            </p>
+            <div class="form-group" style="max-width: 200px; margin: 0 auto 12px auto;">
+                <input type="text" id="otpInput" placeholder="૪ અંક OTP" maxlength="4" style="text-align: center; font-size: 20px; letter-spacing: 5px; font-weight: 800;">
+            </div>
+            <button id="verifyBtn" class="btn-gradient" onclick="verifyAndStart()" style="background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+                <i class="fa-solid fa-unlock-keyhole"></i> OTP ચકાસો અને આગળ વધો
+            </button>
+        </div>
+    </section>
+
+    <!-- ૧.૫ પ્રશ્ન સંખ્યા પસંદગી સ્ક્રીન (એક જ વાર OTP પછી સીધું અહીં ખુલશે) -->
+    <section id="setupScreen" style="display: none;">
+        <div style="font-size: 32px; color: #10b981; margin-bottom: 6px;">
+            <i class="fa-solid fa-circle-user"></i>
+        </div>
+        <h2 style="color: var(--heading-color); font-size: 20px; font-weight: 900; margin-bottom: 4px;">
+            સ્વાગત છે, <span id="setupStudentName"></span>!
+        </h2>
+        <p style="font-size: 12.5px; color: var(--subheading-color); margin-bottom: 14px;" id="setupStudentEmail"></p>
+
+        <div id="draftResumeBox" class="draft-resume-box">
+            <div id="draftResumeText" style="font-weight: 800; margin-bottom: 10px;"></div>
+            <div style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
+                <button type="button" class="btn-gradient" onclick="resumeSavedDraft()" style="width: auto; padding: 9px 16px; font-size: 13.5px; background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);">
+                    <i class="fa-solid fa-play"></i> અટકેલો ટેસ્ટ ફરી શરૂ કરો
+                </button>
+                <button type="button" class="btn-prev" onclick="discardSavedDraft()" style="padding: 9px 14px; font-size: 13px;">
+                    <i class="fa-solid fa-trash"></i> ડ્રાફ્ટ કાઢી નાખો
+                </button>
+            </div>
+        </div>
+
+        <div id="progressInfoBox" class="progress-info-box">
+            <i class="fa-solid fa-spinner fa-spin"></i> તમારી અગાઉની પ્રગતિ તપાસાઈ રહી છે...
+        </div>
+
+        <div id="questionSelectBox" class="form-group" style="text-align: left;">
+            <label for="qCountInput" style="text-align: center; font-size: 14.5px;">
+                📝 અત્યારે તમે કેટલા પ્રશ્નોનો ટેસ્ટ આપવા માંગો છો?
+            </label>
+            <input type="number" id="qCountInput" min="1" max="100" value="25">
+            <div id="quickBtns" class="quick-btns-wrap"></div>
+        </div>
+
+        <button id="startCustomQuizBtn" class="btn-gradient" onclick="startCustomQuiz()" disabled>
+            <i class="fa-solid fa-play"></i> પસંદ કરેલ પ્રશ્નોનો ટેસ્ટ શરૂ કરો
+        </button>
+
+        <button class="btn-logout" onclick="logoutStudent()">
+            <i class="fa-solid fa-right-from-bracket"></i> બીજા વિદ્યાર્થી તરીકે લૉગિન કરો (Logout)
+        </button>
+    </section>
+
+    <!-- ૨. મોક ટેસ્ટ સ્ક્રીન (ઉપર પ્રશ્ન અને વિકલ્પ, નીચે પેલેટ) -->
+    <section id="quizScreen" style="display: none;">
+        <div id="practiceModeBanner" class="practice-mode-banner">
+            🛠️ પ્રેક્ટિસ મોડ (માત્ર ખોટા પડેલા પ્રશ્નો) — આનું પરિણામ Google Sheet માં સેવ નહીં થાય
+        </div>
+        <div class="quiz-layout">
+            <!-- Top Section: Main Question Card -->
+            <div class="quiz-main-card">
+                <div>
+                    <div class="quiz-header">
+                        <div>
+                            <span id="qProgress" style="font-weight: 800; font-size: 16px; color: var(--heading-color);">પ્રશ્ન ૧ / ૧૦૦</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                            <button type="button" id="fsToggleBtn" class="btn-fullscreen" onclick="toggleFullscreenMode()" title="ફુલ-સ્ક્રીન ચાલુ/બંધ કરો">
+                                <i class="fa-solid fa-expand"></i> ફુલ-સ્ક્રીન
+                            </button>
+                            <div class="timer-badge">
+                                <i class="fa-regular fa-clock"></i> <span id="timerDisplay">૦૦:૦૦</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="question-box">
+                        <div id="unitBadge" class="unit-badge"></div>
+                        <div id="questionText" class="question-text"></div>
+                        <div id="optionsContainer"></div>
+                    </div>
+                </div>
+
+                <div class="quiz-actions-bar">
+                    <button id="flagBtn" class="btn-flag" onclick="toggleFlagCurrentQuestion()">
+                        <i class="fa-regular fa-bookmark"></i> Flag (રિવ્યુ માટે)
+                    </button>
+                    <div class="nav-buttons-group">
+                        <button id="prevBtn" class="btn-prev" onclick="prevQuestion()"><i class="fa-solid fa-arrow-left"></i> પાછળ</button>
+                        <button id="nextBtn" class="btn-next" onclick="nextQuestion()">આગળ <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="kbd-hint-bar">
+                    🔒 કીબોર્ડ લૉક મોડ ચાલુ — વિકલ્પ: <strong>A-D</strong> અથવા <strong>1-4</strong> &nbsp;|&nbsp; આગળ: <strong>→ / Enter</strong> &nbsp;|&nbsp; પાછળ: <strong>←</strong> &nbsp;|&nbsp; Flag: <strong>F</strong> (અન્ય Keys બંધ છે)
+                </div>
+            </div>
+
+            <!-- Bottom Section: Question Palette, Status Legend & Submit Button -->
+            <div class="palette-bottom-card">
+                <div class="palette-title">
+                    <span><i class="fa-solid fa-table-cells"></i> <span id="paletteTitleText">પ્રશ્ન પેલેટ</span></span>
+                    <span id="answeredCountBadge" style="font-size: 12px; background: #10b981; color: white; padding: 4px 10px; border-radius: 12px;">0 / 100 પૂર્ણ</span>
+                </div>
+
+                <div class="legend-grid">
+                    <div class="legend-item"><div class="legend-dot" style="background:#10b981;"></div> જવાબ આપેલ</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#f59e0b;"></div> Flag / રિવ્યુ</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#94a3b8;"></div> બાકી પ્રશ્ન</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#2563eb;"></div> ચાલુ પ્રશ્ન</div>
+                </div>
+
+                <div class="palette-grid" id="questionGridContainer"></div>
+
+                <div style="text-align: right; margin-top: 6px;">
+                    <button class="btn-gradient" onclick="confirmSubmitQuiz()" style="max-width: 280px; margin-left: auto; background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%); padding: 11px 18px; font-size: 14.5px;">
+                        <i class="fa-solid fa-circle-check"></i> કસોટી સબમિટ કરો
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ૩. પરિણામ સ્ક્રીન (Multi-Tab Review System) -->
+    <section id="resultScreen" style="display: none;">
+        <div class="result-summary-card">
+            <h2 style="color: var(--heading-color); font-size: 20px; font-weight: 900; margin-bottom: 6px;">
+                🎉 કસોટી મૂલ્યાંકન અહેવાલ
+            </h2>
+            <p style="margin: 3px 0; font-size: 14px;"><strong>પરીક્ષાર્થી:</strong> <span id="resName"></span> | <strong>સંપર્ક:</strong> <span id="resPhone"></span></p>
+            <p style="margin: 3px 0; font-size: 13px; color: var(--subheading-color);"><strong>વિષય:</strong> ધોરણ 12 : મનોવિજ્ઞાન (પ્રકરણ 2, 3, 4 અને 6) (ભાગ-2) | 57 પ્રશ્નો</p>
+            
+            <div class="score-pill" id="resScore">0 / 100</div>
+            <div style="font-size: 17px; font-weight: 800; color: #10b981;" id="resPercent">0%</div>
+
+            <div class="res-stats-grid">
+                <div class="res-stat-box" style="background:#10b981;">
+                    <div>સાચા ઉત્તર</div>
+                    <div style="font-size: 18px; font-weight: 900;" id="resCorrectCount">0</div>
+                </div>
+                <div class="res-stat-box" style="background:#ef4444;">
+                    <div>ખોટા ઉત્તર</div>
+                    <div style="font-size: 18px; font-weight: 900;" id="resWrongCount">0</div>
+                </div>
+                <div class="res-stat-box" style="background:#f59e0b;">
+                    <div>રિવ્યુ/Flagged</div>
+                    <div style="font-size: 18px; font-weight: 900;" id="resFlagCount">0</div>
+                </div>
+                <div class="res-stat-box" style="background:#2563eb;">
+                    <div>લીધેલો સમય</div>
+                    <div style="font-size: 15px; font-weight: 900; margin-top: 2px;" id="resTime">00:00</div>
+                </div>
+            </div>
+
+            <div id="cumulativeStatusBox" class="cumulative-banner">
+                <i class="fa-solid fa-spinner fa-spin"></i> Google Sheet માં પરિણામ સેવ થઈ રહ્યું છે...
+            </div>
+
+            <div id="unitReportCard" class="unit-report-card" style="display: none;">
+                <div class="unit-report-title"><i class="fa-solid fa-chart-column"></i> એકમ-વાર પ્રદર્શન વિશ્લેષણ (Unit-wise Report)</div>
+                <div id="unitReportList"></div>
+            </div>
+
+            <div style="margin-top: 14px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+                <button id="continueNextPhaseBtn" class="btn-gradient" onclick="goBackToSetup()" style="max-width: 300px; background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+                    <i class="fa-solid fa-forward"></i> આગળના બાકી પ્રશ્નોનો ટેસ્ટ આપો
+                </button>
+            </div>
+        </div>
+
+        <!-- ૩ અલગ ટેબ (વિભાગો) -->
+        <div class="result-tabs-nav">
+            <button class="res-tab-btn active-tab" id="tabBtnWrong" onclick="switchResultTab('wrong')">
+                <i class="fa-solid fa-triangle-exclamation" style="color: #ef4444;"></i> ❌ માત્ર ખોટા પડેલા પ્રશ્નો
+            </button>
+            <button class="res-tab-btn" id="tabBtnAnswers" onclick="switchResultTab('answers')">
+                <i class="fa-solid fa-square-check" style="color: #10b981;"></i> 📋 ઉત્તરવહી & સમજૂતી
+            </button>
+            <button class="res-tab-btn" id="tabBtnBlank" onclick="switchResultTab('blank')">
+                <i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> 📝 મૂળ પ્રશ્નપત્ર (પ્રેક્ટિસ)
+            </button>
+        </div>
+
+        <!-- ટેબ ૧: માત્ર ખોટા પડેલા પ્રશ્નો -->
+        <div id="tabContentWrong">
+            <div id="wrongQuestionsList"></div>
+        </div>
+
+        <!-- ટેબ ૨: આપેલા જવાબો સાથેનું પ્રશ્નપત્ર -->
+        <div id="tabContentAnswers" style="display: none;">
+            <div id="allAnswersList"></div>
+        </div>
+
+        <!-- ટેબ ૩: મૂળ પ્રશ્નપત્ર (Blank Question Paper) -->
+        <div id="tabContentBlank" style="display: none;">
+            <div id="blankQuestionsList"></div>
+        </div>
+    </section>
+</div>
+
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz-khogtnFjvjzRuv_ieBYJfx0TAxluM9OfoXlf72h9Yce14rdQu9_Xbmx3fnprk5Q30g/exec";
+
+// ૧૦૦ પ્રશ્નોનો ડેટાસેટ (ડી.એલ.એડ્. દ્વિતીય વર્ષ — કોર્સ : 2 (બ) વૈવિધ્ય, જાતિ અને સમાવેશી શિક્ષણ)
+const questions = [
+  {
+    "q": "પ્રશ્ન 59: ઈ.સ. 1943માં કયા મનોવૈજ્ઞાનિકે 'જૂથ ચર્ચા' દ્વારા રૂઢિચુસ્ત કુટુંબની કોલેજની યુવતીઓનાં મનોવલણોમાં પરિવર્તન લાવવાના પ્રયોગોમાં સફળતા મેળવી હતી?",
+    "options": [
+      "ઓમ્બર્ન",
+      "ન્યુકોમ્બ",
+      "નોર્મન સિલ્વર",
+      "હાર્ડિંગ"
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 49)",
+    "exp": "ઈ.સ. 1943માં ન્યુકોમ્બે જૂથ ચર્ચાની પદ્ધતિ દ્વારા રૂઢિચુસ્ત કુટુંબની કોલેજની યુવતીઓનાં વલણોમાં પરિવર્તન લાવવાના પ્રયોગોમાં સફળતા મેળવી હતી."
+  },
+  {
+    "q": "પ્રશ્ન 60: મનોવલણ પરિવર્તનની રીતોના સંદર્ભમાં નીચેનામાંથી કઈ જોડ અયોગ્ય છે?",
+    "options": [
+      "પ્રચાર – “સંતતિ એ સંપત્તિ” ના સ્થાને “અમે બે અમારા બે” સૂત્રનો ઉપયોગ",
+      "કાયદા – 2016ના સુપ્રીમ કોર્ટના ચુકાદા દ્વારા ધાર્મિક સ્થળોમાં સ્ત્રીઓને પ્રવેશની મંજૂરી",
+      "શિક્ષણ – ખેડૂતો દ્વારા જમીનનું ટેસ્ટિંગ કરાવી નવા પાકો તરફ વિધાયક વલણ વિકસાવવું",
+      "જૂથ ચર્ચા – 100-200 વર્ષ પહેલાં ભારતમાં 90% લોકો ખેતી પર નભતા હતા તેનો અભ્યાસ"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 49-50)",
+    "exp": "100-200 વર્ષ પહેલાં ભારતમાં 90% લોકો ખેતી પર નભતા હતા તે સંદર્ભ 'પ્રચાર' (વસ્તી નિયંત્રણનાં સૂત્રો) સાથે જોડાયેલો છે, જૂથ ચર્ચા સાથે નહીં."
+  },
+  {
+    "q": "પ્રશ્ન 61: મનોવલણ પરિવર્તનમાં અવરોધક બનતાં પરિબળોમાં નીચેનામાંથી કયા એક પરિબળનો સમાવેશ થતો નથી?",
+    "options": [
+      "મનોવલણની પ્રબળતા અને જટિલતા",
+      "મનોવલણની અગત્યતા",
+      "મનોવલણમાં આંતરસંબંધ અને ઉપયોગિતા",
+      "મનોવલણની અસ્થાયિતા"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 50)",
+    "exp": "મનોવલણ પરિવર્તનમાં અવરોધક બનતાં પાંચ પરિબળો છે: (1) પ્રબળતા, (2) જટિલતા, (3) અગત્યતા, (4) આંતરસંબંધ અને (5) ઉપયોગિતા. અસ્થાયિતાનો તેમાં સમાવેશ થતો નથી."
+  },
+  {
+    "q": "પ્રશ્ન 62: કોઈ યુવક કે યુવતી પોતાની જ જ્ઞાતિ, ધર્મ અને સમાન સંસ્કૃતિ ધરાવતી વ્યક્તિના પ્રેમમાં હોય, ત્યારે તેમને પ્રેમલગ્ન વિરુદ્ધ સમજાવવામાં સફળતા મળતી નથી; કારણ કે લગ્ન પ્રત્યેનાં વલણો જ્ઞાતિ, ધર્મ અને સંસ્કૃતિ પ્રત્યેનાં વલણો સાથે જોડાયેલાં હોય છે. આ મનોવલણ પરિવર્તનનો કયો અવરોધ દર્શાવે છે?",
+    "options": [
+      "મનોવલણની ઉપયોગિતા",
+      "મનોવલણમાં આંતરસંબંધ",
+      "મનોવલણની અગત્યતા",
+      "મનોવલણની પ્રબળતા"
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 51)",
+    "exp": "જ્યારે કેટલાંક મનોવલણો સ્વતંત્ર હોવાને બદલે એકબીજા સાથે આંતરસંબંધિત હોય, ત્યારે તે એકબીજાને દૃઢ કરે છે અને પરિવર્તનમાં અવરોધ ઊભો કરે છે."
+  },
+  {
+    "q": "પ્રશ્ન 63: જ્યારે કોઈ ધર્મગુરુ કે રાજકીય પક્ષ વિશે ઘણી સત્ય માહિતી તેમના વિરુદ્ધમાં જાહેર થાય, છતાં તેમના પ્રત્યેનું વિધાયક વલણ પદ, પ્રતિષ્ઠા કે મોભો અપાવતું હોવાથી વ્યક્તિ તે વલણ બદલવા તૈયાર ન થાય, ત્યારે કયું અવરોધક પરિબળ કામ કરે છે?",
+    "options": [
+      "મનોવલણની ઉપયોગિતા",
+      "મનોવલણની જટિલતા",
+      "મનોવલણની પ્રબળતા",
+      "મનોવલણમાં આંતરસંબંધ"
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 51)",
+    "exp": "જ્યારે કોઈ વલણ વ્યક્તિ માટે ખૂબ ઉપયોગી અને કારગત હોય (પદ, પ્રતિષ્ઠા, મોભો અપાવતું હોય), ત્યારે 'મનોવલણની ઉપયોગિતા' પરિવર્તનમાં અવરોધક બને છે."
+  },
+  {
+    "q": "પ્રશ્ન 64: 'પૂર્વગ્રહ (Prejudice)' શબ્દની વ્યુત્પત્તિ અને અર્થ અંગે નીચેનામાંથી કયો વિકલ્પ સાચો છે?",
+    "options": [
+      "ગ્રીક ભાષાના 'Praejudicium' પરથી, જેનો અર્થ 'ખોટો નિર્ણય' થાય છે.",
+      "લેટિન ભાષાના 'Praejudicium' પરથી, જેમાં 'Prae' એટલે પહેલાં અને 'Judicium' એટલે નિર્ણય ('પહેલાંથી લીધેલો નિર્ણય').",
+      "ફ્રેંચ ભાષાના 'Prejudice' પરથી, જેનો અર્થ 'આવેગાત્મક વિરોધ' થાય છે.",
+      "લેટિન ભાષાના 'Prejudica' પરથી, જેનો અર્થ 'સામાજિક ભેદભાવ' થાય છે."
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 51)",
+    "exp": "અંગ્રેજી શબ્દ 'Prejudice' લેટિન ભાષાના 'Praejudicium' પરથી બનેલો છે, જેમાં 'prae' નો અર્થ 'પહેલાં' અને 'Judicium' નો અર્થ 'નિર્ણય' થાય છે."
+  },
+  {
+    "q": "પ્રશ્ન 65: “પૂર્વગ્રહ એટલે ઉતાવળિયો અને પૂરતી તપાસ વગર સ્વીકારવામાં આવેલો અભિપ્રાય કે નિર્ણય.” – આ વ્યાખ્યા કોણે આપી છે?",
+    "options": [
+      "ન્યુકોમ્બ",
+      "બી. કુપ્પુસ્વામી",
+      "ઓમ્બર્ન",
+      "ઓલપોર્ટ"
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 51)",
+    "exp": "ઓમ્બર્ને પૂર્વગ્રહને ઉતાવળિયા અને પૂરતી તપાસ વગર સ્વીકારવામાં આવેલા અભિપ્રાય કે નિર્ણય તરીકે વ્યાખ્યાયિત કર્યો છે."
+  },
+  {
+    "q": "પ્રશ્ન 66: પૂર્વગ્રહના સ્વરૂપમાં 'યૌક્તિકીકરણ' (Rationalization) ની ભૂમિકા શું છે?",
+    "options": [
+      "વ્યક્તિ પોતાના પૂર્વગ્રહયુક્ત વર્તનને સ્વીકારીને તેની માફી માંગે છે.",
+      "વ્યક્તિ પોતાના પૂર્વગ્રહયુક્ત વર્તન માટે સાચાં કારણોને બદલે લોકોને ગળે ઊતરે તેવાં સારાં કારણો રજૂ કરે છે.",
+      "વ્યક્તિ પૂર્વગ્રહને બૌદ્ધિક તપાસ અને પુરાવાઓ દ્વારા દૂર કરે છે.",
+      "વ્યક્તિ પોતાના પૂર્વગ્રહોને સમગ્ર જૂથમાં ફેલાવે છે."
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 52)",
+    "exp": "યૌક્તિકીકરણ એ એવી બચાવપ્રયુક્તિ છે કે જેમાં વ્યક્તિ પોતાના વર્તન માટે સાચાંને બદલે સારાં કારણો રજૂ કરવા પ્રેરાય છે, કારણ કે પૂર્વગ્રહનાં સાચાં કારણો વ્યક્તિ પાસે હોતાં નથી."
+  },
+  {
+    "q": "પ્રશ્ન 67: “અવકાશમાં ઉપગ્રહો છોડનાર માનવી પોતાના મનમાં રહેલા પૂર્વગ્રહોને છોડી શક્તો નથી.” – આ વિધાન અને પૂર્વગ્રહના સ્વરૂપ અંગે નીચેનાં બે વિધાનો તપાસો:\nવિધાન 1: નિષેધક વલણો ખૂબ લાંબો સમય ટકે ત્યારે તે પૂર્વગ્રહોમાં પરિવર્તિત થાય છે.\nવિધાન 2: પૂર્વગ્રહોમાંથી સંપૂર્ણ મુક્તિ મેળવી શકાય છે, પરંતુ તેને ઓછા કરી શકાતા નથી.",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને વિધાન 2 બંને સાચાં છે.",
+      "વિધાન 1 અને વિધાન 2 બંને ખોટાં છે."
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 51, 53)",
+    "exp": "વિધાન 1 સાચું છે. વિધાન 2 ખોટું છે કારણ કે પાઠ્યપુસ્તક મુજબ 'પૂર્વગ્રહોમાંથી સંપૂર્ણ મુક્તિ મેળવી શકાય નહીં, પરંતુ તેને આગળ વધતાં રોકી શકાય કે ઓછા કરી શકાય છે.'"
+  },
+  {
+    "q": "પ્રશ્ન 68: પૂર્વગ્રહ ઘટાડવામાં શિક્ષણના મહત્ત્વ અંગે સંશોધનો અને તેના સંશોધકોની કઈ જોડ સાચી છે?\n1. સ્ટેમ્બર – અશિક્ષિતો પરંપરાગત માન્યતાને વળગી રહે છે, માટે પરિવર્તન લાવવા શિક્ષણ જરૂરી છે.\n2. હાર્ડિંગ અને તેના સાથીઓ – પરિવર્તન લાવવા માટે શિક્ષણ સાથે સંદેશો આપનાર વ્યક્તિ અને જૂથની વિશ્વાસપાત્રતા વધુ અસરકારક નીવડે છે.",
+    "options": [
+      "માત્ર 1 સાચી છે.",
+      "માત્ર 2 સાચી છે.",
+      "1 અને 2 બંને સાચી છે.",
+      "1 અને 2 બંને ખોટી છે."
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 53)",
+    "exp": "સ્ટેમ્બરના સંશોધનો શિક્ષણની જરૂરિયાત પર ભાર મૂકે છે, જ્યારે હાર્ડિંગ અને તેના સાથીઓના અભ્યાસો શિક્ષણ સાથે સંદેશો આપનારની વિશ્વાસપાત્રતાની અસરકારકતા દર્શાવે છે."
+  },
+  {
+    "q": "પ્રશ્ન 69: પૂર્વગ્રહ ઘટાડવાની રીતોમાં 'બોધાત્મક હસ્તક્ષેપ' (Cognitive Intervention) અંગે નીચેનામાંથી કયું ઉદાહરણ પાઠ્યપુસ્તકમાં આપવામાં આવ્યું છે?",
+    "options": [
+      "આંતરજ્ઞાતીય લગ્નોનો સ્વીકાર વધવો",
+      "સમૂહલગ્નોના પ્રયાસથી ખર્ચાળ લગ્નોમાં ઘટાડો અને ગામડાનાં બાળકો શાળામાં વોટરબેગ લઈ જતાં થયાં",
+      "'બેટી બચાવો, બેટી પઢાવો' કાર્યક્રમનું પ્રસારણ",
+      "જાતિ પરીક્ષણને કાનૂની ગુનો જાહેર કરવો"
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 54)",
+    "exp": "બોધાત્મક હસ્તક્ષેપ હેઠળ સમૂહલગ્નો દ્વારા ખર્ચાળ લગ્નોમાં ઘટાડો અને સ્વાસ્થ્ય સભાનતાની ચર્ચાઓ-જાહેરાતોથી ગામડાનાં બાળકોમાં શાળાએ વોટરબેગ લઈ જવાની આદતનાં ઉદાહરણો આપવામાં આવ્યાં છે."
+  },
+  {
+    "q": "પ્રશ્ન 70: માનવવર્તનનાં મુખ્ય ત્રણ સ્વરૂપો કયાં છે, જેનો ઉલ્લેખ 'બોધાત્મક હસ્તક્ષેપ'ના સંદર્ભમાં કરવામાં આવ્યો છે?",
+    "options": [
+      "સાહજિક, શિક્ષિત અને અનુકરણાત્મક",
+      "ચેતન, અર્ધચેતન અને અચેતન",
+      "બોધાત્મક, ભાવાત્મક અને ક્રિયાત્મક",
+      "વિધાયક, નિષેધક અને તટસ્થ"
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 54)",
+    "exp": "માનવવર્તનનાં મુખ્યત્વે ત્રણ સ્વરૂપો જોવા મળે છે – બોધાત્મક, ભાવાત્મક અને ક્રિયાત્મક."
+  },
+  {
+    "q": "પ્રશ્ન 71: પૂર્વગ્રહ ઘટાડવા માટે 'કાયદા દ્વારા' લેવાયેલાં પગલાંઓમાં નીચેનામાંથી કોનો સમાવેશ થાય છે?\n1. સ્ત્રીભ્રૂણ હત્યા રોકવા જાતિ પરીક્ષણને કાનૂની ગુનો ગણવો\n2. સ્ત્રીને સક્ષમ અને પગભર બનાવવા માટે \"સમાન વારસાઈ ધારો\"\n3. કાર્યસ્થળે સલામતી માટે જાતીય સતામણી સામેનું કાનૂની રક્ષણ",
+    "options": [
+      "માત્ર 1 અને 2",
+      "માત્ર 2 અને 3",
+      "માત્ર 1 અને 3",
+      "1, 2 અને 3 તમામ"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 54)",
+    "exp": "જાતિ પરીક્ષણ પર પ્રતિબંધ, સમાન વારસાઈ ધારો અને જાતીય સતામણી સામેનું કાનૂની રક્ષણ – આ ત્રણેય કાયદાકીય પગલાં પૂર્વગ્રહ ઘટાડવાની રીત તરીકે દર્શાવવામાં આવ્યાં છે."
+  },
+  {
+    "q": "પ્રશ્ન 72: પૂર્વગ્રહ ઘટાડવાની રીતો અને તેના મુખ્ય ઉદ્દેશ્યનાં યોગ્ય જોડકાં જોડો:\nવિભાગ-અ (રીત)  |  વિભાગ-બ (મુખ્ય બાબત/ઉદાહરણ)\n1. સામાજિકરણ — (p) શંકાના સ્થાને શ્રદ્ધા અને ભયને બદલે વિશ્વાસયુક્ત સંબંધો વધારવા\n2. આંતર-જૂથ સંપર્ક — (q) આંતરજ્ઞાતીય લગ્ન સ્વીકારવાનું વલણ વધવું\n3. પુનઃ વર્ગીકરણ — (r) “દીકરી બે ઘર તારે”, “દીકરી દેવો ભવ” જેવાં વિધાનો\n4. વિધાયક વલણો વિકસાવવા — (s) સ્વ-જૂથ અને પર-જૂથ ભાવનામાંથી જન્મતા વૈમનસ્યને દૂર કરવું",
+    "options": [
+      "1-(q), 2-(p), 3-(s), 4-(r)",
+      "1-(p), 2-(q), 3-(s), 4-(r)",
+      "1-(q), 2-(s), 3-(p), 4-(r)",
+      "1-(q), 2-(p), 3-(r), 4-(s)"
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 53-54)",
+    "exp": "સામાજિકરણથી આંતરજ્ઞાતીય લગ્નોનો સ્વીકાર, આંતર-જૂથ સંપર્કથી શ્રદ્ધા-વિશ્વાસ, પુનઃ વર્ગીકરણથી સ્વ-જૂથ અને પર-જૂથના ભેદભાવમાં ઘટાડો અને વિધાયક વલણો વિકસાવવાથી દીકરીઓ પ્રત્યેના પૂર્વગ્રહોમાં ઘટાડો થાય છે."
+  },
+  {
+    "q": "પ્રશ્ન 73: મનોવલણ ઘડતરમાં 'ઉદાહરણરૂપ (આદર્શ કે નમૂનારૂપ) વર્તન' ના ઉદાહરણ તરીકે પાઠ્યપુસ્તકમાં કઈ વ્યક્તિઓનો ઉલ્લેખ કરવામાં આવ્યો છે?",
+    "options": [
+      "ગાંધીજી, સ્વામી વિવેકાનંદ, ડૉ. અબ્દુલ કલામ, કલ્પના ચાવલા",
+      "જયપ્રકાશ નારાયણ, અમિતાભ બચ્ચન, ડૉ. આંબેડકર, ઈન્દિરા ગાંધી",
+      "માત્ર (A)",
+      "(A) અને (B) બંને"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 47)",
+    "exp": "પાઠ્યપુસ્તકમાં આદર્શ/નમૂનારૂપ વ્યક્તિઓ તરીકે ગાંધીજી, જયપ્રકાશ નારાયણ, સ્વામી વિવેકાનંદ, ડૉ. અબ્દુલ કલામ, અમિતાભ બચ્ચન, ડૉ. આંબેડકર, ઈન્દિરા ગાંધી અને કલ્પના ચાવલાનો ઉલ્લેખ કરવામાં આવ્યો છે."
+  },
+  {
+    "q": "પ્રશ્ન 74: 'પૂર્વગ્રહ વિષચક્ર જન્માવે છે' – આ વિધાનનો સાચો અર્થ શું થાય?",
+    "options": [
+      "પૂર્વગ્રહ ધરાવતી વ્યક્તિ હંમેશા બીમાર રહે છે.",
+      "પૂર્વગ્રહ આવેગાત્મક નિષેધક લાગણી અને આક્રમકતા સાથે સંકળાયેલા હોવાથી એક પક્ષનો અન્યાય સામા પક્ષમાં વધુ તીવ્ર આક્રમક પ્રતિક્રિયા જન્માવે છે.",
+      "પૂર્વગ્રહ એક પેઢીમાંથી બીજી પેઢીમાં વારસાગત રીતે જ આવે છે.",
+      "પૂર્વગ્રહ માત્ર બૌદ્ધિક સ્તરે જ અસર કરે છે, વર્તન પર નહીં."
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 52)",
+    "exp": "પૂર્વગ્રહને કારણે એક પક્ષ તરફથી કરવામાં આવતો અન્યાય કે આક્રમણ સામા પક્ષને વધુ તીવ્ર આક્રમક પ્રતિક્રિયા જન્માવવા પ્રેરે છે, જેનાથી રમખાણો અને ભારેલા અગ્નિ જેવી સ્થિતિ (વિષચક્ર) સર્જાય છે."
+  },
+  {
+    "q": "પ્રશ્ન 75: સ્વાધ્યાય અને વિષયવસ્તુ મુજબ, માનવીનાં વિચાર, વાણી, વર્તન, રીતભાત અને જીવનશૈલી પર સૌથી વધુ અસર કરતું પરિબળ કયું છે?",
+    "options": [
+      "આનુવંશિકતા",
+      "સમૂહ માધ્યમો",
+      "સરકાર",
+      "કાયદો"
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 4 - મનોવલણ અને પૂર્વગ્રહ (પાના નં.: 55)",
+    "exp": "સ્વાધ્યાય (વિભાગ-A, પ્રશ્ન 1) મુજબ આધુનિક સમયમાં સમૂહ માધ્યમો માનવીનાં વિચાર, વાણી, વર્તન, રીતભાત અને જીવનશૈલી પર સૌથી વધુ અસર કરતું પરિબળ છે."
+  },
+  {
+    "q": "પ્રશ્ન 76: 'સાધારણ (Normal)' અને 'અસાધારણ (Abnormal)' શબ્દોની વ્યુત્પત્તિ અને અર્થ અંગે નીચેનામાંથી કયું વિધાન અસત્ય છે?",
+    "options": [
+      "'Normal' શબ્દ લેટિન ભાષાના 'Norma' શબ્દ પરથી બનેલો છે, જેનો અર્થ 'સુથારની માપપટ્ટી' થાય છે.",
+      "'Abnormal' શબ્દમાં 'AB' નો અર્થ 'નાથી દૂર (away from)' અને 'Normal' નો અર્થ 'સાધારણ' થાય છે.",
+      "સાધારણતા અને અસાધારણતાનાં ધોરણો ઉંમર, જાતિ કે સંસ્કૃતિથી સંપૂર્ણપણે સ્વતંત્ર હોય છે.",
+      "સામાજિક ધોરણો અને અપેક્ષાઓથી વિપરીત તથા કુસમાયોજિત વર્તનને અસાધારણ વર્તન કહેવાય છે."
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 75)",
+    "exp": "સાધારણતા અને અસાધારણતા સાથે ઉંમર, જાતિ, સંસ્કૃતિ વગેરે પરિબળો ગાઢ રીતે સંકળાયેલાં છે; તેથી જ નાના બાળકની પેન્સિલ ખોવાતાં રડવું એ સાધારણ છે, પણ પચ્ચીસ વર્ષની વ્યક્તિ આવું વર્તન કરે તો તે અસાધારણ ગણાય છે."
+  },
+  {
+    "q": "પ્રશ્ન 77: અસાધારણ વર્તનની વ્યાખ્યાઓ અને તેના પ્રણેતાઓના યોગ્ય જોડકાં જોડો:\nવિભાગ-અ (મનોવૈજ્ઞાનિક)  |  વિભાગ-બ (વ્યાખ્યાનો મુખ્ય સાર)\n1. વોરેન — (p) નૈતિક મૂલ્યોનું ધોરણ નીચું હોય તેવું વર્તન અસાધારણ છે.\n2. જેમ્સ પેજ — (q) સામાન્ય, પર્યાપ્ત કે નમૂના સ્વરૂપથી એટલી હદે ભિન્ન કે જેને સામાન્ય વર્તનના પ્રતિનિધિ તરીકે ન દર્શાવી શકાય.\n3. જે.સી. કોલમેન — (r) ખામીભર્યું, અણધાર્યું, અતાર્કિક, વિધ્વંસક અને હાનિકારક વર્તન, જે વ્યક્તિ પોતે અને બીજાને મુશ્કેલીમાં મૂકે છે.",
+    "options": [
+      "1-(q), 2-(r), 3-(p)",
+      "1-(r), 2-(q), 3-(p)",
+      "1-(q), 2-(p), 3-(r)",
+      "1-(p), 2-(r), 3-(q)"
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 75)",
+    "exp": "વોરેને અસાધારણ વર્તનને નમૂના સ્વરૂપથી ભિન્ન, જેમ્સ પેજે ખામીભર્યું-વિધ્વંસક અને હાનિકારક, જ્યારે જે.સી. કોલમેને નીચા નૈતિક મૂલ્યો ધરાવતા વર્તન તરીકે વ્યાખ્યાયિત કર્યું છે."
+  },
+  {
+    "q": "પ્રશ્ન 78: આંતરરાષ્ટ્રીય ક્ષેત્રે માનસિક રોગોના વર્ગીકરણ સાથે સંકળાયેલી સંસ્થાઓ અને વર્ગીકરણો અંગે નીચેનાં બે વિધાનો તપાસો:\nવિધાન 1: WHO (વિશ્વ આરોગ્ય સંસ્થા) દ્વારા પ્રકાશિત વર્ગીકરણને ICD (International Classification of Disease) કહેવામાં આવે છે, જેમાં ઈ.સ. 1948માં પ્રકાશિત ICD-6 માં સૌપ્રથમવાર શારીરિક રોગોની સાથે માનસિક રોગોનું ઔપચારિક વર્ગીકરણ કરવામાં આવ્યું.\nવિધાન 2: APA (અમેરિકન સાયકીઆટ્રીક એસોસિએશન) દ્વારા પ્રકાશિત વર્ગીકરણને DSM (Diagnostic and Statistical Manual of Mental Disorders) કહેવામાં આવે છે.",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને વિધાન 2 બંને સાચાં છે.",
+      "વિધાન 1 અને વિધાન 2 બંને ખોટાં છે."
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 76)",
+    "exp": "આંતરરાષ્ટ્રીય સ્તરે WHO દ્વારા ICD (1948માં ICD-6 થી માનસિક રોગોનો સમાવેશ) અને APA દ્વારા DSM પ્રકાશિત કરવામાં આવે છે."
+  },
+  {
+    "q": "પ્રશ્ન 79: APA દ્વારા પ્રકાશિત DSM નાં વિવિધ સંસ્કરણો અને તેના પ્રકાશન વર્ષ અંગે નીચેનામાંથી કઈ જોડ ખોટી છે?",
+    "options": [
+      "DSM-I : 1952",
+      "DSM-III : 1980",
+      "DSM-IV-TR : 2000",
+      "DSM-V : 2010"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 76)",
+    "exp": "DSM નાં પ્રકાશન વર્ષો મુજબ DSM-I (1952), DSM-II (1968), DSM-III (1980), DSM-III-R (1987), DSM-IV (1994), DSM-IV-TR (2000) અને DSM-V નું પ્રકાશન વર્ષ '2013' છે (2010 નહીં)."
+  },
+  {
+    "q": "પ્રશ્ન 80: DSM-V ના વર્ગીકરણમાં 'ચેતાતંતુનાં વિકાસ સાથે સંબંધિત વિકૃતિઓ (Neurodevelopment Disorders)' માં નીચેનામાંથી કોનો સમાવેશ થાય છે?\n1. આત્મરતિ (ઓટિઝમ) ની વિકૃતિ\n2. ધ્યાન કેન્દ્રીકરણની અક્ષમતા, અતિ ક્રિયાશીલતાની વિકૃતિ (ADHD)\n3. બૌદ્ધિક અક્ષમતાઓ અને સંદેશાવ્યવહારની વિકૃતિ\n4. શીખવાની (શિક્ષણની) વિશિષ્ટ વિકૃતિ",
+    "options": [
+      "માત્ર 1 અને 2",
+      "માત્ર 1, 2 અને 4",
+      "માત્ર 2, 3 અને 4",
+      "1, 2, 3 અને 4 તમામ"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 76)",
+    "exp": "DSM-V માં ચેતાતંતુના વિકાસ સાથે સંબંધિત વિકૃતિઓમાં બૌદ્ધિક અક્ષમતા, સંદેશાવ્યવહાર, આત્મરતિ (ઓટિઝમ), ADHD, શીખવાની વિશિષ્ટ વિકૃતિ અને કાર્યાત્મક વિકૃતિઓનો સમાવેશ થાય છે."
+  },
+  {
+    "q": "પ્રશ્ન 81: અસાધારણ વર્તનના 'જૈવીય પ્રતિમાન (Biological Model)' અંગે નીચેનામાંથી કયું વિધાન અયોગ્ય છે?",
+    "options": [
+      "આ પ્રતિમાનને 'મેડિકલ પ્રતિમાન' અથવા 'રોગ પ્રતિમાન' તરીકે પણ ઓળખવામાં આવે છે.",
+      "આ પ્રતિમાન કેન્દ્રિય ચેતાતંત્ર (મગજ અને કરોડરજ્જુ), વારસો, મસ્તિષ્ક વિકાર અને જૈવ રાસાયણિક અસમતુલાને જવાબદાર માને છે.",
+      "જ્યારે ચેતાપ્રવાહ એક ચેતાકોષમાંથી બીજા ચેતાકોષમાં વહન થવાને બદલે તે જ ચેતાકોષમાં પાછો ફરે તેને 'Reuptake' પ્રક્રિયા કહે છે.",
+      "આ પ્રતિમાન અનુસાર 'Reuptake' પ્રક્રિયાથી વ્યક્તિનું વર્તન વધુ સાધારણ અને સંતુલિત બને છે."
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 78, 84)",
+    "exp": "'Reuptake' પ્રક્રિયાને પરિણામે અસાધારણ વર્તન (ખાસ કરીને ખિન્નતા જેવી મનોવિકૃતિ) ઉત્પન્ન થતું જોવા મળે છે, સાધારણ વર્તન નહીં."
+  },
+  {
+    "q": "પ્રશ્ન 82: અસાધારણ વર્તનમાં વારસાની ભૂમિકા અંગેના સંશોધનો અને સંશોધકોના યોગ્ય જોડકાં જોડો:\nવિભાગ-અ (સંશોધક)  |  વિભાગ-બ (સંશોધનનું તારણ)\n1. નીલ અને ઓલ્ટામાન્નસ (1980) — (p) ખિન્નતા (ડિપ્રેશન) માં વારસાના ઘટકનું મહત્ત્વ સાબિત કર્યું.\n2. પેકેલ (1982) — (q) સ્કિઝોફ્રેનિયા (છિન્ન મનોવિકૃતિ) એ વારસાગત જોવા મળતી વર્તન વિકૃતિ છે.\n3. કોલમેન — (r) એકદળ જોડિયાં બાળકોમાં એકને ઉન્મત્ત ખિન્ન મનોવિકૃતિ હોય તો બીજાને થવાની સંભાવના 95.7% છે.",
+    "options": [
+      "1-(p), 2-(q), 3-(r)",
+      "1-(q), 2-(p), 3-(r)",
+      "1-(q), 2-(r), 3-(p)",
+      "1-(r), 2-(p), 3-(q)"
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 78)",
+    "exp": "નીલ અને ઓલ્ટામાન્નસે (1980) સ્કિઝોફ્રેનિયા પર, પેકેલે (1982) ખિન્નતા પર અને કોલમેને લોહીની સગાઈ તથા એકદળ જોડિયાં બાળકોમાં ઉન્મત્ત ખિન્ન મનોવિકૃતિ (95.7% સંભાવના) પર અભ્યાસ કર્યો હતો."
+  },
+  {
+    "q": "પ્રશ્ન 83: જૈવીય પ્રતિમાનમાં અંતઃસ્ત્રાવો અને ચયાપચયની ખામીને કારણે થતી મનોદુર્બળતાઓ અંગે કયો વિકલ્પ સાચો છે?",
+    "options": [
+      "થાયરોક્સિનની ઊણપ – ક્રેટિનિઝમ; મગજની ચયાપચયની પ્રક્રિયામાં અવરોધ – ફેનિલપ્યુરિવિક ઓલિગ્રોફેનિયા",
+      "થાયરોક્સિનની ઊણપ – ફેનિલપ્યુરિવિક ઓલિગ્રોફેનિયા; એડ્રિનલ ગ્રંથિની ઊણપ – ક્રેટિનિઝમ",
+      "જનીન તત્ત્વની જોડ નં. 12, 16 અને 20 – અંતઃસ્ત્રાવ ગ્રંથિઓ પર અસર",
+      "અલઝાઈમરનો રોગ – માત્ર ઉત્સેચકોની ખામીને કારણે"
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 78)",
+    "exp": "કંઠગ્રંથિના થાયરોક્સિનની ઊણપથી 'ક્રેટિનિઝમ' અને મગજમાં ચાલતી ચયાપચયની પ્રક્રિયામાં અવરોધ આવતાં આંચકી તથા 'ફેનિલપ્યુરિવિક ઓલિગ્રોફેનિયા' નામની મનોદુર્બળતા જોવા મળે છે. (નોંધ: ખામીયુક્ત જનીનતત્ત્વની જોડ નં. 13, 17 અને 21 છે)."
+  },
+  {
+    "q": "પ્રશ્ન 84: શરીરમાં રહેલા જૈવ રસાયણો (Neurotransmitters) ની અનિયમિતતા અને તેનાથી ઉદ્ભવતી મનોવિકૃતિઓના યોગ્ય જોડકાં જોડો:\nવિભાગ-અ (જૈવ રસાયણ)  |  વિભાગ-બ (સંબંધિત મનોવિકૃતિ)\n1. ડોપામાઈન (Dopamine) — (p) ચિંતાની વિકૃતિ\n2. ગાબા (GABA) — (q) છિન્ન મનોવિકૃતિ (સ્કિઝોફ્રેનિયા)\n3. સીરોટોનીન (Serotonin) — (r) આઘાતજન્ય અને આવેગાત્મક વિકૃતિઓ",
+    "options": [
+      "1-(q), 2-(r), 3-(p)",
+      "1-(p), 2-(q), 3-(r)",
+      "1-(q), 2-(p), 3-(r)",
+      "1-(r), 2-(p), 3-(q)"
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 78, 84)",
+    "exp": "ડોપામાઈનની માત્રામાં ફેરફારથી છિન્ન મનોવિકૃતિ (સ્કિઝોફ્રેનિયા), GABA ના પ્રમાણમાં ફેરફારથી ચિંતાની વિકૃતિ અને સીરોટોનીનની અસમતુલાથી ખિન્નતા, આઘાતજન્ય તથા આવેગાત્મક વિકૃતિઓ ઉદ્ભવે છે."
+  },
+  {
+    "q": "પ્રશ્ન 85: ડૉ. સિગ્મંડ ફ્રોઈડના 'મનોવિશ્લેષણાત્મક પ્રતિમાન' માં 'ચેતન અને અચેતન મન' અંગે નીચેનાં બે વિધાનો તપાસો:\nવિધાન 1: ફ્રોઈડે ચેતન અને અચેતન મનની સમજૂતી સમુદ્રમાં તરતી હિમશિલાના ઉદાહરણથી આપી છે, જેમાં પાણીની અંદર રહેલા મોટા ભાગને 'અચેતન મન' અને ઉપર તરતા થોડાક ભાગને 'ચેતન મન' તરીકે દર્શાવ્યું છે.\nવિધાન 2: અચેતન મનમાં રહેલી દમિત લાગણીઓ ક્યારેક લખવા-બોલવાની ભૂલ, સ્વપ્ન કે નખ કરડવા જેવા અસાધારણ વર્તન સ્વરૂપે બહાર આવે છે.",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને વિધાન 2 બંને ખોટાં છે.",
+      "વિધાન 1 અને વિધાન 2 બંને સાચાં છે."
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 79)",
+    "exp": "ફ્રોઈડના હિમશિલાના ઉદાહરણમાં પાણીની બહારનો થોડો ભાગ ચેતન મન અને અંદરનો મોટો ભાગ અચેતન મન છે, જેની દમિત વિગતો ભૂલો, સ્વપ્નો કે અસાધારણ વર્તન રૂપે બહાર આવવાનો પ્રયાસ કરે છે."
+  },
+  {
+    "q": "પ્રશ્ન 86: ફ્રોઈડે દર્શાવેલા વ્યક્તિત્વનાં ત્રણ ઉપતંત્રો (નિમ્ન અહમ્, અહમ્ અને ઉપરી અહમ્) અંગે નીચેનામાંથી કયું વિધાન અસત્ય છે?",
+    "options": [
+      "નિમ્ન અહમ્ (ID) સુખના સિદ્ધાંતને અનુસરે છે, જેમાં જીવનની મૂળવૃત્તિ (લીબીડો/ઈરોસ) અને મૃત્યુની મૂળવૃત્તિ રહેલી છે.",
+      "આક્રમકતાની આંતરિક દિશા (સ્વપીડન) નું આત્યંતિક સ્વરૂપ આત્મહત્યા છે.",
+      "અહમ્ (Ego) એ વાસ્તવિકતાના સિદ્ધાંત સાથે સંકળાયેલ નિયંત્રક ઉપતંત્ર છે.",
+      "ઉપરી અહમ્ (Super Ego) એ મૂળવૃત્તિ અને સુખના સિદ્ધાંત સાથે સંકળાયેલ છે."
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 79-80)",
+    "exp": "ઉપરી અહમ્ (Super Ego) એ સુખના સિદ્ધાંત સાથે નહીં, પરંતુ 'આદર્શવાદ અને નૈતિકતા' તથા સમાજ-સંસ્કૃતિના નિયમો સાથે સંકળાયેલ છે."
+  },
+  {
+    "q": "પ્રશ્ન 87: ફ્રોઈડે દર્શાવેલી 'મનોજાતીય વિકાસની પાંચ અવસ્થાઓ' અને તેના સમયગાળા/લાક્ષણિકતાનાં યોગ્ય જોડકાં જોડો:\nવિભાગ-અ (અવસ્થા)  |  વિભાગ-બ (સમયગાળો અને મુખ્ય લક્ષણ)\n1. મુખાવસ્થા — (p) 3 થી 6 વર્ષ; ઓડિપસ ગ્રંથિ અને ઈલેક્ટ્રા ગ્રંથિ\n2. ગુદાવસ્થા — (q) જન્મથી 2 વર્ષ; અવરોધથી પુખ્તાવસ્થામાં ધૂમ્રપાન/મદ્યપાનની વિકૃતિ\n3. લિંગ અવસ્થા — (r) 6 થી 12 વર્ષ; નવાં કૌશલ્યો અને આવડતોના વિકાસમાં રસ\n4. સુષુપ્તાવસ્થા — (s) 2 થી 3 વર્ષ; ટોયલેટ ટ્રેનિંગ અને નિયંત્રણનો પ્રથમ અનુભવ",
+    "options": [
+      "1-(q), 2-(s), 3-(p), 4-(r)",
+      "1-(q), 2-(p), 3-(s), 4-(r)",
+      "1-(s), 2-(q), 3-(p), 4-(r)",
+      "1-(q), 2-(s), 3-(r), 4-(p)"
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 80)",
+    "exp": "મુખાવસ્થા (0-2 વર્ષ), ગુદાવસ્થા (2-3 વર્ષ), લિંગ અવસ્થા (3-6 વર્ષ; પુરુષ બાળકમાં માતા પ્રત્યે ઓડિપસ અને સ્ત્રી બાળકમાં પિતા પ્રત્યે ઈલેક્ટ્રા ગ્રંથિ), સુષુપ્તાવસ્થા (6-12 વર્ષ) અને જનનેન્દ્રિયાવસ્થા (13 વર્ષથી આજીવન)."
+  },
+  {
+    "q": "પ્રશ્ન 88: ફ્રોઈડે દર્શાવેલા ચિંતાના ત્રણ પ્રકારોમાં 'ઉપરી અહમ્ ને ઠેસ પહોંચે તેવું કોઈપણ કાર્ય કરતી વખતે ઉદ્ભવતી ચિંતા' કયા નામે ઓળખાય છે?",
+    "options": [
+      "વાસ્તવિક / વસ્તુલક્ષી ચિંતા (Realistic Anxiety)",
+      "મનોવિક્ષિપ્ત ચિંતા (Neurotic Anxiety)",
+      "નૈતિક ચિંતા (Moral Anxiety)",
+      "સામાન્યીકૃત ચિંતા (Generalized Anxiety)"
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 80-81)",
+    "exp": "ફ્રોઈડે ત્રણ ચિંતા દર્શાવી છે: બાહ્ય પડકારો સાથે વાસ્તવિક ચિંતા, માનસિક સંઘર્ષો અને અસલામતી સાથે મનોવિક્ષિપ્ત ચિંતા અને ઉપરી અહમ્ ને ઠેસ પહોંચે ત્યારે 'નૈતિક ચિંતા' ઉદ્ભવે છે."
+  },
+  {
+    "q": "પ્રશ્ન 89: 'વાર્તનિક પ્રતિમાન (Behaviouristic Model)' અંગે નીચેનાં વિધાનો તપાસો:\nવિધાન 1: વર્તનવાદના પ્રણેતા જે.બી. વૉટ્સનના મતે વ્યક્તિના વર્તનની સાધારણતા અને અસાધારણતાનો આધાર વાતાવરણ પર રહેલો છે.\nવિધાન 2: ભય અને ચિંતાની વિકૃતિઓની સારવાર માટે શાસ્ત્રીય અભિસંધાનની 'વિલોપન' પદ્ધતિનો ઉપયોગ કરવામાં આવે છે.\nવિધાન 3: સ્કિનરે પ્રબલન અને ઉદીપક વિભેદનની સંકલ્પના દ્વારા સમાયોજિત અને કુસમાયોજિત વર્તનને સમજાવવાનો પ્રયત્ન કર્યો છે.",
+    "options": [
+      "માત્ર વિધાન 1 અને 2 સાચાં છે.",
+      "માત્ર વિધાન 2 અને 3 સાચાં છે.",
+      "માત્ર વિધાન 1 અને 3 સાચાં છે.",
+      "વિધાન 1, 2 અને 3 તમામ સાચાં છે."
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 81-82)",
+    "exp": "વાર્તનિક પ્રતિમાન જે.બી. વૉટ્સન દ્વારા દર્શાવવામાં આવ્યું છે, જેમાં પાવલોવની વિલોપન પદ્ધતિનો ઉપયોગ ભય-ચિંતાની સારવારમાં થાય છે અને સ્કિનરે પ્રબલન તથા ઉદીપક વિભેદનથી કુસમાયોજન સમજાવ્યું છે."
+  },
+  {
+    "q": "પ્રશ્ન 90: 'બોધાત્મક પ્રતિમાન (Cognitive Model)' માં માહિતી પ્રક્રિયાકરણ (Information Processing) ના મુખ્ય ત્રણ ઘટકો કયા છે, અને ઈનગ્રામ (1999) નું તારણ શું છે?",
+    "options": [
+      "ધ્યાન, સ્મૃતિ અને સંગઠનાત્મક સંરચનાઓ; ઈનગ્રામના મતે ઘણી સૌમ્ય મનોવિકૃતિઓનાં મૂળમાં પસંદગીયુક્ત ધ્યાનનો વિક્ષેપ જવાબદાર છે.",
+      "સંવેદન, પ્રત્યક્ષીકરણ અને ધ્યાન; ઈનગ્રામના મતે સ્મૃતિનો લોપ સૌમ્ય મનોવિકૃતિનું કારણ છે.",
+      "ધ્યાન, પ્રબલન અને વિલોપન; ઈનગ્રામના મતે આંતરિક આરોપણ મુખ્ય કારણ છે.",
+      "વિચારણા, કલ્પના અને આયોજન; ઈનગ્રામના મતે અચેતન મન જવાબદાર છે."
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 82)",
+    "exp": "બોધાત્મક પ્રતિમાનના માહિતી પ્રક્રિયાકરણમાં ધ્યાન, સ્મૃતિ અને સંગઠનાત્મક સંરચનાઓ એમ ત્રણ ઘટકો છે. ઈનગ્રામે (1999) દર્શાવ્યું કે ઘણી સૌમ્ય મનોવિકૃતિઓ (Neurotic Disorders) નાં મૂળમાં પસંદગીયુક્ત ધ્યાનનો વિક્ષેપ જવાબદાર હોય છે."
+  },
+  {
+    "q": "પ્રશ્ન 91: બોધાત્મક પ્રતિમાનમાં 'આલ્બર્ટ બાન્ડુરા' અને 'આરોપણના સિદ્ધાંત' અંગે નીચેનામાંથી કયું વિધાન અયોગ્ય છે?",
+    "options": [
+      "આલ્બર્ટ બાન્ડુરાએ 1974માં વ્યક્તિમાં રહેલ સ્વ-દિશાસૂચનની ક્ષમતાનો અભ્યાસ કરી 'સ્વ-ક્ષમતા (Self-Efficacy)' નો સિદ્ધાંત દર્શાવ્યો છે.",
+      "આત્મહત્યા કરનાર વ્યક્તિઓમાં નિષેધાત્મક 'સ્વ-સ્કીમા (Self Schema)' નું પ્રમાણ વધુ જોવા મળે છે.",
+      "આરોપણના સિદ્ધાંત મુજબ આક્રમકતા અને સમાજવિરોધી વર્તન માટે 'આંતરિક આરોપણ' જવાબદાર છે.",
+      "આરોપણના સિદ્ધાંત મુજબ ચિંતા, ખિન્નતા અને આત્મહત્યા જેવી વિકૃતિઓ માટે 'આંતરિક આરોપણ' જવાબદાર છે."
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 83)",
+    "exp": "આરોપણના સિદ્ધાંત (Attribution Theory) મુજબ આક્રમકતા અને સમાજવિરોધી જેવા અસાધારણ વર્તન માટે 'બાહ્ય આરોપણ' જવાબદાર હોય છે, જ્યારે ચિંતા, ખિન્નતા અને આત્મહત્યા માટે 'આંતરિક આરોપણ' જવાબદાર હોય છે."
+  },
+  {
+    "q": "પ્રશ્ન 92: અસાધારણ વર્તનનાં 'જૈવીય કારણો' અંગે નીચેનાં બે વિધાનો તપાસો:\nવિધાન 1: એક ચેતાકોષ અને બીજા ચેતાકોષ વચ્ચે રહેલી જગ્યાને 'ચેતાપગમ' કહે છે, અને Reuptake પ્રક્રિયાને મંદ કરવા માટે ખિન્નતા વિરોધી દવાઓ જેવી કે 'Proz C' નો ઉપયોગ થાય છે.\nવિધાન 2: અચાનક આવી પડતી જોખમરૂપ આઘાતજનક પરિસ્થિતિમાં 'નોરએપીનેફ્રીન' અગત્યની ભૂમિકા ભજવે છે, જેની અસમતુલાથી આઘાતજન્ય મનોવિકૃતિ, હૃદયરોગ કે પક્ષાઘાતની સંભાવના વધે છે.",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને વિધાન 2 બંને સાચાં છે.",
+      "વિધાન 1 અને વિધાન 2 બંને ખોટાં છે."
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 83-84)",
+    "exp": "બંને વિધાનો પાઠ્યપુસ્તક મુજબ સંપૂર્ણ સાચાં છે."
+  },
+  {
+    "q": "પ્રશ્ન 93: શરીરમાં રંગસૂત્રો, ગ્રંથિઓ અને શારીરિક બાંધા (ક્રેત્શ્મર અને શેલ્ડન) ને કારણે થતી વિકૃતિઓ અંગે નીચેનામાંથી કઈ જોડ ખોટી છે?",
+    "options": [
+      "46 ને બદલે 47 રંગસૂત્રો – Down Syndrome નામની મનોદુર્બળતા",
+      "સ્વાદુપિંડ ગ્રંથિની અનિયમિતતા – મધુપ્રમેહ (ડાયાબિટીસ)",
+      "મેદપ્રધાન વ્યક્તિઓ – ઉન્મત્ત ખિન્ન પ્રકારની મનોવિકૃતિની વધુ સંભાવના",
+      "સ્નાયુપ્રધાન વ્યક્તિઓ – ચિંતાની વિકૃતિની વધુ સંભાવના"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 84)",
+    "exp": "ક્રેત્શ્મર અને શેલ્ડનના વર્ગીકરણ મુજબ મેદપ્રધાન વ્યક્તિઓમાં ઉન્મત્ત ખિન્ન પ્રકારની અને 'સ્નાયુપ્રધાન વ્યક્તિઓમાં છિન્ન મનોવિકૃતિ' થવાની સંભાવના વધુ હોય છે."
+  },
+  {
+    "q": "પ્રશ્ન 94: 'સામાજિક-સાંસ્કૃતિક કારણો' ના સંદર્ભમાં માર્ગારેટ મીડ અને બેનરના અભ્યાસો અંગે નીચેનામાંથી કયું વિધાન સાચું છે?",
+    "options": [
+      "માર્ગારેટ મીડે ન્યૂ ગિનિયાની એરાપેરા (ઉદાર, શાંત, સહકારયુક્ત) અને મુંડાગુમોરા (શંકાશીલ, ઝઘડાખોર, દ્વેષપૂર્ણ) આદિવાસી પ્રજાતિઓ પર અભ્યાસ કર્યો હતો.",
+      "બેનરના અભ્યાસો દર્શાવે છે કે લાંબા સમયની બેરોજગારીને પરિણામે ખિન્નતા, હતાશા, આક્રમકતા અને સમાજવિરોધી માનસિકતા જોવા મળે છે.",
+      "પૂર્વની સંસ્કૃતિની તુલનામાં પશ્ચિમી સંસ્કૃતિને અનુસરનારાઓમાં અસાધારણ વર્તનનું પ્રમાણ વધુ છે.",
+      "ઉપરોક્ત (A), (B) અને (C) ત્રણેય સાચાં છે."
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 85)",
+    "exp": "માર્ગારેટ મીડનો ન્યૂ ગિનિયાની બે પ્રજાતિઓનો અભ્યાસ, બેનરનો બેરોજગારી અંગેનો અભ્યાસ અને પશ્ચિમી સંસ્કૃતિમાં અસાધારણ વર્તનનું વધુ પ્રમાણ – ત્રણેય વિધાનો સાચાં છે."
+  },
+  {
+    "q": "પ્રશ્ન 95: 'સામાન્યીકૃત વિકૃત ચિંતા (General Anxiety Disorder - GAD)' અંગે નીચેનામાંથી કઈ વિગત અયોગ્ય છે?",
+    "options": [
+      "આને 'મુક્ત રીતે તરતી ચિંતા' તરીકે પણ ઓળખવામાં આવે છે.",
+      "યુ.એસ. ના જનસમુદાયમાં આનું પ્રમાણ 3.1% (આશરે 68 મિલિયન યુવાનો) છે અને સ્ત્રીઓ કરતાં પુરુષોમાં આ વિકૃતિનું પ્રમાણ વધુ જોવા મળે છે.",
+      "DSM-V મુજબ કોઈપણ વિષય, ઘટના કે પ્રવૃત્તિ વિશેની આત્યંતિક ચિંતાની સતત 6 મહિના સુધી હાજરી હોવી જોઈએ.",
+      "DSM-V મુજબ દર્શાવેલા શારીરિક અથવા બોધાત્મક લક્ષણોમાંથી કોઈપણ ત્રણની હાજરી હોવી જરૂરી છે."
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 86)",
+    "exp": "સામાન્યીકૃત વિકૃત ચિંતા (GAD) નું પ્રમાણ 'પુરુષોની સરખામણીમાં સ્ત્રીઓમાં વધુ' જોવા મળે છે (સ્ત્રીઓ કરતાં પુરુષોમાં નહીં)."
+  },
+  {
+    "q": "પ્રશ્ન 96: DSM-V માં 'વિકૃત ભય (Phobia)' સાથે સંકળાયેલી મુખ્ય ત્રણ વિકૃતિઓમાં નીચેનામાંથી કોનો સમાવેશ થતો નથી?",
+    "options": [
+      "વિશિષ્ટ ભય (Specific Phobia)",
+      "સામાજિક ભય (Social Phobia)",
+      "ખુલ્લી જગ્યાનો ભય (Agoraphobia)",
+      "અનિવાર્ય વિચાર દબાણ (OCD)"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 86)",
+    "exp": "DSM-V માં વિકૃત ભયની ત્રણ મુખ્ય વિકૃતિઓ વિશિષ્ટ ભય, સામાજિક ભય (સામાજિક ચિંતાની વિકૃતિ) અને ખુલ્લી જગ્યાનો ભય (Agoraphobia) છે. અનિવાર્ય વિચાર દબાણ એ ચિંતા સંબંધી અલગ વિકૃતિ છે, વિકૃત ભયનો પેટાપ્રકાર નથી."
+  },
+  {
+    "q": "પ્રશ્ન 97: 'વિશિષ્ટ ભય (Specific Phobia)' અંગે નીચેનાં વિધાનો તપાસો:\nવિધાન 1: સામાન્ય રીતે આ વિકૃતિની શરૂઆત બાલ્યાવસ્થાથી થાય છે અને યુ.એસ. માં તેનું પ્રમાણ 8.7% (19 મિલિયન વ્યક્તિઓ) છે.\nવિધાન 2: DSM-V મુજબ વિશિષ્ટ ભયનાં લક્ષણોની હાજરી 6 મહિનાથી વધુ સમય માટે હોવી જોઈએ.",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને વિધાન 2 બંને સાચાં છે.",
+      "વિધાન 1 અને વિધાન 2 બંને ખોટાં છે."
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 87)",
+    "exp": "વિશિષ્ટ ભયની શરૂઆત બાલ્યાવસ્થામાં થાય છે, યુ.એસ. માં તેનું પ્રમાણ 8.7% છે અને DSM-V મુજબ તેનાં લક્ષણો 6 મહિનાથી વધુ સમય માટે હોય છે."
+  },
+  {
+    "q": "પ્રશ્ન 98: DSM-V માં દર્શાવેલ 'વિશિષ્ટ ભય' ના પાંચ પ્રકારો અને તેનાં ઉદાહરણોના યોગ્ય જોડકાં જોડો:\nવિભાગ-અ (વિશિષ્ટ ભયનો પ્રકાર)  |  વિભાગ-બ (ઉદાહરણ)\n1. પ્રાકૃતિક વાતાવરણ સંબંધી — (p) લિફ્ટમાં જવાનો, એસ્કેલેટર કે વિમાનમાં બેસવાનો ભય\n2. લોહી-ઈન્જેક્શન-ઈજા સંબંધી — (q) પાણી, ઊંચી જગ્યા, અંધારા કે વાવાઝોડાનો ભય\n3. પરિસ્થિતિ સંબંધી — (r) ગૂંગળામણ, ઊલટી થવાનો કે બાળકોમાં ફુગ્ગા ફોડવાનો ભય\n4. અન્ય પ્રકાર (Other Type) — (s) લોહીનું પરીક્ષણ, ઈન્જેક્શન કે ટી.વી. પર ઓપરેશન જોવાનો ભય",
+    "options": [
+      "1-(q), 2-(s), 3-(p), 4-(r)",
+      "1-(q), 2-(p), 3-(s), 4-(r)",
+      "1-(s), 2-(q), 3-(p), 4-(r)",
+      "1-(q), 2-(s), 3-(r), 4-(p)"
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 87)",
+    "exp": "DSM-V ના વિશિષ્ટ ભયના પાંચ પ્રકારો (પ્રાણી, પ્રાકૃતિક વાતાવરણ, લોહી-ઈન્જેક્શન-ઈજા, પરિસ્થિતિ અને અન્ય) મુજબ વિકલ્પ (A) સાચી જોડ દર્શાવે છે."
+  },
+  {
+    "q": "પ્રશ્ન 99: 'સામાજિક ભય (Social Phobia / Social Anxiety Disorder)' અંગે નીચેનામાંથી કયું વિધાન અસત્ય છે?",
+    "options": [
+      "ઈ.સ. 1960 પછી સામાજિક ભયને અન્ય ભયની વિકૃતિઓથી અલગ પાડીને સમજાવવામાં આવે છે.",
+      "આ વિકૃતિ મુખ્યત્વે તરુણાવસ્થા અને પુખ્તાવસ્થાના શરૂઆતના સમયગાળામાં વધુ જોવા મળે છે, અને પુરુષો કરતાં સ્ત્રીઓમાં તેનું પ્રમાણ વધુ છે.",
+      "આ વિકૃતિથી પીડાતી વ્યક્તિઓમાંથી 40% વ્યક્તિઓમાં ચિંતાસંબંધી વિકૃતિઓ અને વિકૃત ખિન્નતાનાં લક્ષણો જોવા મળે છે.",
+      "આ વિકૃતિમાં વ્યક્તિને માત્ર ખુલ્લી જગ્યા કે જાહેર પરિવહનનો જ ભય લાગે છે, અન્યના મૂલ્યાંકનનો નહીં."
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 87-88)",
+    "exp": "સામાજિક ભયમાં મુખ્યત્વે સામાજિક આંતરક્રિયા સમયે અસ્વસ્થતા અને 'અન્ય વ્યક્તિઓ દ્વારા નિષેધક મૂલ્યાંકનનો ભય' (જેમ કે જાહેરમાં ભાષણ, ભોજન કે શૌચાલયનો ઉપયોગ) જોવા મળે છે. ખુલ્લી જગ્યા કે જાહેર પરિવહનનો ભય 'Agoraphobia' છે."
+  },
+  {
+    "q": "પ્રશ્ન 100: 'ખુલ્લી જગ્યાનો ભય (Agoraphobia)' અંગે નીચેનામાંથી કયો વિકલ્પ સાચો છે?",
+    "options": [
+      "'Agoraphobia' શબ્દ લેટિન ભાષાના 'Agora' પરથી ઊતરી આવ્યો છે, જેનો અર્થ 'ઊંચી જગ્યા' થાય છે.",
+      "'Agoraphobia' શબ્દ ગ્રીક ભાષાના 'Agora' પરથી ઊતરી આવ્યો છે, જેનો અર્થ 'જાહેર સ્થળ' થાય છે; અને DSM-V માં દર્શાવેલ પાંચમાંથી કોઈપણ બે પરિસ્થિતિનો ભય છ મહિનાથી વધુ સમય માટે હોય તો તેનું નિદાન થાય છે.",
+      "DSM-V મુજબ પાંચેય પરિસ્થિતિઓનો ભય સતત એક વર્ષ સુધી હોય તો જ Agoraphobia નું નિદાન થાય છે.",
+      "Agoraphobia ધરાવતી વ્યક્તિઓને માત્ર પ્રાણીઓ અને અંધારાનો જ ભય લાગે છે."
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 88)",
+    "exp": "'Agoraphobia' ગ્રીક ભાષાના 'Agora' (જાહેર સ્થળ) પરથી બનેલો છે. DSM-V માં દર્શાવેલ પાંચ પરિસ્થિતિઓમાંથી બે પરિસ્થિતિ પરત્વે છ મહિનાથી વધુ સમય માટે ભય કે ચિંતાનો અનુભવ થાય તો ખુલ્લી જગ્યાના ભયનું નિદાન થાય છે."
+  },
+  {
+    "q": "પ્રશ્ન 101: DSM-V માં 'ખુલ્લી જગ્યાના ભય (Agoraphobia)' માટે દર્શાવેલી મુખ્ય પાંચ પરિસ્થિતિઓમાં નીચેનામાંથી કઈ એક પરિસ્થિતિનો સમાવેશ થતો નથી?",
+    "options": [
+      "જાહેર પરિવહનનો ઉપયોગ (દા.ત. બસ, રેલવે, વિમાન)",
+      "ખુલ્લી જગ્યાએ પહોંચવું (દા.ત. પાર્કિંગ વિસ્તાર, બજાર કે બ્રિજ) અને બંધ જગ્યાએ પહોંચવું (દા.ત. દુકાનો, સિનેમાઘર)",
+      "લાઈનમાં ઊભા રહેવું અથવા ભીડમાં જવું અને ઘરની બહાર એકલા જવું",
+      "અંધારા ઓરડામાં એકલા સૂવું અથવા પ્રાણીઓની નજીક જવું"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 88)",
+    "exp": "DSM-V માં Agoraphobia માટે પાંચ પરિસ્થિતિઓ દર્શાવી છે: જાહેર પરિવહન, ખુલ્લી જગ્યા, બંધ જગ્યા, લાઈન/ભીડ અને ઘરની બહાર એકલા જવું. અંધારું કે પ્રાણીઓનો ભય 'વિશિષ્ટ ભય' માં આવે છે."
+  },
+  {
+    "q": "પ્રશ્ન 102: 'અનિવાર્ય વિચારદબાણ – અનિવાર્ય ક્રિયાદબાણ (OCD)' અંગે નીચેનાં બે વિધાનો તપાસો:\nવિધાન 1: અનિવાર્ય વિચારદબાણમાં વ્યક્તિને અવાસ્તવિક, અસંગત વિચારો આવે છે, જે અયોગ્ય હોવાનું વ્યક્તિ પોતે જાણતો હોવા છતાં તેને અટકાવી શકતો નથી.\nવિધાન 2: અનિવાર્ય ક્રિયાદબાણમાં વ્યક્તિ હાથ વારંવાર ધોવા, તાળું-લાઈટ-નળ વારંવાર ચેક કરવા કે વારંવાર ગણતરી કરવા જેવી ક્રિયાઓ તાર્કિક કારણ વિના કરે છે.",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને વિધાન 2 બંને સાચાં છે.",
+      "વિધાન 1 અને વિધાન 2 બંને ખોટાં છે."
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 88-89)",
+    "exp": "OCD માં અનિવાર્ય વિચારદબાણ અને અનિવાર્ય ક્રિયાદબાણ બંનેમાં વ્યક્તિ પોતાની ક્રિયાઓ કે વિચારોની અતાર્કિકતાને જાણે છે, છતાં તેના પર નિયંત્રણ ધરાવી શકતો નથી."
+  },
+  {
+    "q": "પ્રશ્ન 103: OCD (Obsessive Compulsive Disorder) ના પ્રમાણ અને લાક્ષણિકતા અંગે નીચેનામાંથી કયું વિધાન અયોગ્ય છે?",
+    "options": [
+      "જીવનમાં ક્યારેક આ વિકૃતિનો ભોગ બનેલ વ્યક્તિનું પ્રમાણ 2.5 ટકા જેટલું છે.",
+      "આ વિકૃતિના પ્રમાણની બાબતમાં પુરુષો કરતાં સ્ત્રીઓમાં ખૂબ મોટો જાતિગત તફાવત જોવા મળે છે.",
+      "છૂટાછેડા લીધેલા અને પરિવારથી આવેગાત્મક રીતે દૂર થયેલા વ્યક્તિઓમાં આ વિકૃતિનું પ્રમાણ વધુ જોવા મળે છે.",
+      "બેરોજગાર તેમજ ગુનાની લાગણીને કારણે ચિંતા અનુભવતા વ્યક્તિઓમાં આ વિકૃતિનું પ્રમાણ વધુ જોવા મળે છે."
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 89)",
+    "exp": "પાઠ્યપુસ્તક મુજબ OCD વિકૃતિના પ્રમાણની બાબતમાં 'જાતિગત તફાવત જોવા મળતો નથી'."
+  },
+  {
+    "q": "પ્રશ્ન 104: DSM-V માં 'મનોદશાની વિકૃતિ (Mood Disorders)' ને કયા શીર્ષક હેઠળ સમજાવવામાં આવી છે?",
+    "options": [
+      "એકધ્રુવીય અને ઉન્માદની વિકૃતિ",
+      "દ્વિધ્રુવીય અને ખિન્નતાની વિકૃતિ (Bipolar and Depressive Disorder)",
+      "આવેગાત્મક અને ચિંતાની વિકૃતિ",
+      "મનોદૈહિક અને વિષાદની વિકૃતિ"
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 89)",
+    "exp": "DSM-V માં મનોદશાની વિકૃતિને 'દ્વિધ્રુવીય અને ખિન્નતાની વિકૃતિ (Bipolar and Depressive Disorder)' ના શીર્ષક હેઠળ સમજાવવામાં આવી છે."
+  },
+  {
+    "q": "પ્રશ્ન 105: પાઠ્યપુસ્તકમાં વર્ણવેલ 'દ્વિધ્રુવીય I મનોવિકૃતિ (ખિન્નતાની વિકૃતિ)' ના નિદાન માટે નીચેનામાંથી કયાં આંકડાકીય લક્ષણો દર્શાવવામાં આવ્યાં છે?",
+    "options": [
+      "કોઈપણ દવા કે શ્રમ વિના 3 મહિનામાં 10 કિલોથી વધુ વજન ઊતરી જવું અને લક્ષણો 2 અઠવાડિયાંથી વધુ સમય જોવા મળવાં.",
+      "કોઈપણ દવા કે શ્રમ વિના 6 મહિનામાં 5 કિલોથી વધુ વજન ઊતરી જવું અને લક્ષણો 1 મહિનાથી વધુ સમય જોવા મળવાં.",
+      "1 મહિનામાં 10 કિલો વજન વધી જવું અને લક્ષણો 6 મહિના સુધી જોવા મળવાં.",
+      "3 મહિનામાં 5 કિલો વજન ઊતરી જવું અને લક્ષણો 1 અઠવાડિયા સુધી જોવા મળવાં."
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 89)",
+    "exp": "ખિન્નતાની વિકૃતિમાં કોઈપણ દવા કે વધુ શારીરિક શ્રમ વિના ત્રણ મહિનાની અંદર 10 કિલોથી પણ વધુ વજન ઊતરી જવું, ઊંઘમાં વિક્ષેપ, હીનતાનો ભાવ, આત્મહત્યાના વિચારો જેવાં લક્ષણો બે અઠવાડિયાંથી વધુ સમય જોવા મળે છે."
+  },
+  {
+    "q": "પ્રશ્ન 106: 'દ્વિધ્રુવીય II મનોવિકૃતિ (Bipolar II Disorder)' અંગે નીચેનામાંથી કયું વિધાન અસત્ય છે?",
+    "options": [
+      "આ મનોવિકૃતિમાં ખિન્નતા (વિષાદ) અને ઉન્માદ એમ બંને આવેગોની હાજરી સમયાંતરે જોવા મળે છે.",
+      "શરૂઆતની મંદ સ્વરૂપની ઉન્માદની ઘટનામાં દર્દીને હોસ્પિટલમાં દાખલ કરવાની આવશ્યકતા હોતી નથી.",
+      "ઉન્માદની માત્રા વધતાં વ્યક્તિમાં ઊંઘના પ્રમાણમાં નોંધપાત્ર વધારો થાય છે અને જાતીય વર્તનમાં ઘટાડો જોવા મળે છે.",
+      "વ્યક્તિમાં પોતે કોઈપણ કાર્ય કરવા સક્ષમ છે તેવો અતિ સ્વ-ક્ષમતાનો ભાવ અને વર્તનમાં ચંચળતા જોવા મળે છે."
+    ],
+    "ans": 2,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 89-90)",
+    "exp": "દ્વિધ્રુવીય II મનોવિકૃતિમાં ઉન્માદની માત્રા વધતાં 'ઊંઘના પ્રમાણમાં નોંધપાત્ર ઘટાડો' થાય છે અને 'જાતીય વર્તનમાં વધારો' જોવા મળે છે."
+  },
+  {
+    "q": "પ્રશ્ન 107: 'ડિસ્લેક્ષીયા (Dyslexia)' ના વર્ગીકરણ અને આંકડાકીય માહિતી અંગે નીચેનાં વિધાનો તપાસો:\nવિધાન 1: DSM-IV માં ડિસ્લેક્ષીયાનો સમાવેશ શીખવાની ક્રિયાસંબંધી મનોવિકૃતિમાં, જ્યારે DSM-V માં તેનો સમાવેશ 'શીખવાની ક્રિયાસંબંધી વિશિષ્ટ વિકૃતિ (Specific Learning Disorder)' માં કરવામાં આવ્યો છે.\nવિધાન 2: અમેરિકામાં શાળામાં અભ્યાસ કરતાં 17% બાળકોમાં અને ભારતમાં (2012ના સર્વેક્ષણ મુજબ) 9.87% બાળકોમાં ડિસ્લેક્ષીયાનું પ્રમાણ જોવા મળ્યું હતું.\nવિધાન 3: છોકરાઓ કરતાં છોકરીઓમાં ડિસ્લેક્ષીયાનું પ્રમાણ વધુ જોવા મળે છે.",
+    "options": [
+      "માત્ર વિધાન 1 અને 2 સાચાં છે.",
+      "માત્ર વિધાન 2 અને 3 સાચાં છે.",
+      "માત્ર વિધાન 1 અને 3 સાચાં છે.",
+      "વિધાન 1, 2 અને 3 તમામ સાચાં છે."
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 90)",
+    "exp": "વિધાન 1 અને 2 સાચાં છે. વિધાન 3 ખોટું છે કારણ કે 'છોકરીઓ કરતાં છોકરાઓમાં' ડિસ્લેક્ષીયાનું પ્રમાણ વધુ જોવા મળે છે."
+  },
+  {
+    "q": "પ્રશ્ન 108: ડિસ્લેક્ષીયા (Dyslexia) ધરાવતા બાળકમાં જોવા મળતાં લક્ષણોમાં નીચેનામાંથી કોનો સમાવેશ થાય છે?\n1. ભાષાના લખાણમાં ભૂલો (જેમ કે ઠ ને બદલે ઢ લખવું; w, m, p, q, b, d વચ્ચે મૂંઝવણ)\n2. એક જ શબ્દને જુદી જુદી જોડણીઓ દ્વારા લખવો (દા.ત. સીડીને સિડી, સિડિ, સીડિ લખવું)\n3. ક્રિયાત્મક અવયવોના સંકલનમાં મુશ્કેલી (જેમ કે બોલ કેચ કરવો, સોયમાં દોરો પરોવવો, બૂટની દોરી બાંધવી)",
+    "options": [
+      "માત્ર 1 અને 2",
+      "માત્ર 2 અને 3",
+      "માત્ર 1 અને 3",
+      "1, 2 અને 3 તમામ"
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 90)",
+    "exp": "ડિસ્લેક્ષીયામાં મૂળાક્ષરોના લખાણમાં ભૂલો, જોડણીની ભૂલો અને ક્રિયાત્મક અવયવોના સંકલનમાં મુશ્કેલી – આ ત્રણેય લક્ષણો જોવા મળે છે."
+  },
+  {
+    "q": "પ્રશ્ન 109: ડિસ્લેક્ષીયાને 'વિકૃતિ' કહેવા કરતાં 'અક્ષમતા' કહેવું વધુ યોગ્ય ગણાય છે. આ સંદર્ભે નીચેનામાંથી કઈ પ્રખ્યાત વ્યક્તિઓ બાળપણમાં ડિસ્લેક્ષીયા ધરાવતી હોવાનો ઉલ્લેખ પાઠ્યપુસ્તકમાં છે?",
+    "options": [
+      "થોમસ આલ્વા એડિસન, જ્યોર્જ વોશિંગ્ટન, આલ્બર્ટ આઈનસ્ટાઈન, લીયોનાર્ડો-દ-વિન્ચી, બિલ ગેટ્સ",
+      "આઈઝેક ન્યૂટન, મહાત્મા ગાંધી, સ્ટીવ જોબ્સ, ચાર્લ્સ ડાર્વિન",
+      "થોમસ આલ્વા એડિસન, અબ્રાહમ લિંકન, સ્ટીફન હોકિંગ, માર્ક ઝુકરબર્ગ",
+      "આલ્બર્ટ આઈનસ્ટાઈન, એ.પી.જે. અબ્દુલ કલામ, પાબ્લો પિકાસો, એલન મસ્ક"
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 90)",
+    "exp": "પાઠ્યપુસ્તકમાં 'તારે ઝમી પર' ફિલ્મ ઉપરાંત વાસ્તવિક જીવનનાં ઉદાહરણ તરીકે થોમસ આલ્વા એડિસન, જ્યોર્જ વોશિંગ્ટન, આલ્બર્ટ આઈનસ્ટાઈન, લીયોનાર્ડો-દ-વિન્ચી અને બિલ ગેટ્સનો ઉલ્લેખ કરવામાં આવ્યો છે."
+  },
+  {
+    "q": "પ્રશ્ન 110: 'આત્મરત વિકૃતિ (Autism)' ના નૈદાનિક નામ અને DSM-V ના વર્ગીકરણ અંગે નીચેનામાંથી કયો વિકલ્પ સાચો છે?",
+    "options": [
+      "નૈદાનિક પરિભાષામાં તેને ADD કહેવાય છે અને DSM-V માં તેને ચિંતાની વિકૃતિ સાથે સાંકળી છે.",
+      "નૈદાનિક પરિભાષામાં તેને ASD (Autism Spectrum Disorder) કહેવાય છે અને DSM-V માં તેને 'સામાજિક સંદેશાવ્યવહાર વિકૃતિ (Social Communication Disorder)' સાથે સાંકળીને દર્શાવવામાં આવી છે.",
+      "નૈદાનિક પરિભાષામાં તેને SLD કહેવાય છે અને તે પુખ્તાવસ્થામાં ઉદ્ભવતી વિકૃતિ છે.",
+      "નૈદાનિક પરિભાષામાં તેને ASD કહેવાય છે અને DSM-V માં તેને મનોદશાની વિકૃતિમાં મૂકી છે."
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 90)",
+    "exp": "ઓટિઝમને નૈદાનિક પરિભાષામાં ASD (Autism Spectrum Disorder) તરીકે ઓળખવામાં આવે છે અને DSM-V માં તેને સામાજિક સંદેશાવ્યવહાર વિકૃતિ સાથે સાંકળીને દર્શાવવામાં આવી છે."
+  },
+  {
+    "q": "પ્રશ્ન 111: 27 માર્ચ 2014ના રોજ અમેરિકાની સંસ્થા 'CDC (Centers for Disease Control and Prevention)' દ્વારા ઓટિઝમના પ્રમાણ અંગે જાહેર કરાયેલા આંકડાઓમાં નીચેનામાંથી કઈ વિગત સાચી છે?",
+    "options": [
+      "દર 68 બાળકોમાંથી 1 બાળક; દર 42 છોકરામાંથી 1 છોકરો; દર 189 છોકરીઓમાંથી 1 છોકરી",
+      "દર 50 બાળકોમાંથી 1 બાળક; દર 42 છોકરામાંથી 1 છોકરો; દર 100 છોકરીઓમાંથી 1 છોકરી",
+      "દર 68 બાળકોમાંથી 1 બાળક; દર 189 છોકરામાંથી 1 છોકરો; દર 42 છોકરીઓમાંથી 1 છોકરી",
+      "દર 100 બાળકોમાંથી 1 બાળક; દર 68 છોકરામાંથી 1 છોકરો; દર 189 છોકરીઓમાંથી 1 છોકરી"
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 91)",
+    "exp": "CDC ના 27 માર્ચ 2014ના અભ્યાસ મુજબ દર 68 બાળકોમાંથી 1 બાળકમાં (42 છોકરામાંથી 1 અને 189 છોકરીઓમાંથી 1) ઓટિઝમ જોવા મળે છે. ભારતમાં 2013ના સર્વેક્ષણ મુજબ તેનું પ્રમાણ 1 થી 1.5 ટકા છે."
+  },
+  {
+    "q": "પ્રશ્ન 112: એક બાળક અન્ય વ્યક્તિઓ સાથે આંખ મેળવવાનું ટાળે છે, એકલા રમવાનું પસંદ કરે છે, કોઈ વસ્તુને વારંવાર ગોળ-ગોળ ફેરવ્યા કરે છે અને માતા તેને “તું અહીં આવ” કહે તો તે “તું અહીં આવ, તું અહીં આવ” એવું વારંવાર બોલ્યા કરે છે. આ બાળકમાં કઈ વિકૃતિનાં લક્ષણો જોવા મળે છે?",
+    "options": [
+      "ડિસ્લેક્ષીયા (Dyslexia)",
+      "ઓટિઝમ (Autism)",
+      "ADHD",
+      "OCD"
+    ],
+    "ans": 1,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 91)",
+    "exp": "આંખથી આંખ ન મેળવવી, એકલા રમવું, કહેવામાં આવેલી વાતનું વારંવાર પુનરાવર્તન કરવું, વસ્તુને ગોળગોળ ફેરવવી, પીડા કે વાસ્તવિક ભયનો અનુભવ ન થવો વગેરે ઓટિઝમનાં મુખ્ય લક્ષણો છે, જે જન્મનાં પહેલાં ત્રણ વર્ષમાં જોવા મળે છે."
+  },
+  {
+    "q": "પ્રશ્ન 113: ઓટિઝમ (Autism) ધરાવતાં બાળકોની સારવાર અને લક્ષણો અંગે નીચેનાં બે વિધાનો તપાસો:\nવિધાન 1: ઓટિઝમના લક્ષણો જન્મનાં પહેલાં ત્રણ વર્ષમાં જોવા મળે છે અને આવાં બાળકોમાં ઊંઘના વિક્ષેપો, ખેંચ તેમજ પાચનસંબંધી તકલીફો જોવા મળે છે.\nવિધાન 2: ઓટિઝમ ધરાવતાં બાળકોને માત્ર ઔષધીય સારવાર જ અપાય છે, વાર્તનિક માનસોપચારથી કોઈ ફાયદો થતો નથી.",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને વિધાન 2 બંને સાચાં છે.",
+      "વિધાન 1 અને વિધાન 2 બંને ખોટાં છે."
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 91)",
+    "exp": "વિધાન 1 સાચું છે. વિધાન 2 ખોટું છે કારણ કે ઓટિઝમ ધરાવતાં બાળકોને ઔષધીય સારવારની સાથોસાથ 'વાર્તનિક માનસોપચાર' પણ આપવાથી ફાયદો થાય છે."
+  },
+  {
+    "q": "પ્રશ્ન 114: ADHD (Attention Deficit - Hyperactive Disorder) ના પ્રમાણ અંગે નીચેનામાંથી કઈ આંકડાકીય વિગત અયોગ્ય છે?",
+    "options": [
+      "અમેરિકામાં 4 થી 17 વર્ષનાં બાળકોમાં વર્ષ 2003માં ADHD નું પ્રમાણ 7.8% હતું.",
+      "અમેરિકામાં વર્ષ 2007માં તેનું પ્રમાણ 9.5% અને વર્ષ 2011માં 11% થયું હતું.",
+      "ભારતમાં ADHD નું પ્રમાણ 5 થી 10 ટકા જેટલું જોવા મળે છે.",
+      "પુરુષ બાળકોની સરખામણીમાં સ્ત્રી બાળકોમાં ADHD નું પ્રમાણ વધુ જોવા મળે છે."
+    ],
+    "ans": 3,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 91)",
+    "exp": "પાઠ્યપુસ્તક મુજબ સ્ત્રી બાળકની સરખામણીમાં 'પુરુષ બાળકોમાં' ADHD નું પ્રમાણ વધુ જોવા મળે છે."
+  },
+  {
+    "q": "પ્રશ્ન 115: ADHD ની વિકૃતિ ધરાવનાર બાળકોમાં જોવા મળતાં મુખ્ય ત્રણ લક્ષણો કયાં છે?",
+    "options": [
+      "ધ્યાનન્યૂનતા, આવેગશીલતા અને અતિપ્રવૃત્તિશીલતા",
+      "વાંચનની મુશ્કેલી, જોડણીની ભૂલો અને અંતર્મુખતા",
+      "આંખ ન મેળવવી, એકલા રમવું અને શબ્દોનું પુનરાવર્તન",
+      "ખિન્નતા, ઉન્માદ અને આત્મહત્યાના વિચારો"
+    ],
+    "ans": 0,
+    "unit": "પ્રકરણ 6 - મનોવિકૃતિઓ (પાના નં.: 91)",
+    "exp": "ADHD ધરાવનાર બાળકોમાં મુખ્યત્વે ત્રણ લક્ષણો – ધ્યાનન્યૂનતા, આવેગશીલતા અને અતિપ્રવૃત્તિશીલતા જોવા મળે છે (જેમ કે સ્થિર ન બેસી શકવું, આત્યંતિક વાચાળતા, વારાની રાહ ન જોવી, પ્રશ્ન પૂરો થાય તે પહેલાં જવાબ આપી દેવો)."
+  }
+];
+
+const TEST_FILE_NAME = window.location.pathname.split("/").pop() || "12manovignan_p2.html";
+const TEST_SUBJECT = "ધોરણ 12 : મનોવિજ્ઞાન (પ્રકરણ 2, 3, 4 અને 6) (ભાગ-2)";
+const REPO_NAME = "prachi";
+const TEST_UPLOAD_DATE = "2026-11-28";
+
+let studentName = "", studentPhone = "", studentEmail = "";
+let activeQuestions = [];
+let startIndex = 0; // જ્યાંથી પ્રશ્નો ચાલુ થશે (0 = પ્રશ્ન 1, 50 = પ્રશ્ન 51)
+let prevCorrectCount = 0;
+let isFreshRestart = false;
+let isPracticeWrongMode = false;
+let isQuizActive = false;
+let lastWrongQuestions = [];
+let currentQ = 0;
+let userAnswers = [];
+let flaggedQuestions = [];
+let startTime, timerInterval;
+let baseElapsedSeconds = 0; // ડ્રાફ્ટ રિઝ્યુમ થાય ત્યારે અગાઉનો સમય જાળવવા
+
+/* Draft Helper Keys */
+function getDraftKey() {
+    return `mockTestDraft_${TEST_FILE_NAME}_${(studentEmail || "guest").toLowerCase().trim()}`;
+}
+
+function saveQuizDraft() {
+    if (!isQuizActive || isPracticeWrongMode || !studentEmail) return;
+    try {
+        const currentElapsed = baseElapsedSeconds + Math.floor((new Date() - startTime) / 1000);
+        const draft = {
+            startIndex: startIndex,
+            count: activeQuestions.length,
+            currentQ: currentQ,
+            userAnswers: userAnswers,
+            flaggedQuestions: flaggedQuestions,
+            elapsedSeconds: currentElapsed,
+            isFreshRestart: isFreshRestart,
+            savedAt: new Date().toLocaleTimeString('gu-IN')
+        };
+        localStorage.setItem(getDraftKey(), JSON.stringify(draft));
+    } catch (e) {}
+}
+
+function loadQuizDraft() {
+    try {
+        const raw = localStorage.getItem(getDraftKey());
+        if (!raw) return null;
+        const d = JSON.parse(raw);
+        if (d && Array.isArray(d.userAnswers) && d.count > 0) return d;
+    } catch (e) {}
+    return null;
+}
+
+function clearQuizDraft() {
+    try { localStorage.removeItem(getDraftKey()); } catch (e) {}
+}
+
+/* 🔒 Keyboard Lock & Focus Mode (ટેસ્ટ ચાલુ હોય ત્યારે માત્ર જરૂર પૂરતી જ Keys કામ કરશે) */
+
+/* 🛡️ ટેસ્ટ બંધ ન થાય તે માટે ૫ સુરક્ષા ફીચર્સ (Wake Lock, Back Lock, Exit Warning, Fullscreen) */
+let wakeLockSentinel = null;
+
+async function requestWakeLock() {
+    try {
+        if ('wakeLock' in navigator && !wakeLockSentinel) {
+            wakeLockSentinel = await navigator.wakeLock.request('screen');
+            wakeLockSentinel.addEventListener('release', () => {
+                wakeLockSentinel = null;
+            });
+        }
+    } catch (e) {}
+}
+
+function releaseWakeLock() {
+    try {
+        if (wakeLockSentinel) {
+            wakeLockSentinel.release();
+            wakeLockSentinel = null;
+        }
+    } catch (e) {}
+}
+
+// પેજ પર પહેલીવાર ક્લિક કે ટચ કરતા જ સ્ક્રીન લાઈટ સતત ચાલુ રહેશે
+document.addEventListener("click", requestWakeLock);
+document.addEventListener("touchstart", requestWakeLock, { passive: true });
+window.addEventListener("load", requestWakeLock);
+
+document.addEventListener("visibilitychange", function() {
+    if (document.visibilityState === "visible") {
+        requestWakeLock();
+    }
+});
+
+function toggleFullscreenMode() {
+    try {
+        if (!document.fullscreenElement) {
+            if (document.documentElement.requestFullscreen) {
+                document.documentElement.requestFullscreen();
+            }
+        } else {
+            if (document.exitFullscreen) {
+                document.exitFullscreen();
+            }
+        }
+    } catch (e) {}
+}
+
+document.addEventListener("fullscreenchange", function() {
+    const btn = document.getElementById("fsToggleBtn");
+    if (!btn) return;
+    if (document.fullscreenElement) {
+        btn.innerHTML = '<i class="fa-solid fa-compress"></i> નાની સ્ક્રીન';
+    } else {
+        btn.innerHTML = '<i class="fa-solid fa-expand"></i> ફુલ-સ્ક્રીન';
+    }
+});
+
+// ભૂલથી પેજ બંધ કે રિફ્રેશ થતું અટકાવવું
+window.addEventListener("beforeunload", function(e) {
+    if (isQuizActive) {
+        saveQuizDraft();
+        e.preventDefault();
+        e.returnValue = "તમારો ટેસ્ટ ચાલુ છે, શું તમે ખરેખર બહાર નીકળવા માંગો છો?";
+        return e.returnValue;
+    }
+});
+
+// મોબાઇલ/ટેબલેટનું Back બટન લૉક કરવું
+window.addEventListener("popstate", function() {
+    if (isQuizActive) {
+        history.pushState({ quizLocked: true }, "", location.href);
+        showNotice("🔒 ટેસ્ટ ચાલુ છે! પાછળ જવા માટે Back બટન બંધ છે. પહેલા કસોટી સબમિટ કરો.", "error");
+    }
+});
+
+function setQuizLockMode(active) {
+    isQuizActive = active;
+    if (active) {
+        document.body.classList.add("quiz-locked");
+        try { history.pushState({ quizLocked: true }, "", location.href); } catch (e) {}
+        requestWakeLock();
+    } else {
+        document.body.classList.remove("quiz-locked");
+        if (document.fullscreenElement && document.exitFullscreen) {
+            try { document.exitFullscreen(); } catch (e) {}
+        }
+    }
+}
+
+document.addEventListener("keydown", function(e) {
+    if (!isQuizActive) return;
+
+    const key = e.key;
+    const lower = key.toLowerCase();
+
+    // Ctrl / Alt / Meta કોમ્બિનેશન સંપૂર્ણ બ્લોક (Copy, Paste, Refresh, DevTools, Print, Find વગેરે)
+    if (e.ctrlKey || e.altKey || e.metaKey) {
+        e.preventDefault();
+        e.stopPropagation();
+        return;
+    }
+
+    // માત્ર જરૂર પૂરતી જ Keys ની પરવાનગી
+    if (lower === "a" || key === "1") {
+        e.preventDefault();
+        selectOptionByKey(0);
+    } else if (lower === "b" || key === "2") {
+        e.preventDefault();
+        selectOptionByKey(1);
+    } else if (lower === "c" || key === "3") {
+        e.preventDefault();
+        selectOptionByKey(2);
+    } else if (lower === "d" || key === "4") {
+        e.preventDefault();
+        selectOptionByKey(3);
+    } else if (key === "ArrowRight" || key === "Enter") {
+        e.preventDefault();
+        nextQuestion();
+    } else if (key === "ArrowLeft") {
+        e.preventDefault();
+        prevQuestion();
+    } else if (lower === "f") {
+        e.preventDefault();
+        toggleFlagCurrentQuestion();
+    } else {
+        // અન્ય બધી જ Keys (F1-F12, Tab, Space, Backspace, Escape વગેરે) બ્લોક
+        e.preventDefault();
+        e.stopPropagation();
+    }
+}, true);
+
+document.addEventListener("contextmenu", function(e) {
+    if (isQuizActive) e.preventDefault();
+});
+
+document.addEventListener("copy", function(e) {
+    if (isQuizActive) e.preventDefault();
+});
+
+document.addEventListener("cut", function(e) {
+    if (isQuizActive) e.preventDefault();
+});
+
+function selectOptionByKey(optIdx) {
+    const q = activeQuestions[currentQ];
+    if (!q || optIdx < 0 || optIdx >= q.options.length) return;
+    onOptionSelect(optIdx);
+    const radios = document.querySelectorAll('input[name="opt"]');
+    if (radios[optIdx]) radios[optIdx].checked = true;
+}
+
+/* પેજ લોડ થાય ત્યારે ચેક કરો કે વિદ્યાર્થીએ અગાઉ OTP થી લૉગિન કરેલ છે કે નહીં */
+window.onload = function() {
+    try {
+        const saved = localStorage.getItem("mockTestStudent");
+        if (saved) {
+            const u = JSON.parse(saved);
+            if (u && u.name && u.phone && u.email) {
+                studentName = u.name;
+                studentPhone = u.phone;
+                studentEmail = u.email;
+                openSetupScreen();
+            }
+        }
+    } catch (e) {
+        localStorage.removeItem("mockTestStudent");
+    }
+};
+
+function logoutStudent() {
+    if (confirm("શું આપ Logout કરીને બીજા વિદ્યાર્થી તરીકે લૉગિન કરવા માંગો છો?")) {
+        clearQuizDraft();
+        localStorage.removeItem("mockTestStudent");
+        location.reload();
+    }
+}
+
+function goBackToSetup() {
+    setQuizLockMode(false);
+    isPracticeWrongMode = false;
+    document.getElementById("resultScreen").style.display = "none";
+    openSetupScreen();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+    const isDark = document.body.classList.contains("dark-mode");
+    const btn = document.getElementById("themeToggleBtn");
+    btn.innerHTML = isDark ? '<i class="fa-solid fa-sun"></i> લાઈટ મોડ' : '<i class="fa-solid fa-moon"></i> ડાર્ક મોડ';
+}
+
+function showNotice(msg, type = "info") {
+    const box = document.getElementById("noticeMsg");
+    box.className = "msg-box " + (type === "error" ? "msg-error" : "msg-info");
+    box.innerText = msg;
+    box.style.display = "block";
+    setTimeout(() => { box.style.display = "none"; }, 6000);
+}
+
+/* ૧. ઑથેન્ટિકેશન & OTP (એક જ વાર) */
+function requestOTP() {
+    studentName = document.getElementById("name").value.trim();
+    studentPhone = document.getElementById("phone").value.trim();
+    studentEmail = document.getElementById("email").value.trim();
+
+    if (!studentName || studentPhone.length < 10 || !studentEmail.includes("@")) {
+        showNotice("કૃપા કરીને પૂરું નામ, ૧૦ અંકનો સાચો મોબાઇલ નંબર અને માન્ય ઇમેઇલ દાખલ કરો.", "error");
+        return;
+    }
+
+    const btn = document.getElementById("getOtpBtn");
+    btn.disabled = true;
+    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> OTP મોકલાઈ રહ્યો છે...';
+
+    fetch(SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({
+            action: "sendOTP",
+            name: studentName,
+            email: studentEmail
+        })
+    })
+    .then(function() {
+        showNotice("આપના ઈમેઈલ પર ૪ અંકનો OTP મોકલવામાં આવ્યો છે. ઇનબોક્સ/સ્પામ તપાસો.", "info");
+        document.getElementById("otpContainer").style.display = "block";
+        btn.innerHTML = '<i class="fa-solid fa-rotate-right"></i> OTP ફરીથી મોકલો';
+        btn.disabled = false;
+    })
+    .catch(function() {
+        showNotice("OTP મોકલવામાં ક્ષતિ આવી. ફરી પ્રયાસ કરો.", "error");
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> OTP મેળવો અને આગળ વધો';
+    });
+}
+
+function verifyAndStart() {
+    const enteredOTP = document.getElementById("otpInput").value.trim();
+    if (enteredOTP.length !== 4) {
+        showNotice("કૃપા કરીને ૪ અંકનો સાચો OTP દાખલ કરો.", "error");
+        return;
+    }
+
+    const vBtn = document.getElementById("verifyBtn");
+    vBtn.disabled = true;
+    vBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> ચકાસણી ચાલુ છે...';
+
+    fetch(SCRIPT_URL, {
+        method: "POST",
+        body: JSON.stringify({
+            action: "verifyOTP",
+            email: studentEmail,
+            otp: enteredOTP
+        })
+    })
+    .then(res => res.json())
+    .then(data => {
+        if (data.status === "success" && data.verified) {
+            localStorage.setItem("mockTestStudent", JSON.stringify({
+                name: studentName,
+                phone: studentPhone,
+                email: studentEmail
+            }));
+            openSetupScreen();
+        } else {
+            showNotice("ખોટો OTP અથવા સમય વીતી ગયો છે! ફરી ચકાસો.", "error");
+            vBtn.disabled = false;
+            vBtn.innerHTML = '<i class="fa-solid fa-unlock-keyhole"></i> OTP ચકાસો અને આગળ વધો';
+        }
+    })
+    .catch(() => {
+        showNotice("ચકાસણીમાં ભૂલ થઈ. ફરી પ્રયાસ કરો.", "error");
+        vBtn.disabled = false;
+        vBtn.innerHTML = '<i class="fa-solid fa-unlock-keyhole"></i> OTP ચકાસો અને આગળ વધો';
+    });
+}
+
+/* ૧.૫ પ્રશ્ન સંખ્યા પસંદગી સ્ક્રીન + ઓટો-સેવ ડ્રાફ્ટ ચેક */
+function openSetupScreen() {
+    setQuizLockMode(false);
+    isPracticeWrongMode = false;
+
+    const existingDraft = loadQuizDraft();
+
+    // જો કુલ પ્રશ્નો ૫૦ કે તેથી ઓછા હોય અને કોઈ અધૂરો ડ્રાફ્ટ ન હોય, તો સીધો જ આખો ટેસ્ટ શરૂ થઈ જશે
+    if (questions.length <= 65 && !existingDraft) {
+        startIndex = 0;
+        isFreshRestart = true;
+        document.getElementById("loginScreen").style.display = "none";
+        document.getElementById("setupScreen").style.display = "none";
+        document.getElementById("resultScreen").style.display = "none";
+        document.getElementById("qCountInput").value = questions.length;
+        startCustomQuiz();
+        return;
+    }
+
+    document.getElementById("loginScreen").style.display = "none";
+    document.getElementById("quizScreen").style.display = "none";
+    document.getElementById("resultScreen").style.display = "none";
+    document.getElementById("setupScreen").style.display = "block";
+
+    document.getElementById("setupStudentName").innerText = studentName;
+    document.getElementById("setupStudentEmail").innerText = `📧 ${studentEmail} | 📱 ${studentPhone}`;
+
+    // અધૂરો ઓટો-સેવ ડ્રાફ્ટ બતાવવો
+    const draftBox = document.getElementById("draftResumeBox");
+    if (existingDraft) {
+        const answeredInDraft = existingDraft.userAnswers.filter(a => a !== null).length;
+        const rangeEnd = existingDraft.startIndex + existingDraft.count;
+        document.getElementById("draftResumeText").innerHTML =
+            `💾 તમારો અધૂરો ટેસ્ટ ઓટો-સેવ થયેલ છે! (પ્રશ્ન ${existingDraft.startIndex + 1} થી ${rangeEnd})<br>` +
+            `અત્યાર સુધી આપેલા જવાબ: <strong>${answeredInDraft} / ${existingDraft.count}</strong> | છેલ્લે સેવ સમય: ${existingDraft.savedAt || ""}`;
+        draftBox.style.display = "block";
+    } else {
+        draftBox.style.display = "none";
+    }
+
+    const infoBox = document.getElementById("progressInfoBox");
+    const startBtn = document.getElementById("startCustomQuizBtn");
+    const quickDiv = document.getElementById("quickBtns");
+    const qInput = document.getElementById("qCountInput");
+
+    infoBox.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Google Sheet માંથી તમારી પ્રગતિ તપાસાઈ રહી છે...';
+    startBtn.disabled = true;
+    quickDiv.innerHTML = "";
+
+    fetch(SCRIPT_URL, {
+        method: "POST",
+        body: JSON.stringify({
+            action: "getTestProgress",
+            email: studentEmail,
+            testFileName: TEST_FILE_NAME
+        })
+    })
+    .then(res => res.json())
+    .then(data => {
+        const total = questions.length;
+        const completed = Math.min(total, Number(data.completedCount) || 0);
+        const remaining = total - completed;
+        const pctDone = Math.round((completed / total) * 100);
+        prevCorrectCount = Number(data.cumulativeCorrect) || 0;
+
+        if (remaining <= 0) {
+            isFreshRestart = true;
+            startIndex = 0;
+            prevCorrectCount = 0;
+            infoBox.innerHTML = `
+                🎉 <strong>અભિનંદન!</strong> તમે આ ટેસ્ટના બધા જ <strong>${total} પ્રશ્નો</strong> પૂર્ણ કરી દીધા છે.<br>
+                અગાઉનું કુલ પરિણામ: <strong style="color:#10b981;">${data.cumulativeCorrect} / ${total} (${data.finalPercent})</strong>
+                <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width: 100%;"></div></div>
+                <div style="margin-top: 8px; color: #2563eb; font-weight: 700;">પ્રેક્ટિસ માટે ફરીથી પ્રશ્ન ૧ થી શરૂ કરી શકો છો:</div>
+            `;
+            qInput.min = 1;
+            qInput.max = total;
+            qInput.value = total;
+            [20, 25, 50, total].filter((v, i, a) => v <= total && a.indexOf(v) === i)
+                .forEach(n => addQuickBtn(n, n === total ? `બધા (${total})` : `${n} પ્રશ્નો`));
+        } else {
+            isFreshRestart = false;
+            startIndex = completed;
+            infoBox.innerHTML = `
+                📚 કુલ પ્રશ્નો: <strong>${total}</strong> &nbsp;|&nbsp; પૂર્ણ: <strong style="color:#10b981;">${completed}</strong> &nbsp;|&nbsp; બાકી: <strong style="color:#ef4444;">${remaining}</strong>
+                <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width: ${pctDone}%;"></div></div>
+                <div style="margin-top: 8px; color: var(--heading-color); font-weight: 700;">
+                    👉 હવે તમારો ટેસ્ટ <strong>પ્રશ્ન ${startIndex + 1} થી</strong> ક્રમ મુજબ આગળ વધશે.
+                </div>
+            `;
+            qInput.min = 1;
+            qInput.max = remaining;
+            qInput.value = Math.min(25, remaining);
+            const presets = [10, 20, 25, 50, remaining].filter((v, i, a) => v >= 1 && v <= remaining && a.indexOf(v) === i);
+            presets.forEach(n => addQuickBtn(n, n === remaining ? `બાકી બધા (${n})` : `${n} પ્રશ્નો`));
+        }
+        startBtn.disabled = false;
+    })
+    .catch(() => {
+        isFreshRestart = false;
+        startIndex = 0;
+        prevCorrectCount = 0;
+        const total = questions.length;
+        infoBox.innerHTML = `📚 આ પ્રશ્નબેંકમાં કુલ <strong>${total} પ્રશ્નો</strong> છે.<br>તમે કેટલા પ્રશ્નો સાથે ટેસ્ટ આપવા માંગો છો તે નીચે લખો:`;
+        qInput.min = 1;
+        qInput.max = total;
+        qInput.value = Math.min(25, total);
+        [20, 25, 50, total].filter((v, i, a) => v <= total && a.indexOf(v) === i)
+            .forEach(n => addQuickBtn(n, `${n} પ્રશ્નો`));
+        startBtn.disabled = false;
+    });
+}
+
+function resumeSavedDraft() {
+    const draft = loadQuizDraft();
+    if (!draft) return;
+
+    isPracticeWrongMode = false;
+    startIndex = draft.startIndex || 0;
+    isFreshRestart = Boolean(draft.isFreshRestart);
+    activeQuestions = questions.slice(startIndex, startIndex + draft.count);
+    userAnswers = draft.userAnswers.slice(0, activeQuestions.length);
+    flaggedQuestions = (draft.flaggedQuestions || []).slice(0, activeQuestions.length);
+    while (userAnswers.length < activeQuestions.length) userAnswers.push(null);
+    while (flaggedQuestions.length < activeQuestions.length) flaggedQuestions.push(false);
+    currentQ = Math.min(draft.currentQ || 0, activeQuestions.length - 1);
+    baseElapsedSeconds = Number(draft.elapsedSeconds) || 0;
+
+    launchQuizScreen(`પ્રશ્ન પેલેટ (પ્રશ્ન ${startIndex + 1} થી ${startIndex + activeQuestions.length})`);
+    showNotice("તમારો અધૂરો ટેસ્ટ જ્યાંથી અટક્યો હતો ત્યાંથી જ ફરી શરૂ થઈ ગયો છે!", "info");
+}
+
+function discardSavedDraft() {
+    if (confirm("શું આપ અધૂરો ઓટો-સેવ ડ્રાફ્ટ કાઢી નાખવા માંગો છો?")) {
+        clearQuizDraft();
+        document.getElementById("draftResumeBox").style.display = "none";
+        if (questions.length <= 65) {
+            openSetupScreen();
+        }
+    }
+}
+
+function addQuickBtn(num, label) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "quick-btn";
+    btn.innerText = label;
+    btn.onclick = () => {
+        document.getElementById("qCountInput").value = num;
+    };
+    document.getElementById("quickBtns").appendChild(btn);
+}
+
+function startCustomQuiz() {
+    const maxAllowed = questions.length - startIndex;
+    const count = parseInt(document.getElementById("qCountInput").value, 10);
+
+    if (isNaN(count) || count < 1 || count > maxAllowed) {
+        showNotice(`કૃપા કરીને ૧ થી ${maxAllowed} ની વચ્ચેનો સાચો નંબર દાખલ કરો.`, "error");
+        return;
+    }
+
+    isPracticeWrongMode = false;
+    clearQuizDraft();
+    activeQuestions = questions.slice(startIndex, startIndex + count);
+    userAnswers = new Array(activeQuestions.length).fill(null);
+    flaggedQuestions = new Array(activeQuestions.length).fill(false);
+    currentQ = 0;
+    baseElapsedSeconds = 0;
+
+    launchQuizScreen(`પ્રશ્ન પેલેટ (પ્રશ્ન ${startIndex + 1} થી ${startIndex + activeQuestions.length})`);
+    saveQuizDraft();
+}
+
+/* 🔄 માત્ર ખોટા પડેલા પ્રશ્નોનો પ્રેક્ટિસ ટેસ્ટ */
+function startWrongQuestionsPractice() {
+    if (!lastWrongQuestions || lastWrongQuestions.length === 0) return;
+
+    isPracticeWrongMode = true;
+    activeQuestions = lastWrongQuestions.slice();
+    userAnswers = new Array(activeQuestions.length).fill(null);
+    flaggedQuestions = new Array(activeQuestions.length).fill(false);
+    currentQ = 0;
+    baseElapsedSeconds = 0;
+
+    launchQuizScreen(`પ્રેક્ટિસ પેલેટ (${activeQuestions.length} ખોટા પ્રશ્નો)`);
+}
+
+function launchQuizScreen(paletteTitle) {
+    document.getElementById("setupScreen").style.display = "none";
+    document.getElementById("resultScreen").style.display = "none";
+    document.getElementById("quizScreen").style.display = "block";
+    document.getElementById("practiceModeBanner").style.display = isPracticeWrongMode ? "block" : "none";
+    document.getElementById("paletteTitleText").innerText = paletteTitle;
+
+    initQuestionPalette();
+    startTime = new Date();
+    clearInterval(timerInterval);
+    updateTimer();
+    timerInterval = setInterval(updateTimer, 1000);
+    setQuizLockMode(true);
+    loadQuestion();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* ૨. ટાઈમર */
+function updateTimer() {
+    const elapsed = baseElapsedSeconds + Math.floor((new Date() - startTime) / 1000);
+    const mins = String(Math.floor(elapsed / 60)).padStart(2, '0');
+    const secs = String(elapsed % 60).padStart(2, '0');
+    document.getElementById("timerDisplay").innerText = `${mins}:${secs}`;
+    if (elapsed > 0 && elapsed % 5 === 0) {
+        saveQuizDraft();
+    }
+}
+
+/* ૩. પ્રશ્ન પેલેટ */
+function initQuestionPalette() {
+    const container = document.getElementById("questionGridContainer");
+    container.innerHTML = "";
+    for (let i = 0; i < activeQuestions.length; i++) {
+        const pill = document.createElement("div");
+        pill.className = "q-pill";
+        pill.id = `qPill_${i}`;
+        pill.innerText = isPracticeWrongMode ? (i + 1) : (startIndex + i + 1);
+        pill.onclick = () => jumpToQuestion(i);
+        container.appendChild(pill);
+    }
+    updatePaletteStats();
+}
+
+function updatePaletteStats() {
+    for (let i = 0; i < activeQuestions.length; i++) {
+        const pill = document.getElementById(`qPill_${i}`);
+        if (!pill) continue;
+        pill.className = "q-pill";
+
+        if (i === currentQ) {
+            pill.classList.add("status-current");
+        }
+        if (flaggedQuestions[i]) {
+            pill.classList.add("status-flagged");
+        } else if (userAnswers[i] !== null) {
+            pill.classList.add("status-answered");
+        }
+    }
+    const totalAns = userAnswers.filter(a => a !== null).length;
+    document.getElementById("answeredCountBadge").innerText = `${totalAns} / ${activeQuestions.length} પૂર્ણ`;
+}
+
+function jumpToQuestion(idx) {
+    currentQ = idx;
+    loadQuestion();
+    saveQuizDraft();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* ૪. પ્રશ્ન લોડિંગ અને Flagging */
+function loadQuestion() {
+    const q = activeQuestions[currentQ];
+    if (isPracticeWrongMode) {
+        document.getElementById("qProgress").innerText = `પ્રેક્ટિસ પ્રશ્ન ${currentQ + 1} / ${activeQuestions.length}`;
+    } else {
+        const realQNum = startIndex + currentQ + 1;
+        document.getElementById("qProgress").innerText = `પ્રશ્ન ${realQNum} / ${questions.length} (આ તબક્કો: ${currentQ + 1}/${activeQuestions.length})`;
+    }
+    document.getElementById("unitBadge").innerText = `📘 ${q.unit}`;
+    document.getElementById("questionText").innerText = q.q;
+
+    const flagBtn = document.getElementById("flagBtn");
+    if (flaggedQuestions[currentQ]) {
+        flagBtn.className = "btn-flag active-flag";
+        flagBtn.innerHTML = '<i class="fa-solid fa-bookmark"></i> Flag કરેલ છે 🚩';
+    } else {
+        flagBtn.className = "btn-flag";
+        flagBtn.innerHTML = '<i class="fa-regular fa-bookmark"></i> Flag (રિવ્યુ માટે)';
+    }
+
+    const optContainer = document.getElementById("optionsContainer");
+    optContainer.innerHTML = "";
+
+    q.options.forEach((opt, idx) => {
+        const label = document.createElement("label");
+        label.className = "option-label";
+        const isChecked = userAnswers[currentQ] === idx ? "checked" : "";
+        label.innerHTML = `
+            <input type="radio" name="opt" value="${idx}" ${isChecked} onchange="onOptionSelect(${idx})">
+            <span><strong>(${String.fromCharCode(65 + idx)})</strong> ${opt}</span>
+        `;
+        optContainer.appendChild(label);
+    });
+
+    document.getElementById("prevBtn").style.visibility = (currentQ === 0) ? "hidden" : "visible";
+    document.getElementById("nextBtn").innerHTML = (currentQ === activeQuestions.length - 1)
+        ? '<i class="fa-solid fa-flag-checkered"></i> કસોટી પૂર્ણ કરો'
+        : 'આગળ <i class="fa-solid fa-arrow-right"></i>';
+
+    updatePaletteStats();
+}
+
+function onOptionSelect(idx) {
+    userAnswers[currentQ] = idx;
+    updatePaletteStats();
+    saveQuizDraft();
+}
+
+function toggleFlagCurrentQuestion() {
+    flaggedQuestions[currentQ] = !flaggedQuestions[currentQ];
+    loadQuestion();
+    saveQuizDraft();
+}
+
+function prevQuestion() {
+    if (currentQ > 0) {
+        currentQ--;
+        loadQuestion();
+        saveQuizDraft();
+    }
+}
+
+function nextQuestion() {
+    if (currentQ < activeQuestions.length - 1) {
+        currentQ++;
+        loadQuestion();
+        saveQuizDraft();
+    } else {
+        confirmSubmitQuiz();
+    }
+}
+
+function confirmSubmitQuiz() {
+    const unans = userAnswers.filter(a => a === null).length;
+    const flagCount = flaggedQuestions.filter(f => f === true).length;
+
+    let msg = isPracticeWrongMode
+        ? "શું આપ પ્રેક્ટિસ ટેસ્ટ સબમિટ કરવા માંગો છો?"
+        : "શું આપ ખરેખર આ તબક્કાની કસોટી સબમિટ કરવા માંગો છો?";
+    if (unans > 0 || flagCount > 0) {
+        msg = `ધ્યાન આપો:
+- ${unans} પ્રશ્નોના ઉત્તર બાકી છે.
+- ${flagCount} પ્રશ્નો Flag કરેલા છે.
+
+શું આપ કસોટી સબમિટ કરવા માંગો છો?`;
+    }
+
+    if (confirm(msg)) {
+        submitQuiz();
+    }
+}
+
+/* ૫. સબમિશન અને પરિણામ */
+function submitQuiz() {
+    clearInterval(timerInterval);
+    setQuizLockMode(false);
+
+    const elapsed = baseElapsedSeconds + Math.floor((new Date() - startTime) / 1000);
+    const mins = Math.floor(elapsed / 60);
+    const secs = elapsed % 60;
+    const formattedTime = `${mins} મિનિટ ${secs} સેકન્ડ`;
+
+    let score = 0;
+    let wrongIndices = [];
+    lastWrongQuestions = [];
+    activeQuestions.forEach((q, i) => {
+        if (userAnswers[i] === q.ans) {
+            score++;
+        } else {
+            wrongIndices.push(i);
+            lastWrongQuestions.push(q);
+        }
+    });
+    const percent = ((score / activeQuestions.length) * 100).toFixed(2);
+    const flagCount = flaggedQuestions.filter(f => f === true).length;
+    const rangeText = isPracticeWrongMode
+        ? `પ્રેક્ટિસ (${activeQuestions.length} ખોટા પ્રશ્નો)`
+        : `${startIndex + 1} થી ${startIndex + activeQuestions.length}`;
+
+    if (!isPracticeWrongMode) {
+        clearQuizDraft();
+    }
+
+    document.getElementById("quizScreen").style.display = "none";
+    document.getElementById("resultScreen").style.display = "block";
+
+    document.getElementById("resName").innerText = studentName;
+    document.getElementById("resPhone").innerText = studentPhone;
+    document.getElementById("resTime").innerText = `${mins}m ${secs}s`;
+    document.getElementById("resScore").innerText = `${score} / ${activeQuestions.length}`;
+    document.getElementById("resPercent").innerText = `${percent}% (${rangeText})`;
+    document.getElementById("resCorrectCount").innerText = score;
+    document.getElementById("resWrongCount").innerText = activeQuestions.length - score;
+    document.getElementById("resFlagCount").innerText = flagCount;
+
+    // ૧. એકમ-વાર વિશ્લેષણ (Unit-wise Report)
+    renderUnitWiseReport();
+
+    // ૨. માત્ર ખોટા પડેલા પ્રશ્નો (+ Retry બટન)
+    renderWrongQuestions(wrongIndices);
+
+    // ૩. આપેલા જવાબો સાથેનું પ્રશ્નપત્ર
+    renderFullAnswerKey();
+
+    // ૪. મૂળ પ્રશ્નપત્ર (Blank Question Paper)
+    renderBlankPaper();
+
+    // ૫. મુખ્ય ટેસ્ટ હોય તો જ Google Sheet માં સેવ કરવું
+    if (isPracticeWrongMode) {
+        document.getElementById("cumulativeStatusBox").innerHTML = `
+            🛠️ <strong>પ્રેક્ટિસ મોડ પૂર્ણ!</strong><br>
+            <span style="font-size: 13px; color: var(--subheading-color);">આ માત્ર ખોટા પ્રશ્નોના મહાવરા માટે હતો, તેથી તમારા મુખ્ય Google Sheet પરિણામમાં કોઈ ફેરફાર થયો નથી.</span>
+        `;
+        document.getElementById("continueNextPhaseBtn").innerHTML = '<i class="fa-solid fa-house"></i> મુખ્ય ટેસ્ટ સેટઅપ પર પાછા જાઓ';
+    } else {
+        document.getElementById("cumulativeStatusBox").innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Google Sheet માં પરિણામ સેવ થઈ રહ્યું છે...';
+        prepareAndSendBackendResult(score, percent, formattedTime, elapsed, rangeText);
+    }
+
+    switchResultTab('wrong');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* 📊 એકમ-વાર વિશ્લેષણ (Unit-wise Weak Area Report) */
+function renderUnitWiseReport() {
+    const unitMap = {};
+    activeQuestions.forEach((q, i) => {
+        const rawUnit = q.unit || "અન્ય";
+        const mainUnit = rawUnit.split("(")[0].trim();
+        if (!unitMap[mainUnit]) {
+            unitMap[mainUnit] = { total: 0, correct: 0 };
+        }
+        unitMap[mainUnit].total++;
+        if (userAnswers[i] === q.ans) {
+            unitMap[mainUnit].correct++;
+        }
+    });
+
+    const entries = Object.entries(unitMap);
+    const card = document.getElementById("unitReportCard");
+    const list = document.getElementById("unitReportList");
+    list.innerHTML = "";
+
+    if (entries.length === 0) {
+        card.style.display = "none";
+        return;
+    }
+
+    card.style.display = "block";
+    entries.forEach(([uName, stats]) => {
+        const pct = Math.round((stats.correct / stats.total) * 100);
+        let color = "#ef4444", statusLabel = "🔴 પુનરાવર્તન જરૂરી";
+        if (pct >= 80) {
+            color = "#10b981";
+            statusLabel = "🟢 મજબૂત";
+        } else if (pct >= 60) {
+            color = "#f59e0b";
+            statusLabel = "🟡 મધ્યમ";
+        }
+
+        const row = document.createElement("div");
+        row.className = "unit-row";
+        row.innerHTML = `
+            <div class="unit-row-head">
+                <span>📘 ${uName}</span>
+                <span style="display:flex; align-items:center; gap:8px;">
+                    <strong>${stats.correct} / ${stats.total} (${pct}%)</strong>
+                    <span class="unit-status-pill" style="background:${color};">${statusLabel}</span>
+                </span>
+            </div>
+            <div class="unit-bar-bg">
+                <div class="unit-bar-fill" style="width:${pct}%; background:${color};"></div>
+            </div>
+        `;
+        list.appendChild(row);
+    });
+}
+
+function switchResultTab(tabName) {
+    document.getElementById("tabBtnWrong").classList.remove("active-tab");
+    document.getElementById("tabBtnAnswers").classList.remove("active-tab");
+    document.getElementById("tabBtnBlank").classList.remove("active-tab");
+
+    document.getElementById("tabContentWrong").style.display = "none";
+    document.getElementById("tabContentAnswers").style.display = "none";
+    document.getElementById("tabContentBlank").style.display = "none";
+
+    if (tabName === "wrong") {
+        document.getElementById("tabBtnWrong").classList.add("active-tab");
+        document.getElementById("tabContentWrong").style.display = "block";
+    } else if (tabName === "answers") {
+        document.getElementById("tabBtnAnswers").classList.add("active-tab");
+        document.getElementById("tabContentAnswers").style.display = "block";
+    } else if (tabName === "blank") {
+        document.getElementById("tabBtnBlank").classList.add("active-tab");
+        document.getElementById("tabContentBlank").style.display = "block";
+    }
+}
+
+function renderWrongQuestions(wrongIndices) {
+    const container = document.getElementById("wrongQuestionsList");
+    container.innerHTML = "";
+
+    if (wrongIndices.length === 0) {
+        container.innerHTML = `
+            <div style="text-align: center; padding: 35px; background: var(--container-bg); border-radius: 12px; border: 2px solid #10b981;">
+                <i class="fa-solid fa-circle-check fa-3x" style="color: #10b981; margin-bottom: 12px;"></i>
+                <h3 style="color: #065f46; font-size: 18px;">અભિનંદન! તમારો એક પણ પ્રશ્ન ખોટો પડ્યો નથી!</h3>
+                <p style="color: var(--subheading-color); font-size: 13.5px; margin-top: 6px;">આપે ${activeQuestions.length} માંથી ${activeQuestions.length} સંપૂર્ણ ગુણ મેળવી શ્રેષ્ઠ પ્રદર્શન કરેલ છે.</p>
+            </div>
+        `;
+        return;
+    }
+
+    // 🔄 માત્ર ખોટા પ્રશ્નોનો પ્રેક્ટિસ ટેસ્ટ બટન
+    const retryBanner = document.createElement("div");
+    retryBanner.className = "retry-wrong-banner";
+    retryBanner.innerHTML = `
+        <div style="font-size: 14px; font-weight: 800; color: var(--heading-color);">
+            ❌ કુલ ${wrongIndices.length} પ્રશ્નો ખોટા પડ્યા છે. ભૂલો સુધારવા માટે માત્ર આ પ્રશ્નોનો મહાવરો કરો:
+        </div>
+        <button type="button" class="btn-gradient" onclick="startWrongQuestionsPractice()" style="width: auto; padding: 9px 16px; font-size: 13.5px; background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);">
+            <i class="fa-solid fa-rotate"></i> ખોટા પ્રશ્નોનો જ ફરી ટેસ્ટ આપો (${wrongIndices.length})
+        </button>
+    `;
+    container.appendChild(retryBanner);
+
+    wrongIndices.forEach((i) => {
+        const q = activeQuestions[i];
+        const userChoiceText = userAnswers[i] !== null ? q.options[userAnswers[i]] : "જવાબ આપ્યો નથી (ખાલી છોડેલ)";
+        const correctChoiceText = q.options[q.ans];
+
+        const item = document.createElement("div");
+        item.className = "review-item is-wrong";
+        item.innerHTML = `
+            <p style="font-weight: 800; font-size: 15px; margin-bottom: 8px; white-space: pre-wrap; tab-size: 4;">${q.q}</p>
+            <p style="margin: 4px 0; font-weight: 700; color: #b91c1c;">
+                ❌ તમારો ઉત્તર: ${userChoiceText}
+            </p>
+            <p style="margin: 4px 0; font-weight: 700; color: #047857;">
+                ✅ સાચો ઉત્તર: <strong>(${String.fromCharCode(65 + q.ans)}) ${correctChoiceText}</strong>
+            </p>
+            <div class="exp-box">
+                <div style="font-size: 11.5px; font-weight: 800; color: #2563eb; margin-bottom: 3px;">📘 ${q.unit}</div>
+                <strong>વિગતવાર સમજૂતી:</strong> ${q.exp}
+            </div>
+        `;
+        container.appendChild(item);
+    });
+}
+
+function renderFullAnswerKey() {
+    const container = document.getElementById("allAnswersList");
+    container.innerHTML = "";
+
+    activeQuestions.forEach((q, i) => {
+        const isCorrect = (userAnswers[i] === q.ans);
+        const userChoiceText = userAnswers[i] !== null ? q.options[userAnswers[i]] : "જવાબ આપ્યો નથી";
+
+        const item = document.createElement("div");
+        item.className = "review-item " + (isCorrect ? "is-correct" : "is-wrong");
+        item.innerHTML = `
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:6px; gap:8px;">
+                <span style="font-weight: 800; font-size: 15px; white-space: pre-wrap; tab-size: 4;">${q.q}</span>
+                <span style="font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 6px; background:${isCorrect ? '#10b981' : '#ef4444'}; color:white; white-space:nowrap;">
+                    ${isCorrect ? '✅ સાચો' : '❌ ખોટો'}
+                </span>
+            </div>
+            <div style="margin: 6px 0; font-size: 13.5px;">
+                ${q.options.map((opt, oIdx) => `
+                    <div style="padding: 2px 0; ${oIdx === q.ans ? 'font-weight:bold; color:#047857;' : ''}">
+                        (${String.fromCharCode(65 + oIdx)}) ${opt} ${oIdx === q.ans ? '⭐ (સાચો ઉત્તર)' : ''}
+                    </div>
+                `).join('')}
+            </div>
+            <p style="margin: 6px 0; font-weight: 700;">
+                તમે પસંદ કરેલ જવાબ: <span style="color:${isCorrect ? '#047857' : '#b91c1c'};">${userChoiceText}</span>
+            </p>
+            <div class="exp-box">
+                <div style="font-size: 11.5px; font-weight: 800; color: #2563eb; margin-bottom: 3px;">📘 ${q.unit}</div>
+                <strong>સમજૂતી:</strong> ${q.exp}
+            </div>
+        `;
+        container.appendChild(item);
+    });
+}
+
+function renderBlankPaper() {
+    const container = document.getElementById("blankQuestionsList");
+    const headerTitle = isPracticeWrongMode
+        ? `📝 પ્રેક્ટિસ પ્રશ્નપત્ર (${activeQuestions.length} પ્રશ્નો)`
+        : `📝 મૂળ પ્રશ્નપત્ર (પ્રશ્ન ${startIndex + 1} થી ${startIndex + activeQuestions.length})`;
+    container.innerHTML = `
+        <div style="background: var(--card-gradient); padding: 14px; border-radius: 10px; margin-bottom: 14px; border: 1.5px solid var(--border-color); text-align: center;">
+            <h3 style="color: var(--heading-color); font-size: 16px; font-weight: 800;">${headerTitle}</h3>
+            <p style="color: var(--subheading-color); font-size: 12.5px;">આ પ્રશ્નપત્રમાં કોઈપણ જવાબ ટીક કરેલ નથી. તમે સ્વ-અધ્યયન કે પુનરાવર્તન માટે તેનો ઉપયોગ કરી શકો છો.</p>
+        </div>
+    `;
+
+    activeQuestions.forEach((q) => {
+        const box = document.createElement("div");
+        box.className = "blank-q-card";
+        box.innerHTML = `
+            <div style="font-weight: 800; font-size: 14.5px; margin-bottom: 8px; color: var(--heading-color); white-space: pre-wrap; tab-size: 4;">${q.q}</div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 13.5px; color: var(--text-color);">
+                ${q.options.map((opt, oIdx) => `
+                    <div style="background: var(--option-bg); padding: 7px 10px; border-radius: 6px; border: 1px solid var(--border-color);">
+                        <strong>(${String.fromCharCode(65 + oIdx)})</strong> ${opt}
+                    </div>
+                `).join('')}
+            </div>
+        `;
+        container.appendChild(box);
+    });
+}
+
+function updateCumulativeBanner(cumScoreText, remainingQ, overallStatus) {
+    const box = document.getElementById("cumulativeStatusBox");
+    const nextBtn = document.getElementById("continueNextPhaseBtn");
+
+    if (remainingQ <= 0) {
+        box.innerHTML = `
+            🏆 <strong>સંપૂર્ણ ટેસ્ટ (૧૦૦%) પૂર્ણ!</strong><br>
+            કુલ સંયુક્ત ગુણ: <strong style="color:#10b981; font-size:16px;">${cumScoreText}</strong> &nbsp;|&nbsp; ફાઇનલ સ્થિતિ: <strong style="color:#2563eb;">${overallStatus}</strong>
+        `;
+        nextBtn.innerHTML = (questions.length <= 65)
+            ? '<i class="fa-solid fa-rotate-right"></i> ફરીથી પ્રેક્ટિસ ટેસ્ટ આપો'
+            : '<i class="fa-solid fa-rotate-right"></i> ફરીથી પ્રેક્ટિસ માટે સેટઅપ પર જાઓ';
+    } else {
+        box.innerHTML = `
+            📊 <strong>અત્યાર સુધીની કુલ પ્રગતિ:</strong> સંયુક્ત ગુણ: <strong style="color:#0f766e;">${cumScoreText}</strong> &nbsp;|&nbsp; બાકી પ્રશ્નો: <strong style="color:#ef4444;">${remainingQ}</strong><br>
+            <span style="font-size: 12.5px; color: var(--subheading-color);">બધા જ ${questions.length} પ્રશ્નો પૂરા થયા પછી આખા ટેસ્ટની ફાઇનલ ટકાવારી Google Sheet માં બતાવવામાં આવશે.</span>
+        `;
+        nextBtn.innerHTML = `<i class="fa-solid fa-forward"></i> આગળના બાકી પ્રશ્નો (${remainingQ}) નો ટેસ્ટ આપો`;
+    }
+}
+
+function prepareAndSendBackendResult(score, percent, formattedTime, elapsedSeconds, rangeText) {
+    let emailReviewHtml = "";
+
+    activeQuestions.forEach((q, i) => {
+        const isCorrect = (userAnswers[i] === q.ans);
+        const userChoiceText = userAnswers[i] !== null ? q.options[userAnswers[i]] : "જવાબ આપ્યો નથી";
+        const correctChoiceText = q.options[q.ans];
+
+        emailReviewHtml += `
+            <div style="border: 1px solid #cbd5e1; border-radius: 6px; padding: 12px; margin-bottom: 12px; background-color: ${isCorrect ? '#f0fdf4' : '#fff1f2'};">
+                <p style="margin: 0 0 6px 0; font-weight: bold; color: #1e293b; white-space: pre-wrap;">${q.q}</p>
+                <p style="margin: 3px 0; color: ${isCorrect ? '#166534' : '#9f1239'};">
+                    <strong>પરીક્ષાર્થીનો ઉત્તર:</strong> ${userChoiceText} ${isCorrect ? '✅' : '❌'}
+                </p>
+                ${!isCorrect ? `<p style="margin: 3px 0; color: #166534; font-weight: bold;"><strong>સાચો ઉત્તર:</strong> (${String.fromCharCode(65 + q.ans)}) ${correctChoiceText}</p>` : ''}
+                <div style="background-color: #f8fafc; padding: 8px; border-radius: 4px; margin-top: 6px; font-size: 12.5px; border-left: 3px solid #2563eb;">
+                    <div style="color: #1e40af; font-weight: bold; margin-bottom: 2px;">📘 ${q.unit}</div>
+                    <strong>સમજૂતી:</strong> ${q.exp}
+                </div>
+            </div>
+        `;
+    });
+
+    const localCompleted = Math.min(questions.length, startIndex + activeQuestions.length);
+    const localRemaining = Math.max(0, questions.length - localCompleted);
+    const localCumCorrect = (isFreshRestart ? 0 : prevCorrectCount) + score;
+    const localCumText = `${localCumCorrect} / ${localCompleted}`;
+    const localStatus = localRemaining === 0
+        ? `પૂર્ણ ✅ (${((localCumCorrect / questions.length) * 100).toFixed(2)}%)`
+        : `ચાલુ (${localRemaining} બાકી)`;
+
+    fetch(SCRIPT_URL, {
+        method: "POST",
+        body: JSON.stringify({
+            action: "submitResult",
+            dateTime: new Date().toLocaleString('gu-IN', { timeZone: 'Asia/Kolkata' }),
+            name: studentName,
+            phone: studentPhone,
+            email: studentEmail,
+            timeTaken: formattedTime,
+            elapsedSeconds: elapsedSeconds,
+            score: `${score} / ${activeQuestions.length}`,
+            batchScore: score,
+            percentage: `${percent}%`,
+            totalQuestions: questions.length,
+            selectedQuestions: activeQuestions.length,
+            questionRange: rangeText,
+            isFreshRestart: isFreshRestart,
+            subject: TEST_SUBJECT,
+            detailedReviewHtml: emailReviewHtml,
+            repoName: REPO_NAME,
+            testFileName: TEST_FILE_NAME,
+            testUploadDate: TEST_UPLOAD_DATE
+        })
+    })
+    .then(res => res.json())
+    .then(data => {
+        if (data && data.status === "success") {
+            updateCumulativeBanner(data.cumulativeScore || localCumText, Number(data.remainingQuestions ?? localRemaining), data.overallStatus || localStatus);
+        } else {
+            updateCumulativeBanner(localCumText, localRemaining, localStatus);
+        }
+    })
+    .catch(() => {
+        updateCumulativeBanner(localCumText, localRemaining, localStatus);
+    });
+}
+</script>
+</body>
+</html>
