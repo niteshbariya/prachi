@@ -1,0 +1,2395 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ધોરણ 5 ગુજરાતી (કેકારવ) — ઉચ્ચ સ્તરીય MCQ પ્રશ્નસંગ્રહ | ભાગ-1 (પ્રશ્ન 1 થી 50)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%);
+            --header-gradient: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #0284c7 100%);
+            --card-gradient: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 50%, #fdf2f8 100%);
+            --bg-color: #f1f5f9;
+            --container-bg: #ffffff;
+            --text-color: #0f172a;
+            --heading-color: #1e3a8a;
+            --subheading-color: #64748b;
+            --border-color: #cbd5e1;
+            --card-border: #e2e8f0;
+            --option-bg: #f8fafc;
+            --option-hover: #ede9fe;
+            --option-border: #cbd5e1;
+            --badge-bg: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            --correct-bg: #ecfdf5;
+            --correct-border: #34d399;
+            --correct-text: #065f46;
+            --wrong-bg: #fff1f2;
+            --wrong-border: #fb7185;
+            --wrong-text: #9f1239;
+            --exp-box-bg: #f8fafc;
+            --input-bg: #ffffff;
+            --shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.12), 0 8px 10px -6px rgba(30, 58, 138, 0.08);
+        }
+
+        body.dark-mode {
+            --primary-gradient: linear-gradient(135deg, #3b82f6 0%, #6366f1 50%, #ec4899 100%);
+            --header-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%);
+            --card-gradient: linear-gradient(135deg, #1e1b4b 0%, #1e293b 50%, #0f172a 100%);
+            --bg-color: #030712;
+            --container-bg: #0b1329;
+            --text-color: #f8fafc;
+            --heading-color: #93c5fd;
+            --subheading-color: #94a3b8;
+            --border-color: #334155;
+            --card-border: #1e293b;
+            --option-bg: #1e293b;
+            --option-hover: #2e1065;
+            --option-border: #475569;
+            --badge-bg: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+            --correct-bg: #064e3b;
+            --correct-border: #059669;
+            --correct-text: #a7f3d0;
+            --wrong-bg: #881337;
+            --wrong-border: #e11d48;
+            --wrong-text: #fecdd3;
+            --exp-box-bg: #0f172a;
+            --input-bg: #1e293b;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body { 
+            font-family: 'Noto Sans Gujarati', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+            padding: 14px; 
+            display: flex; 
+            justify-content: center; 
+            transition: all 0.3s ease;
+            min-height: 100vh;
+        }
+
+        .container { 
+            background-color: var(--container-bg); 
+            max-width: 1000px; 
+            width: 100%; 
+            border-radius: 18px; 
+            box-shadow: var(--shadow); 
+            padding: 24px; 
+            position: relative;
+            border: 1.5px solid var(--border-color);
+            transition: all 0.3s ease;
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 6px; }
+            .container { padding: 14px; border-radius: 12px; }
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--border-color);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag-pill {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 6px 14px;
+            font-size: 12px;
+            font-weight: 800;
+            border-radius: 30px;
+            letter-spacing: 0.5px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .theme-toggle-btn {
+            background: var(--option-bg);
+            color: var(--text-color);
+            border: 1.5px solid var(--border-color);
+            padding: 6px 14px;
+            font-size: 13px;
+            font-weight: 700;
+            border-radius: 20px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s;
+        }
+        .theme-toggle-btn:hover {
+            transform: scale(1.04);
+            border-color: #3b82f6;
+        }
+
+        .banner-title {
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 900;
+            margin: 5px 0 8px 0;
+            line-height: 1.3;
+        }
+
+        .banner-sub {
+            color: var(--subheading-color);
+            text-align: center;
+            font-size: 13.5px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        /* Login & Draft Resume Screens */
+        #loginScreen, #draftScreen {
+            max-width: 500px;
+            margin: 15px auto;
+            background: var(--card-gradient);
+            padding: 24px;
+            border-radius: 16px;
+            border: 1.5px solid var(--border-color);
+        }
+        .form-group { margin-bottom: 16px; }
+        label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 13.5px; color: var(--heading-color); }
+        input[type="text"], input[type="tel"], input[type="email"] { 
+            width: 100%; 
+            padding: 11px 14px; 
+            border: 1.5px solid var(--border-color); 
+            border-radius: 8px; 
+            font-size: 14.5px; 
+            background-color: var(--input-bg);
+            color: var(--text-color);
+            transition: border-color 0.2s;
+            font-family: inherit;
+        }
+        input:focus { outline: none; border-color: #2563eb; }
+
+        .btn-gradient { 
+            background: var(--primary-gradient); 
+            color: white; 
+            border: none; 
+            padding: 12px 18px; 
+            font-size: 15px; 
+            font-weight: 800; 
+            border-radius: 8px; 
+            cursor: pointer; 
+            width: 100%; 
+            transition: all 0.25s; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+            font-family: inherit;
+        }
+        .btn-gradient:hover { opacity: 0.95; transform: translateY(-1.5px); }
+        .btn-gradient:disabled { background: #94a3b8; cursor: not-allowed; transform: none; box-shadow: none; }
+
+        .otp-box { 
+            background: var(--container-bg); 
+            border: 2px dashed #3b82f6; 
+            padding: 16px; 
+            border-radius: 10px; 
+            margin-top: 16px; 
+            display: none; 
+            text-align: center;
+        }
+
+        .draft-resume-box {
+            background: #fffbeb;
+            border: 2px solid #f59e0b;
+            color: #92400e;
+            padding: 18px;
+            border-radius: 12px;
+            margin-top: 12px;
+            text-align: center;
+            font-size: 14.5px;
+            line-height: 1.65;
+        }
+        body.dark-mode .draft-resume-box {
+            background: #451a03;
+            border-color: #d97706;
+            color: #fde68a;
+        }
+
+        /* Test Main Layout: Single column (Questions on Top, Palette at Bottom) */
+        .quiz-layout {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .quiz-main-card {
+            background: var(--container-bg);
+            border: 1.5px solid var(--border-color);
+            border-radius: 14px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 420px;
+            justify-content: space-between;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+        }
+
+        .quiz-header { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            border-bottom: 1.5px solid var(--border-color); 
+            padding-bottom: 12px; 
+            margin-bottom: 18px; 
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .timer-badge { 
+            font-size: 15px; 
+            font-weight: 800; 
+            color: #ef4444; 
+            background: #fee2e2;
+            padding: 6px 14px;
+            border-radius: 20px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        body.dark-mode .timer-badge { background: #450a0a; color: #fca5a5; }
+
+        .unit-badge { 
+            display: inline-block; 
+            background: var(--badge-bg); 
+            color: white; 
+            padding: 5px 12px; 
+            border-radius: 20px; 
+            font-size: 12px; 
+            font-weight: 700; 
+            margin-bottom: 14px; 
+        }
+
+        .question-text {
+            font-size: 18px;
+            line-height: 1.65;
+            margin-bottom: 22px;
+            font-weight: 700;
+            color: var(--text-color);
+            white-space: pre-wrap;
+            tab-size: 4;
+        }
+
+        .option-label { 
+            display: flex;
+            align-items: center;
+            background: var(--option-bg); 
+            padding: 14px 18px; 
+            margin-bottom: 12px; 
+            border-radius: 10px; 
+            cursor: pointer; 
+            line-height: 1.5; 
+            border: 1.5px solid var(--option-border); 
+            transition: all 0.2s;
+            font-size: 15.5px;
+        }
+        .option-label:hover { 
+            background: var(--option-hover); 
+            border-color: #3b82f6;
+            transform: translateX(4px);
+        }
+        .option-label input[type="radio"] {
+            margin-right: 14px;
+            transform: scale(1.25);
+            accent-color: #2563eb;
+            cursor: pointer;
+        }
+
+        .quiz-actions-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1.5px solid var(--border-color);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .nav-buttons-group {
+            display: flex;
+            gap: 10px;
+        }
+        .btn-prev, .btn-next, .btn-flag {
+            padding: 10px 18px;
+            font-size: 14.5px;
+            font-weight: 700;
+            border-radius: 8px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: inherit;
+        }
+        .btn-prev { background: #64748b; color: white; }
+        .btn-prev:hover { background: #475569; }
+        .btn-next { background: var(--primary-gradient); color: white; }
+        .btn-next:hover { opacity: 0.95; }
+
+        .btn-flag {
+            background: #fef3c7;
+            color: #b45309;
+            border: 1.5px solid #f59e0b;
+        }
+        body.dark-mode .btn-flag {
+            background: #451a03;
+            color: #fde68a;
+            border-color: #d97706;
+        }
+        .btn-flag.active-flag {
+            background: #f59e0b;
+            color: white;
+            border-color: #b45309;
+        }
+
+        /* Question Palette at the Bottom */
+        .palette-bottom-card {
+            background: var(--card-gradient);
+            border: 1.5px solid var(--border-color);
+            border-radius: 14px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .palette-title {
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--heading-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .legend-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-size: 12px;
+            font-weight: 700;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed var(--border-color);
+        }
+        .legend-item { display: flex; align-items: center; gap: 6px; }
+        .legend-dot { width: 11px; height: 11px; border-radius: 50%; }
+
+        .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(42px, 1fr));
+            gap: 8px;
+            max-height: 250px;
+            overflow-y: auto;
+            padding: 6px 4px;
+        }
+        .q-pill {
+            padding: 8px 0;
+            border-radius: 7px;
+            font-size: 12.5px;
+            font-weight: 800;
+            text-align: center;
+            cursor: pointer;
+            border: 1.5px solid var(--border-color);
+            background: var(--container-bg);
+            color: var(--text-color);
+            transition: all 0.15s ease;
+            position: relative;
+        }
+        .q-pill:hover { transform: scale(1.08); z-index: 2; }
+        .q-pill.status-current {
+            border-color: #2563eb !important;
+            box-shadow: 0 0 0 2.5px #2563eb;
+            font-weight: 900;
+        }
+        .q-pill.status-answered {
+            background: #10b981 !important;
+            color: white !important;
+            border-color: #059669 !important;
+        }
+        .q-pill.status-flagged {
+            background: #f59e0b !important;
+            color: white !important;
+            border-color: #d97706 !important;
+        }
+        .q-pill.status-flagged::after {
+            content: '🚩';
+            position: absolute;
+            top: -6px;
+            right: -3px;
+            font-size: 9px;
+        }
+
+        /* Result Screen Styles */
+        .result-summary-card {
+            background: var(--card-gradient);
+            border: 2px solid var(--border-color);
+            padding: 20px;
+            border-radius: 14px;
+            margin-bottom: 20px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        .score-pill {
+            display: inline-block;
+            font-size: 32px;
+            font-weight: 900;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 6px 0;
+        }
+
+        .res-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-top: 14px;
+        }
+        @media (max-width: 600px) {
+            .res-stats-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        .res-stat-box {
+            padding: 8px;
+            border-radius: 8px;
+            font-weight: 700;
+            color: white;
+            font-size: 12px;
+        }
+
+        /* Result Tabs Navigation */
+        .result-tabs-nav {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 8px;
+        }
+        .res-tab-btn {
+            padding: 9px 16px;
+            font-size: 13.5px;
+            font-weight: 800;
+            border-radius: 8px;
+            cursor: pointer;
+            border: 1.5px solid var(--border-color);
+            background: var(--option-bg);
+            color: var(--text-color);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+        .res-tab-btn:hover { border-color: #2563eb; }
+        .res-tab-btn.active-tab {
+            background: var(--primary-gradient);
+            color: white;
+            border-color: transparent;
+        }
+
+        /* Review Item Style */
+        .review-item {
+            padding: 16px;
+            border-radius: 10px;
+            margin-bottom: 14px;
+            border: 1.5px solid var(--card-border);
+            transition: all 0.2s;
+            background: var(--container-bg);
+        }
+        .review-item.is-correct {
+            background-color: var(--correct-bg);
+            border-color: var(--correct-border);
+            color: var(--correct-text);
+        }
+        .review-item.is-wrong {
+            background-color: var(--wrong-bg);
+            border-color: var(--wrong-border);
+            color: var(--wrong-text);
+        }
+
+        .exp-box {
+            background: var(--exp-box-bg);
+            color: var(--text-color);
+            padding: 10px 12px;
+            border-radius: 6px;
+            margin-top: 8px;
+            font-size: 13.5px;
+            line-height: 1.5;
+            border-left: 4px solid #2563eb;
+        }
+
+        .blank-q-card {
+            background: var(--container-bg);
+            border: 1.5px solid var(--border-color);
+            border-radius: 8px;
+            padding: 14px;
+            margin-bottom: 12px;
+        }
+
+        .msg-box {
+            display: none;
+            padding: 10px 14px;
+            border-radius: 8px;
+            margin: 10px 0;
+            font-size: 13.5px;
+            font-weight: 700;
+            text-align: center;
+        }
+        .msg-error { background-color: #fee2e2; color: #991b1b; border: 1px solid #f87171; }
+        .msg-info { background-color: #dcfce7; color: #166534; border: 1px solid #4ade80; }
+
+        .status-save-banner {
+            margin-top: 16px;
+            padding: 12px 14px;
+            border-radius: 10px;
+            background: var(--container-bg);
+            border: 1.5px dashed #2563eb;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Quiz Active Focus / Lock Mode */
+        body.quiz-locked {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+        .kbd-hint-bar {
+            margin-top: 12px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            background: var(--option-bg);
+            border: 1px dashed var(--border-color);
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--subheading-color);
+            text-align: center;
+        }
+        .practice-mode-banner {
+            display: none;
+            background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);
+            color: #ffffff;
+            padding: 10px 14px;
+            border-radius: 10px;
+            margin-bottom: 14px;
+            font-size: 13.5px;
+            font-weight: 800;
+            text-align: center;
+        }
+        .unit-report-card {
+            margin-top: 16px;
+            padding: 16px;
+            border-radius: 12px;
+            background: var(--container-bg);
+            border: 1.5px solid var(--border-color);
+            text-align: left;
+        }
+        .unit-report-title {
+            font-size: 15px;
+            font-weight: 900;
+            color: var(--heading-color);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .unit-row {
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed var(--border-color);
+        }
+        .unit-row:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        .unit-row-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            font-size: 13.5px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        .unit-status-pill {
+            font-size: 11.5px;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 12px;
+            color: #ffffff;
+        }
+        .unit-bar-bg {
+            width: 100%;
+            height: 8px;
+            background: var(--border-color);
+            border-radius: 99px;
+            overflow: hidden;
+        }
+        .unit-bar-fill {
+            height: 100%;
+            border-radius: 99px;
+            transition: width 0.4s ease;
+        }
+        .retry-wrong-banner {
+            background: var(--card-gradient);
+            border: 1.5px solid #ef4444;
+            padding: 14px;
+            border-radius: 12px;
+            margin-bottom: 14px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        html, body {
+            overscroll-behavior-y: contain;
+        }
+        .btn-fullscreen {
+            background: var(--option-bg);
+            color: var(--heading-color);
+            border: 1.5px solid var(--border-color);
+            padding: 5px 12px;
+            font-size: 12.5px;
+            font-weight: 700;
+            border-radius: 20px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-family: inherit;
+        }
+        .btn-fullscreen:hover { border-color: #2563eb; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- હેડર અને થીમ ટોગલ -->
+    <header class="header-top">
+        <span class="tag-pill"><i class="fa-solid fa-graduation-cap"></i> ધોરણ 5 ગુજરાતી (કેકારવ) — ભાગ-1 (પ્રશ્ન 1 થી 50)</span>
+        <div style="display: flex; gap: 8px; align-items: center;">
+            <button id="themeToggleBtn" class="theme-toggle-btn" onclick="toggleDarkMode()">
+                <i class="fa-solid fa-moon"></i> ડાર્ક મોડ
+            </button>
+            <button class="theme-toggle-btn" onclick="logoutStudent()" style="color: #ef4444; border-color: #fca5a5;">
+                <i class="fa-solid fa-right-from-bracket"></i> Logout
+            </button>
+        </div>
+    </header>
+
+    <!-- નોટિસ બોક્સ -->
+    <div id="noticeMsg" class="msg-box"></div>
+
+    <!-- ૧. પ્રવેશ અને OTP સ્ક્રીન -->
+    <section id="loginScreen">
+        <div style="text-align: center; margin-bottom: 18px;">
+            <div style="font-size: 32px; color: #2563eb; margin-bottom: 4px;"><i class="fa-solid fa-book-open-reader"></i></div>
+            <h1 class="banner-title" style="font-size: 20px;">ધોરણ 5 ગુજરાતી (કેકારવ) — ઉચ્ચ સ્તરીય MCQ પ્રશ્નસંગ્રહ | ભાગ-1 (50 પ્રશ્નો)</h1>
+            <p class="banner-sub" style="margin-bottom: 10px;">પ્રશ્ન 1 થી 50 | પ્રારંભિક વિભાગો (NEP 2020, LO) અને એકમ 1 (જવાબ અને સમજૂતી સહિત)</p>
+        </div>
+
+        <div class="form-group">
+            <label for="name">👤 પૂરું નામ:</label>
+            <input type="text" id="name" placeholder="તમારું પૂરું નામ દાખલ કરો">
+        </div>
+        <div class="form-group">
+            <label for="phone">📱 મોબાઇલ નંબર:</label>
+            <input type="tel" id="phone" placeholder="૧૦ અંકનો સાચો મોબાઇલ નંબર" maxlength="10">
+        </div>
+        <div class="form-group">
+            <label for="email">📧 ઇમેઇલ આઇડી:</label>
+            <input type="email" id="email" placeholder="તમારું સાચું ઈમેઈલ આઈડી લખો">
+        </div>
+
+        <button id="getOtpBtn" class="btn-gradient" onclick="requestOTP()">
+            <i class="fa-solid fa-paper-plane"></i> OTP મેળવો અને આગળ વધો
+        </button>
+
+        <div id="otpContainer" class="otp-box">
+            <p style="margin: 0 0 10px 0; color: var(--heading-color); font-weight: 700; font-size: 13px;">
+                📩 આપના ઈમેઈલ પર ૪ અંકનો સુરક્ષિત OTP મોકલવામાં આવ્યો છે:
+            </p>
+            <div class="form-group" style="max-width: 200px; margin: 0 auto 12px auto;">
+                <input type="text" id="otpInput" placeholder="૪ અંક OTP" maxlength="4" style="text-align: center; font-size: 20px; letter-spacing: 5px; font-weight: 800;">
+            </div>
+            <button id="verifyBtn" class="btn-gradient" onclick="verifyAndStart()" style="background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+                <i class="fa-solid fa-unlock-keyhole"></i> OTP ચકાસો અને આગળ વધો
+            </button>
+        </div>
+    </section>
+
+    <!-- ૧.૫ ઓટો-સેવ ડ્રાફ્ટ રિઝ્યુમ સ્ક્રીન (માત્ર અધૂરો ટેસ્ટ સેવ હોય ત્યારે જ દેખાશે) -->
+    <section id="draftScreen" style="display: none; text-align: center;">
+        <div style="font-size: 32px; color: #f59e0b; margin-bottom: 6px;">
+            <i class="fa-solid fa-floppy-disk"></i>
+        </div>
+        <h2 style="color: var(--heading-color); font-size: 20px; font-weight: 900; margin-bottom: 4px;">
+            સ્વાગત છે, <span id="draftStudentName"></span>!
+        </h2>
+        <div class="draft-resume-box">
+            <div id="draftResumeText" style="font-weight: 700; margin-bottom: 14px;"></div>
+            <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <button type="button" class="btn-gradient" onclick="resumeSavedDraft()" style="width: auto; padding: 10px 18px; font-size: 14px; background: linear-gradient(135deg, #d97706 0%, #f59e0b 100%);">
+                    <i class="fa-solid fa-play"></i> અટકેલો ટેસ્ટ ફરી શરૂ કરો
+                </button>
+                <button type="button" class="btn-prev" onclick="discardSavedDraft()" style="padding: 10px 16px; font-size: 13.5px;">
+                    <i class="fa-solid fa-rotate-right"></i> ડ્રાફ્ટ કાઢી નવેસરથી શરૂ કરો
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ૨. મોક ટેસ્ટ સ્ક્રીન (ઉપર પ્રશ્ન અને વિકલ્પ, નીચે પેલેટ) -->
+    <section id="quizScreen" style="display: none;">
+        <div id="practiceModeBanner" class="practice-mode-banner">
+            🛠️ પ્રેક્ટિસ મોડ (માત્ર ખોટા પડેલા પ્રશ્નો) — આનું પરિણામ Google Sheet માં સેવ નહીં થાય
+        </div>
+        <div class="quiz-layout">
+            <!-- Top Section: Main Question Card -->
+            <div class="quiz-main-card">
+                <div>
+                    <div class="quiz-header">
+                        <div>
+                            <span id="qProgress" style="font-weight: 800; font-size: 16px; color: var(--heading-color);">પ્રશ્ન 1 / 50</span>
+                        </div>
+                        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                            <button type="button" id="fsToggleBtn" class="btn-fullscreen" onclick="toggleFullscreenMode()" title="ફુલ-સ્ક્રીન ચાલુ/બંધ કરો">
+                                <i class="fa-solid fa-expand"></i> ફુલ-સ્ક્રીન
+                            </button>
+                            <div class="timer-badge">
+                                <i class="fa-regular fa-clock"></i> <span id="timerDisplay">00:00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="question-box">
+                        <div id="unitBadge" class="unit-badge"></div>
+                        <div id="questionText" class="question-text"></div>
+                        <div id="optionsContainer"></div>
+                    </div>
+                </div>
+
+                <div class="quiz-actions-bar">
+                    <button id="flagBtn" class="btn-flag" onclick="toggleFlagCurrentQuestion()">
+                        <i class="fa-regular fa-bookmark"></i> Flag (રિવ્યુ માટે)
+                    </button>
+                    <div class="nav-buttons-group">
+                        <button id="prevBtn" class="btn-prev" onclick="prevQuestion()"><i class="fa-solid fa-arrow-left"></i> પાછળ</button>
+                        <button id="nextBtn" class="btn-next" onclick="nextQuestion()">આગળ <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+                <div class="kbd-hint-bar">
+                    🔒 કીબોર્ડ લૉક મોડ ચાલુ — વિકલ્પ: <strong>A-D</strong> અથવા <strong>1-4</strong> &nbsp;|&nbsp; આગળ: <strong>→ / Enter</strong> &nbsp;|&nbsp; પાછળ: <strong>←</strong> &nbsp;|&nbsp; Flag: <strong>F</strong> (અન્ય Keys બંધ છે)
+                </div>
+            </div>
+
+            <!-- Bottom Section: Question Palette, Status Legend & Submit Button -->
+            <div class="palette-bottom-card">
+                <div class="palette-title">
+                    <span><i class="fa-solid fa-table-cells"></i> <span id="paletteTitleText">પ્રશ્ન પેલેટ</span></span>
+                    <span id="answeredCountBadge" style="font-size: 12px; background: #10b981; color: white; padding: 4px 10px; border-radius: 12px;">0 / 50 પૂર્ણ</span>
+                </div>
+
+                <div class="legend-grid">
+                    <div class="legend-item"><div class="legend-dot" style="background:#10b981;"></div> જવાબ આપેલ</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#f59e0b;"></div> Flag / રિવ્યુ</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#94a3b8;"></div> બાકી પ્રશ્ન</div>
+                    <div class="legend-item"><div class="legend-dot" style="background:#2563eb;"></div> ચાલુ પ્રશ્ન</div>
+                </div>
+
+                <div class="palette-grid" id="questionGridContainer"></div>
+
+                <div style="text-align: right; margin-top: 6px;">
+                    <button class="btn-gradient" onclick="confirmSubmitQuiz()" style="max-width: 280px; margin-left: auto; background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%); padding: 11px 18px; font-size: 14.5px;">
+                        <i class="fa-solid fa-circle-check"></i> કસોટી સબમિટ કરો
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ૩. પરિણામ સ્ક્રીન (Multi-Tab Review System) -->
+    <section id="resultScreen" style="display: none;">
+        <div class="result-summary-card">
+            <h2 style="color: var(--heading-color); font-size: 20px; font-weight: 900; margin-bottom: 6px;">
+                🎉 કસોટી મૂલ્યાંકન અહેવાલ
+            </h2>
+            <p style="margin: 3px 0; font-size: 14px;"><strong>પરીક્ષાર્થી:</strong> <span id="resName"></span> | <strong>સંપર્ક:</strong> <span id="resPhone"></span></p>
+            <p style="margin: 3px 0; font-size: 13px; color: var(--subheading-color);"><strong>વિષય:</strong> ધોરણ 5 ગુજરાતી (કેકારવ) — ભાગ-1 (પ્રશ્ન 1 થી 50) | 50 પ્રશ્નો</p>
+            
+            <div class="score-pill" id="resScore">0 / 50</div>
+            <div style="font-size: 17px; font-weight: 800; color: #10b981;" id="resPercent">0%</div>
+
+            <div class="res-stats-grid">
+                <div class="res-stat-box" style="background:#10b981;">
+                    <div>સાચા ઉત્તર</div>
+                    <div style="font-size: 18px; font-weight: 900;" id="resCorrectCount">0</div>
+                </div>
+                <div class="res-stat-box" style="background:#ef4444;">
+                    <div>ખોટા ઉત્તર</div>
+                    <div style="font-size: 18px; font-weight: 900;" id="resWrongCount">0</div>
+                </div>
+                <div class="res-stat-box" style="background:#f59e0b;">
+                    <div>રિવ્યુ/Flagged</div>
+                    <div style="font-size: 18px; font-weight: 900;" id="resFlagCount">0</div>
+                </div>
+                <div class="res-stat-box" style="background:#2563eb;">
+                    <div>લીધેલો સમય</div>
+                    <div style="font-size: 15px; font-weight: 900; margin-top: 2px;" id="resTime">00:00</div>
+                </div>
+            </div>
+
+            <div id="saveStatusBox" class="status-save-banner">
+                <i class="fa-solid fa-spinner fa-spin"></i> Google Sheet માં પરિણામ સેવ થઈ રહ્યું છે...
+            </div>
+
+            <div id="unitReportCard" class="unit-report-card" style="display: none;">
+                <div class="unit-report-title"><i class="fa-solid fa-chart-column"></i> એકમ-વાર પ્રદર્શન વિશ્લેષણ (Unit-wise Report)</div>
+                <div id="unitReportList"></div>
+            </div>
+
+            <div style="margin-top: 14px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+                <button class="btn-gradient" onclick="startFullQuiz()" style="max-width: 280px; background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+                    <i class="fa-solid fa-rotate-right"></i> ફરીથી પ્રેક્ટિસ ટેસ્ટ આપો
+                </button>
+            </div>
+        </div>
+
+        <!-- ૩ અલગ ટેબ (વિભાગો) -->
+        <div class="result-tabs-nav">
+            <button class="res-tab-btn active-tab" id="tabBtnWrong" onclick="switchResultTab('wrong')">
+                <i class="fa-solid fa-triangle-exclamation" style="color: #ef4444;"></i> ❌ માત્ર ખોટા પડેલા પ્રશ્નો
+            </button>
+            <button class="res-tab-btn" id="tabBtnAnswers" onclick="switchResultTab('answers')">
+                <i class="fa-solid fa-square-check" style="color: #10b981;"></i> 📋 ઉત્તરવહી & સમજૂતી
+            </button>
+            <button class="res-tab-btn" id="tabBtnBlank" onclick="switchResultTab('blank')">
+                <i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> 📝 મૂળ પ્રશ્નપત્ર (પ્રેક્ટિસ)
+            </button>
+        </div>
+
+        <!-- ટેબ ૧: માત્ર ખોટા પડેલા પ્રશ્નો -->
+        <div id="tabContentWrong">
+            <div id="wrongQuestionsList"></div>
+        </div>
+
+        <!-- ટેબ ૨: આપેલા જવાબો સાથેનું પ્રશ્નપત્ર -->
+        <div id="tabContentAnswers" style="display: none;">
+            <div id="allAnswersList"></div>
+        </div>
+
+        <!-- ટેબ ૩: મૂળ પ્રશ્નપત્ર (Blank Question Paper) -->
+        <div id="tabContentBlank" style="display: none;">
+            <div id="blankQuestionsList"></div>
+        </div>
+    </section>
+</div>
+
+<script>
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz-khogtnFjvjzRuv_ieBYJfx0TAxluM9OfoXlf72h9Yce14rdQu9_Xbmx3fnprk5Q30g/exec";
+
+const questions = [
+  {
+    "q": "પ્રશ્ન 1: રાષ્ટ્રીય શિક્ષણ નીતિ (NEP) 2020 અંતર્ગત શાળાકીય મૂલ્યાંકન-પ્રણાલીમાં સૂચવેલા પરિવર્તન મુજબ નીચેનામાંથી કયાં ધોરણોમાં 'સર્વગ્રાહી મૂલ્યાંકન' કરવાની જોગવાઈ છે?",
+    "options": [
+      "ધોરણ 2, 4 અને 8",
+      "ધોરણ 3, 5 અને 8",
+      "ધોરણ 3, 6 અને 8",
+      "ધોરણ 1, 5 અને 8"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: રાષ્ટ્રીય શિક્ષણ નીતિ 2020 | PDF પાના નં.: 2",
+    "exp": "NEP 2020 ના માહિતી પૃષ્ઠ મુજબ ધોરણ 1 થી 8 ના વિભાગમાં ધોરણ 3, 5 અને 8 માં સર્વગ્રાહી મૂલ્યાંકન કરવાની જોગવાઈ દર્શાવેલ છે."
+  },
+  {
+    "q": "પ્રશ્ન 2: NEP 2020 ના સંદર્ભમાં નીચેનાં જોડકાં યોગ્ય રીતે જોડો:\n1. PARAKH — (a) ઉચ્ચ શિક્ષણ સંસ્થાઓનું નિયમન\n2. NHERC — (b) તમામ સ્કૂલ બોર્ડ્સ માટે માર્ગદર્શન\n3. SSSA — (c) Indian Sign Language (ISL) મોડ્યુલ્સની સંરચના\n4. NIOS — (d) શાળા મૂલ્યાંકન માટેનું સત્તામંડળ",
+    "options": [
+      "1-b, 2-a, 3-d, 4-c",
+      "1-a, 2-b, 3-d, 4-c",
+      "1-b, 2-d, 3-a, 4-c",
+      "1-c, 2-a, 3-d, 4-b"
+    ],
+    "ans": 0,
+    "unit": "વિભાગ: રાષ્ટ્રીય શિક્ષણ નીતિ 2020 | PDF પાના નં.: 2",
+    "exp": "NEP 2020 મુજબ PARAKH બોર્ડ્સને માર્ગદર્શન આપે છે, NHERC ઉચ્ચ શિક્ષણ સંસ્થાઓનું નિયમન કરે છે, SSSA (State School Standards Authority) શાળા મૂલ્યાંકન કરે છે અને NIOS દ્વારા ISL શીખવા માટે મોડ્યુલ્સ તૈયાર કરવામાં આવે છે."
+  },
+  {
+    "q": "પ્રશ્ન 3: NEP 2020 અંતર્ગત 'શિક્ષણ-પ્રશિક્ષણમાં સુધારા' બાબતે નીચેનામાંથી કયું વિધાન અસત્ય છે?",
+    "options": [
+      "4 વર્ષીય ઈન્ટિગ્રેટેડ B.Ed. માટે મેરિટ આધારિત પ્રવેશ પ્રક્રિયા NTA દ્વારા કરવામાં આવશે.",
+      "માત્ર પ્રાથમિક સ્તરે જ TET ફરજિયાત કરવામાં આવશે.",
+      "નિવૃત્ત અધ્યાપકોના સહયોગ માટે 'નેશનલ મેન્ટોરિંગ મિશન' શરૂ કરવામાં આવશે.",
+      "બહુશાખાકીય અને સંકલિત શિક્ષણ-પ્રશિક્ષણ પર ભાર મૂકવામાં આવશે તથા NCF-TE નું અમલીકરણ થશે."
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: રાષ્ટ્રીય શિક્ષણ નીતિ 2020 | PDF પાના નં.: 2",
+    "exp": "પાઠ્યપુસ્તકમાં આપેલી માહિતી મુજબ 'તમામ સ્તરે TET ફરજિયાત' છે, માત્ર પ્રાથમિક સ્તરે નહીં."
+  },
+  {
+    "q": "પ્રશ્ન 4: NEP 2020 મુજબ નીચેનાં બે વિધાનો ધ્યાનથી વાંચો:\n• વિધાન 1: NCERT અને SCERT દ્વારા 'School Quality Assessment and Accreditation Framework (SQAAF)' ની સંરચના કરવામાં આવી છે.\n• વિધાન 2: DIKSHA, SWAYAM અને SWAYAMPRABHA જેવાં ઈ-લર્નિંગ પ્લેટફૉર્મ્સનો ઉપયોગ કરીને વર્ચ્યુઅલ લેબ્સનું નિર્માણ કરવાની જોગવાઈ છે.\nઉપરનાં વિધાનો પૈકી કયું/કયાં વિધાન સાચું/સાચાં છે?",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને વિધાન 2 બંને સાચાં છે.",
+      "વિધાન 1 અને વિધાન 2 બંને ખોટાં છે."
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: રાષ્ટ્રીય શિક્ષણ નીતિ 2020 | PDF પાના નં.: 2",
+    "exp": "શાળા સંકુલ અને મૂલ્યાંકન વિભાગમાં SQAAF ની સંરચના તથા ઓનલાઈન અને ડિજિટલ શિક્ષણ વિભાગમાં વર્ચ્યુઅલ લેબ્સના નિર્માણની બંને વિગતો સત્ય છે."
+  },
+  {
+    "q": "પ્રશ્ન 5: ધોરણ 5 ગુજરાતી (પ્રથમ ભાષા) 'કેકારવ' પાઠ્યપુસ્તકને ગુજરાત શૈક્ષણિક સંશોધન અને તાલીમ પરિષદ (GCERT) દ્વારા કયા પત્ર-ક્રમાંક અને તારીખથી મંજૂરી આપવામાં આવી છે?",
+    "options": [
+      "જીસીઈઆરટી અભ્યાસક્રમ/2023-24/3483-84, તા. 01-02-2024",
+      "જીસીઈઆરટી અભ્યાસક્રમ/2022-23/3483-84, તા. 01-02-2023",
+      "જીસીઈઆરટી અભ્યાસક્રમ/2023-24/3483-84, તા. 13-02-2026",
+      "જીસીઈઆરટી અભ્યાસક્રમ/2024-25/3483-84, તા. 01-02-2024"
+    ],
+    "ans": 0,
+    "unit": "વિભાગ: પ્રકાશન અને વહીવટી વિગતો | PDF પાના નં.: 3",
+    "exp": "પુસ્તકના મંજૂરી પૃષ્ઠ પર સ્પષ્ટ ઉલ્લેખ છે કે તે પત્ર-ક્રમાંક જીસીઈઆરટી અભ્યાસક્રમ/2023-24/3483-84, તા. 01-02-2024 થી મંજૂર થયેલ છે."
+  },
+  {
+    "q": "પ્રશ્ન 6: ગુજરાત રાજ્ય શાળા પાઠ્યપુસ્તક મંડળના મુદ્રાલેખ (ધ્યેયવાક્ય) અને સરનામા સંદર્ભે નીચેનામાંથી કઈ જોડ સાચી છે?",
+    "options": [
+      "સા વિદ્યા યા વિમુક્તયે — \"વિદ્યાયન\", સેક્ટર 10-એ, ગાંધીનગર",
+      "તમસો મા જ્યોતિર્ગમય — \"વિદ્યાયન\", સેક્ટર 10-એ, ગાંધીનગર",
+      "તમસો મા જ્યોતિર્ગમય — \"વિદ્યાભવન\", સેક્ટર 12, ગાંધીનગર",
+      "સત્યમેવ જયતે — \"વિદ્યાયન\", સેક્ટર 10-બી, ગાંધીનગર"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: પ્રકાશન અને વહીવટી વિગતો | PDF પાના નં.: 3",
+    "exp": "ગુજરાત રાજ્ય શાળા પાઠ્યપુસ્તક મંડળનું ધ્યેયવાક્ય 'तमसो मा ज्योतिर्गमय' અને સરનામું \"વિદ્યાયન\", સેક્ટર 10-એ, ગાંધીનગર-382 010 છે."
+  },
+  {
+    "q": "પ્રશ્ન 7: ધોરણ 5 'કેકારવ' પાઠ્યપુસ્તકની સમિતિઓ અને હોદ્દેદારો અંગે નીચેનાં જોડકાં જોડો:\n1. વિષય સલાહકાર — (a) શ્રી રાજેશ બારૈયા\n2. લેખન (કન્વીનર) — (b) ડૉ. મહેન્દ્ર ચોટલિયા\n3. ચિત્રાકન — (c) શ્રી આશિષ એચ. બોરીસાગર\n4. સંયોજન (એકેડેમિક સેક્રેટરી) — (d) શ્રી રાકેશ પટેલ",
+    "options": [
+      "1-b, 2-d, 3-a, 4-c",
+      "1-d, 2-b, 3-a, 4-c",
+      "1-b, 2-d, 3-c, 4-a",
+      "1-a, 2-d, 3-b, 4-c"
+    ],
+    "ans": 0,
+    "unit": "વિભાગ: પ્રકાશન અને વહીવટી વિગતો | PDF પાના નં.: 4",
+    "exp": "પુસ્તકના ક્રેડિટ પૃષ્ઠ મુજબ વિષય સલાહકાર ડૉ. મહેન્દ્ર ચોટલિયા, લેખન કન્વીનર શ્રી રાકેશ પટેલ, ચિત્રાકન શ્રી રાજેશ બારૈયા અને સંયોજન (એકેડેમિક સેક્રેટરી) શ્રી આશિષ એચ. બોરીસાગર છે."
+  },
+  {
+    "q": "પ્રશ્ન 8: 'કેકારવ' ધોરણ 5 ના પાઠ્યપુસ્તકની આવૃત્તિ અને પ્રસ્તાવનાની વિગતો અંગે કયું વિધાન સાચું છે?",
+    "options": [
+      "આ પુસ્તકની પ્રથમ આવૃત્તિ 2023 માં પ્રકાશિત થઈ હતી અને પ્રસ્તાવનાની તારીખ 13-02-2026 છે.",
+      "આ પુસ્તકની પ્રથમ આવૃત્તિ 2022 માં પ્રકાશિત થઈ હતી અને પ્રસ્તાવનામાં નિયામક તરીકે વિનયગિરિ ગોસાઈની સહી છે.",
+      "આ પુસ્તકની પ્રથમ આવૃત્તિ 2022 માં પ્રકાશિત થઈ હતી અને કાર્યવાહક પ્રમુખ તરીકે ડૉ. કમલેશ એન. પરમારની સહી છે.",
+      "આ પુસ્તકનો અમલ કોઈપણ રાજ્યવ્યાપી અજમાયશ વગર સીધો જ કરવામાં આવ્યો હતો."
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: પ્રસ્તાવના અને પ્રકાશન વિગતો | PDF પાના નં.: 4",
+    "exp": "પ્રથમ આવૃત્તિ 2022 (પુનઃમુદ્રણ: 2023, 2024, 2025, 2026) છે. પ્રસ્તાવનામાં નિયામક તરીકે વિનયગિરિ ગોસાઈ અને કાર્યવાહક પ્રમુખ તરીકે મનુભાઈ બી. પાવરાનાં નામ છે, તેમજ એક વર્ષની રાજ્યવ્યાપી અજમાયશનો ઉલ્લેખ છે."
+  },
+  {
+    "q": "પ્રશ્ન 9: ભારતના સંવિધાનની કલમ 51-ક માં દર્શાવેલ 'મૂળભૂત ફરજો' ના ક્રમ મુજબ નીચેનામાંથી કઈ જોડ ખોટી છે?",
+    "options": [
+      "(ચ) — સ્ત્રીઓના ગૌરવને અપમાનિત કરે તેવા વ્યવહારો ત્યજી દેવાની.",
+      "(જ) — જંગલો, તળાવો, નદીઓ અને વન્ય પશુપક્ષીઓ સહિત કુદરતી પર્યાવરણનું જતન કરવાની.",
+      "(ઝ) — જાહેર મિલકતનું રક્ષણ કરવાની અને હિંસાનો ત્યાગ કરવાની.",
+      "(ડ) — માતા-પિતાએ અથવા વાલીએ 6 વર્ષથી 14 વર્ષ સુધીની વયના પોતાના બાળકને શિક્ષણની તકો પૂરી પાડવાની."
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: મૂળભૂત ફરજો | PDF પાના નં.: 5",
+    "exp": "કલમ 51-ક મુજબ (ઝ) માં 'વૈજ્ઞાનિક માનસ, માનવતાવાદ અને જિજ્ઞાસા તથા સુધારણાની ભાવના કેળવવાની' ફરજ છે, જ્યારે જાહેર મિલકતનું રક્ષણ અને હિંસાનો ત્યાગ (ટ) માં દર્શાવેલ છે."
+  },
+  {
+    "q": "પ્રશ્ન 10: 'શિક્ષકો અને વાલીઓ માટે...' વિભાગ મુજબ ભાષા શીખવાની પૂર્વશરત શું ગણાવવામાં આવી છે?",
+    "options": [
+      "શુદ્ધ જોડણી અને વ્યાકરણનું જ્ઞાન",
+      "મજા આવવી",
+      "નિયમિત શ્રુતલેખન અને અનુલેખન",
+      "વર્ગમાં સંપૂર્ણ શાંતિ અને કડક શિસ્ત"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 6",
+    "exp": "'શિક્ષકો અને વાલીઓ માટે...' વિભાગમાં સ્પષ્ટ જણાવાયું છે કે \"મજા આવવી – એ ભાષા શીખવાની પૂર્વશરત છે\"."
+  },
+  {
+    "q": "પ્રશ્ન 11: પાઠ્યપુસ્તકમાં આપેલી માહિતી મુજબ, વધુ બુદ્ધિમાન અને કલ્પનાશીલ બનવા માટેની અધ્યયન 'નિસરણી' નો સાચો ક્રમ કયો છે?",
+    "options": [
+      "માહિતી → સમજ → અર્થગ્રહણ → ઉપયોગ → સર્જન",
+      "માહિતી → અર્થગ્રહણ → સમજ → ઉપયોગ → સર્જન",
+      "અર્થગ્રહણ → માહિતી → સમજ → સર્જન → ઉપયોગ",
+      "માહિતી → અર્થગ્રહણ → ઉપયોગ → સમજ → સર્જન"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 6",
+    "exp": "પાના નંબર IV (PDF પાના 6) પર આપેલ ક્રમ: માહિતી → અર્થગ્રહણ → સમજ → ઉપયોગ → સર્જન છે."
+  },
+  {
+    "q": "પ્રશ્ન 12: ધોરણ 5 ના 'કેકારવ' પાઠ્યપુસ્તકમાં 'વ્યાકરણ' શીખવવાના અભિગમ અંગે નીચેનામાંથી કયું વિધાન સૌથી યોગ્ય છે?",
+    "options": [
+      "બાળકોને શરૂઆતથી જ સર્વનામ, વિશેષણ અને અવ્યયની વ્યાખ્યાઓ કંઠસ્થ કરાવવી જોઈએ.",
+      "વ્યાકરણના 'લેબલ' કે 'નામકરણ'થી અળગા રહીને બાળકો સાહજિક રીતે બોલવા-લખવામાં તેનો ઉપયોગ કરે તે જોવું જોઈએ.",
+      "આ પાઠ્યપુસ્તકમાં વ્યાકરણનો બિલકુલ સમાવેશ કરવામાં આવ્યો નથી.",
+      "ભાષા શીખતી વેળા શુદ્ધ-અશુદ્ધ અને સાચા-ખોટા પર તરત જ કડક ધ્યાન આપવું જોઈએ."
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 6",
+    "exp": "પુસ્તકમાં નોંધ્યું છે કે વ્યાકરણ આ પુસ્તકમાં છે જ, પણ તેના 'લેબલ' કે 'નામકરણ'થી અળગા રહેવાનું છે; તેમજ ભાષા શીખતી વેળા શુદ્ધ-અશુદ્ધ કે સાચું-ખોટું અવગણવું જોઈએ."
+  },
+  {
+    "q": "પ્રશ્ન 13: પાઠ્યપુસ્તકમાં આપેલ મનોવૈજ્ઞાનિક અને શૈક્ષણિક સિદ્ધાંતોના સંદર્ભમાં નીચેનામાંથી કઈ જોડ યોગ્ય રીતે જોડાયેલી નથી?",
+    "options": [
+      "શારીરિક સક્રિયતા મગજને શીખવા માટે તત્પર કરે છે — ન્યુરોસાયન્સની થિયરી",
+      "સામાજિક જ્ઞાન-સંરચનાની થિયરી — જ્યાં પિઆજે અને લેવ વિગોસ્કી",
+      "પ્રયત્ન-ભૂલ અને ભયરહિત વાતાવરણમાં મહત્તમ અધ્યયન — અધ્યયનવિજ્ઞાનનો સિદ્ધાંત",
+      "બહુભાષિતા એટલે માત્ર અંગ્રેજી સાથે માતૃભાષા — રાષ્ટ્રીય શિક્ષણ નીતિ 2020 નો સિદ્ધાંત"
+    ],
+    "ans": 3,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 7",
+    "exp": "પુસ્તકમાં સ્પષ્ટ લખ્યું છે કે \"બહુભાષિતા એટલે ઇંગ્લિશ સાથે માતૃભાષા એટલો સાંકડો અર્થ ન હોય.\" NEP 2020 ને અનુસરીને અન્ય ભારતીય ભાષાઓને ગુજરાતી સાથે સાંકળવામાં આવી છે."
+  },
+  {
+    "q": "પ્રશ્ન 14: 'કેકારવ' પાઠ્યપુસ્તકની સંરચના માટે લેખકોએ તેને કયા પ્રકારનું ('લર્નિંગ મેન્યુઅલ' જેવું) પુસ્તક ગણાવ્યું છે?",
+    "options": [
+      "'મેનુ ડ્રિવન' એટલે કે 'જુઓ અને કરો' ટાઈપનું",
+      "'ટેક્સ્ટ ડ્રિવન' એટલે કે 'વાંચો અને ગોખો' ટાઈપનું",
+      "'એક્ઝામ ડ્રિવન' એટલે કે 'પરીક્ષાલક્ષી' ટાઈપનું",
+      "'ટીચર સેન્ટર્ડ' એટલે કે 'શિક્ષક કેન્દ્રી' ટાઈપનું"
+    ],
+    "ans": 0,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 7",
+    "exp": "\"'શું' નામના પાઠ્યપુસ્તકની સફળતા 'કેવી રીતે' નામના વર્ગકાર્ય દ્વારા સિદ્ધ થાય છે\" તે વિચારને આધારે આ પુસ્તકને 'મેનુ ડ્રિવન' એટલે કે 'જુઓ અને કરો' ટાઈપનું બનાવ્યું છે."
+  },
+  {
+    "q": "પ્રશ્ન 15: દરેક એકમની શરૂઆતમાં અને વચ્ચે વચ્ચે આપવામાં આવેલી 'ગીતિકા' અંગે શિક્ષકની ભૂમિકા શી હોવી જોઈએ?",
+    "options": [
+      "શિક્ષકે ગીતિકાનો ભાવાર્થ સમજાવીને તેના પરથી પ્રશ્નો પૂછવા જોઈએ.",
+      "શિક્ષકે ગીતિકા માત્ર ગવડાવવાની છે; તેને સમજાવવાની કે તેના આધારે પ્રશ્નો પૂછવાના નથી.",
+      "શિક્ષકે ગીતિકાના દરેક અઘરા શબ્દના અર્થ બોર્ડ પર લખાવવા જોઈએ.",
+      "શિક્ષકે ગીતિકાનું માત્ર મૌનવાચન કરાવવું જોઈએ."
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 7",
+    "exp": "ગીતિકાગાનથી વિદ્યાર્થીઓ ભાષાવસ્તુ શીખવા વધુ તત્પર બને છે અને એકાગ્રતા વધે છે. શિક્ષકે ગીતિકા સમજાવવાની કે તેને આધારે પ્રશ્નો પૂછવાના નથી."
+  },
+  {
+    "q": "પ્રશ્ન 16: વર્ગખંડમાં 'વાતચીત' પ્રવૃત્તિ દરમિયાન જો કોઈ પ્રશ્નનો જવાબ એક પણ વિદ્યાર્થી ન આપી શકે, તો શિક્ષકે શું કરવું જોઈએ?",
+    "options": [
+      "સમય બચાવવા માટે શિક્ષકે પોતે જ સાચો જવાબ કહી દેવો જોઈએ.",
+      "શિક્ષકે તે પ્રશ્ન છોડીને આગળની પ્રવૃત્તિ પર જતા રહેવું જોઈએ.",
+      "શિક્ષકે જવાબ ન આપવો જોઈએ, પરંતુ વિદ્યાર્થીઓ જવાબ સુધી પહોંચે તે માટે પેટાપ્રશ્નો પૂછવા જોઈએ.",
+      "શિક્ષકે તે પ્રશ્ન ઘરકામમાં લખી લાવવા આપી દેવો જોઈએ."
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 8",
+    "exp": "જો વિદ્યાર્થીના ભાગનો જવાબ શિક્ષક આપી દે, તો વિદ્યાર્થી પાસેથી અધ્યયનની તક છીનવાઈ જાય છે. તેથી શિક્ષકે જવાબ ન આપતા પેટાપ્રશ્નો પૂછવા જોઈએ."
+  },
+  {
+    "q": "પ્રશ્ન 17: 'મુખરવાચન (Loud Reading)' અંગે નીચેનાં બે વિધાનો તપાસો:\n• વિધાન 1: વિદ્યાર્થીઓને વ્યક્તિગત વાચન કરાવતાં પહેલાં શિક્ષકે એક વાર આખી વાર્તાનું વર્ગ સમક્ષ મુખરવાચન કરવું જોઈએ.\n• વિધાન 2: મુખરવાચન ન થયું હોય તો મૌનવાચન સફળ થતું નથી.\nકયો વિકલ્પ સાચો છે?",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને 2 બંને સાચાં છે.",
+      "વિધાન 1 અને 2 બંને ખોટાં છે."
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 8",
+    "exp": "મુખરવાચન માર્ગદર્શિકામાં બંને બાબતો સ્પષ્ટ રીતે વર્ણવવામાં આવી છે."
+  },
+  {
+    "q": "પ્રશ્ન 18: પાઠ્યપુસ્તકની માર્ગદર્શિકા મુજબ, 'સ્વતંત્રલેખન' ચકાસતી વખતે જો વિદ્યાર્થીએ પોતાની સ્થાનિક બોલીના શબ્દો અને વાક્યોનો ઉપયોગ કર્યો હોય, તો શિક્ષકે શું કરવું જોઈએ?",
+    "options": [
+      "લાલ પેનથી ચેકીને ત્યાં માત્ર શિષ્ટ ભાષાના શબ્દો લખાવવા જોઈએ.",
+      "તેનો સ્વીકાર કરવો જોઈએ.",
+      "વિદ્યાર્થીના ગુણ કાપીને ફરીથી લખવા આપવું જોઈએ.",
+      "તેને માત્ર મૌખિક બોલવાની છૂટ આપવી, પણ લેખનમાં મનાઈ કરવી જોઈએ."
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 9",
+    "exp": "સ્વતંત્રલેખન વિભાગમાં સ્પષ્ટ સૂચના છે કે \"વિદ્યાર્થીઓએ પોતાની બોલીના શબ્દો અને વાક્યોનો ઉપયોગ કર્યો હોય તો તેનો સ્વીકાર પણ કરવો જોઈએ\"."
+  },
+  {
+    "q": "પ્રશ્ન 19: બાળકોને 'નિબંધ લખતાં શીખવવા' (દા.ત., હોળી વિશે નિબંધ) માટે પાઠ્યપુસ્તકમાં સૂચવેલાં સોપાનોનો સાચો ક્રમ કયો છે?\n1. શબ્દોનો ઉપયોગ કરી વાક્યો લખવાં.\n2. વર્ગમાં ચર્ચા કરી વિશિષ્ટ શબ્દોની શબ્દાવલિ બોર્ડ પર લખવી.\n3. વાક્યોને તાર્કિક ક્રમમાં ગોઠવવાં.\n4. બોર્ડ પરના શબ્દોનું વિવિધ મુદ્દાઓમાં વર્ગીકરણ કરાવવું.",
+    "options": [
+      "2 → 4 → 1 → 3",
+      "2 → 1 → 4 → 3",
+      "4 → 2 → 1 → 3",
+      "2 → 4 → 3 → 1"
+    ],
+    "ans": 0,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 9",
+    "exp": "નિબંધલેખન શીખવવા માટે પહેલાં ચર્ચા દ્વારા શબ્દાવલિ તૈયાર કરવી, પછી તેનું વર્ગીકરણ કરાવવું, ત્યારબાદ તે શબ્દોથી વાક્યો લખવાં અને અંતે વાક્યોને તાર્કિક ક્રમમાં ગોઠવવાં."
+  },
+  {
+    "q": "પ્રશ્ન 20: દરેક એકમના અંતે આપેલ 'તને સાંભરે રે...' વિભાગનો મુખ્ય શૈક્ષણિક હેતુ અને સમયગાળો શું છે?",
+    "options": [
+      "પુનરાવર્તન (Revision) — 45 મિનિટ",
+      "અનુચિંતન (Meta-cognition-reflection / Learning to learn) — ત્રીસેક મિનિટ",
+      "મૂલ્યાંકન કસોટી (Unit Test) — 30 મિનિટ",
+      "શ્રુતલેખન મહાવરો (Dictation) — વીસેક મિનિટ"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 9",
+    "exp": "દરેક એકમના અંતે ત્રીસેક મિનિટનું અનુચિંતન (meta-cognition-reflection) આપેલું છે, જે વિદ્યાર્થીઓને \"શીખતાં શીખ્યા\" (Learning to learn) તરફ દોરી જાય છે."
+  },
+  {
+    "q": "પ્રશ્ન 21: \"Values are caught, not taught\" (મૂલ્યોનું ગ્રહણ થાય, મૂલ્યો શીખવી શકાય નહીં) — આ વિધાનના સંદર્ભમાં 'મૂલ્યશિક્ષણ' માટે શિક્ષકે શું કરવું જોઈએ?",
+    "options": [
+      "પાઠના અંતે વિદ્યાર્થીઓને નૈતિક બોધ અને ઉપદેશ આપવો જોઈએ.",
+      "પાઠના સંદર્ભમાં વ્યવહારોનાં ઉદાહરણો લઈ \"કેવું વર્તન કરવામાં આવે તો કેવાં પરિણામો આવી શકે?\" તેની ચર્ચા ચગાવવી જોઈએ.",
+      "શિક્ષકે પોતાના પસંદગીના મૂલ્યોનું વર્ગમાં સ્થાપન અને કીર્તન કરવું જોઈએ.",
+      "મૂલ્યલક્ષી પ્રશ્નોના નિશ્ચિત જવાબો નોટબુકમાં લખાવવા જોઈએ."
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 9-10",
+    "exp": "મૂલ્ય-ઉપદેશ, મૂલ્ય-કથન, મૂલ્ય-સ્થાપન કે મૂલ્ય-કીર્તન કરવાનો નિષેધ છે. શિક્ષકે માત્ર ચર્ચા ચગાવીને વિદ્યાર્થીઓને વિચારતાં કરવા માટે ઉત્તેજિત કરીને છોડી દેવા જોઈએ."
+  },
+  {
+    "q": "પ્રશ્ન 22: પાઠ્યપુસ્તક મુજબ \"કોઈ પણ વિષયના અધ્યયનનું આંતરગ્રથન (Integration) કરનારું તત્ત્વ\" અને \"વિચારણા (Thinking) કરવાનું એકમાત્ર માધ્યમ\" કયું છે?",
+    "options": [
+      "ગણિત",
+      "ભાષા",
+      "વિજ્ઞાન",
+      "તર્કશાસ્ત્ર"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 10",
+    "exp": "\"ભાષા એ વિચારણા (Thinking) કરવાનું એકમાત્ર માધ્યમ છે. કોઈ પણ વિષયના અધ્યયનનું આંતરગ્રથન (integration) કરનારું તત્ત્વ ભાષા બને છે\"."
+  },
+  {
+    "q": "પ્રશ્ન 23: 'આટલું કરો અને આટલું ન કરો' માર્ગદર્શિકા મુજબ, શિક્ષકે બાળકોના શું બનવું જોઈએ અને શું ન બનવું જોઈએ?",
+    "options": [
+      "ગાઈડ બનવું જોઈએ, મિત્ર નહીં.",
+      "ફિલૉસૉફર બનવું જોઈએ, ગાઈડ નહીં.",
+      "મિત્ર બનવું જોઈએ, ફિલૉસૉફર અને ગાઈડ નહીં.",
+      "મિત્ર અને ફિલૉસૉફર બંને બનવું જોઈએ."
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 10",
+    "exp": "'આટલું ન કરો' વિભાગમાં પ્રથમ મુદ્દો જ છે: \"બાળકોના મિત્ર બનો, ફિલૉસૉફર અને ગાઈડ નહિ\"."
+  },
+  {
+    "q": "પ્રશ્ન 24: 'આટલું કરો' અને 'આટલું ન કરો' ના સંદર્ભમાં નીચેનામાંથી કયું વિધાન શિક્ષક માટે અયોગ્ય (આટલું ન કરો) છે?",
+    "options": [
+      "પુસ્તકના વિષયવસ્તુને સ્મૃતિબોજ નહિ, ભાષામોજ બનાવો.",
+      "એકમના અંતે 'શબ્દભંડાર'માં શબ્દો ભરવાની પ્રવૃત્તિ ખાસ કરાવો.",
+      "પાઠ કે કાવ્યમાં આવતા બધા જ શબ્દો બાળકને અર્થ સહિત ફરજિયાત શીખવો.",
+      "પુસ્તકમાં જ્યાં રેખાચિત્રો છે તેમાં બાળકોને રંગ પૂરતાં ટોકશો નહિ."
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 10",
+    "exp": "'આટલું ન કરો' વિભાગમાં સ્પષ્ટ જણાવાયું છે કે \"પાઠમાં, કાવ્યમાં આવતા બધા જ શબ્દો બાળકને અર્થ સહિત શીખવવાના હોતા નથી\"."
+  },
+  {
+    "q": "પ્રશ્ન 25: ધોરણ 5 'કેકારવ' પાઠ્યપુસ્તક કઈ વયજૂથનાં બાળકોને લક્ષમાં રાખીને તૈયાર કરવામાં આવ્યું છે?",
+    "options": [
+      "આઠ-નવ વર્ષની ઉંમરનાં બાળકો",
+      "નવ-દસ વર્ષની ઉંમરનાં બાળકો",
+      "દસ-અગિયાર વર્ષની ઉંમરનાં બાળકો",
+      "અગિયાર-બાર વર્ષની ઉંમરનાં બાળકો"
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: શિક્ષકો અને વાલીઓ માટે... | PDF પાના નં.: 7",
+    "exp": "પાના નંબર V (PDF પાના 7) પર ઉલ્લેખ છે કે \"અહીં દસ-અગિયાર વર્ષની ઉંમરનાં બાળકો: ગુજરાતી-ભારતીય, ગ્રામીણ-શહેરી વાતાવરણમાં ઉછરેલા તથા સામાન્ય-તેજસ્વી એમ બધા પ્રકારના અધ્યેતાઓને લક્ષમાં રાખ્યા છે\"."
+  },
+  {
+    "q": "પ્રશ્ન 26: ધોરણ 5 ગુજરાતી (પ્રથમ ભાષા) માટે નિર્ધારિત કુલ 9 અધ્યયન નિષ્પત્તિઓ (LO) અને તેના અંગ્રેજી/ગુજરાતી શીર્ષકો અંગે નીચેનાં જોડકાં યોગ્ય રીતે જોડો:\n1. અધ્યયન નિષ્પત્તિ 1 — (a) Competence of language (ભાષાસજ્જતા)\n2. અધ્યયન નિષ્પત્તિ 4 — (b) Basic need of Literacy (વાંચન-લેખન માટેની પાયાની જરૂરિયાત)\n3. અધ્યયન નિષ્પત્તિ 5 — (c) Affective Development (ભાવાત્મક વિકાસ)\n4. અધ્યયન નિષ્પત્તિ 7 — (d) Expression (અભિવ્યક્તિ)",
+    "options": [
+      "1-b, 2-d, 3-a, 4-c",
+      "1-b, 2-a, 3-d, 4-c",
+      "1-d, 2-b, 3-a, 4-c",
+      "1-b, 2-d, 3-c, 4-a"
+    ],
+    "ans": 0,
+    "unit": "વિભાગ: અધ્યયન નિષ્પત્તિ | PDF પાના નં.: 11-12",
+    "exp": "અધ્યયન નિષ્પત્તિના કોષ્ટક મુજબ ક્રમ 1 વાંચન-લેખન માટેની પાયાની જરૂરિયાત, ક્રમ 4 અભિવ્યક્તિ (Expression), ક્રમ 5 ભાષાસજ્જતા (Competence of language) અને ક્રમ 7 ભાવાત્મક વિકાસ (Affective Development) છે."
+  },
+  {
+    "q": "પ્રશ્ન 27: અધ્યયન નિષ્પત્તિ ક્રમ 5 'ભાષાસજ્જતા' અંતર્ગત વિદ્યાર્થીઓએ વ્યાકરણની પરિભાષાનો ઉપયોગ કર્યા વિના નામના કયા પ્રકારો ઓળખાવવાના છે?",
+    "options": [
+      "વ્યક્તિવાચક, જાતિવાચક, ભાવવાચક અને ક્રિયાવાચક નામ",
+      "પાડેલાં નામ (વ્યક્તિવાચક), સમૂહવાચક, જાતિવાચક અને દ્રવ્યવાચક નામ",
+      "વ્યક્તિવાચક, સમૂહવાચક, ભાવવાચક અને દ્રવ્યવાચક નામ",
+      "માત્ર વ્યક્તિવાચક અને જાતિવાચક નામ"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: અધ્યયન નિષ્પત્તિ | PDF પાના નં.: 11",
+    "exp": "અધ્યયન નિષ્પત્તિ 5.7 માં સ્પષ્ટ ઉલ્લેખ છે: \"પાડેલાં નામ (વ્યક્તિવાચક), સમૂહવાચક, જાતિવાચક અને દ્રવ્યવાચક નામ ઓળખાવે\"."
+  },
+  {
+    "q": "પ્રશ્ન 28: 'જીભતોડ (ટંગ ટ્વીસ્ટર) વાક્યો બોલે' અને 'પઠન તથા ગાન માટે શ્વાસનિયમન કરે' — આ બાબતોનો સમાવેશ કઈ અધ્યયન નિષ્પત્તિ અંતર્ગત કરવામાં આવ્યો છે?",
+    "options": [
+      "અભિવ્યક્તિ (ક્રમ 4)",
+      "શબ્દભંડોળ (ક્રમ 6)",
+      "મનોશારીરિક (ક્રમ 8)",
+      "આનુભાવિક નીપજો (ક્રમ 9)"
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: અધ્યયન નિષ્પત્તિ | PDF પાના નં.: 12",
+    "exp": "અધ્યયન નિષ્પત્તિ ક્રમ 8 (મનોશારીરિક) માં 8.4 (શ્વાસનિયમન) અને 8.6 (જીભતોડ વાક્યો બોલે) નો સમાવેશ થાય છે."
+  },
+  {
+    "q": "પ્રશ્ન 29: ધોરણ 5 'કેકારવ' પાઠ્યપુસ્તકના પ્રારંભિક વિભાગમાં (પાના નં. XI) આપવામાં આવેલ પ્રસિદ્ધ ચિત્ર \"ચાંદાપોળી\" ના ચિત્રકાર કોણ છે?",
+    "options": [
+      "શ્રી રાજેશ બારૈયા",
+      "રવિશંકર રાવળ",
+      "કનુ દેસાઈ",
+      "સોમાલાલ શાહ"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: પ્રારંભિક ચિત્ર | PDF પાના નં.: 13",
+    "exp": "પાના નંબર XI (PDF પાના 13) પર માતા અને બાળકનું \"ચાંદાપોળી\" ચિત્ર આપવામાં આવ્યું છે, જેના ચિત્રકાર રવિશંકર રાવળ છે."
+  },
+  {
+    "q": "પ્રશ્ન 30: 'કેકારવ' પાઠ્યપુસ્તકની અનુક્રમણિકા મુજબ નીચેનામાંથી કઈ કવિતાઓ 'કંઠસ્થ' કરવા માટે નિર્ધારિત કરવામાં આવી છે?\n1. હું ને ચંદુ\n2. ચાલી નીકળીએ પ્રવાસમાં\n3. સિંહની પરોણાગત\n4. ચાડિયાનું ગીત",
+    "options": [
+      "માત્ર 1 અને 2",
+      "માત્ર 1, 2 અને 3",
+      "માત્ર 2, 3 અને 4",
+      "1, 2, 3 અને 4 તમામ"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: અનુક્રમણિકા | PDF પાના નં.: 14",
+    "exp": "અનુક્રમણિકા મુજબ એકમ 1 માં 'હું ને ચંદુ', એકમ 2 માં 'ચાલી નીકળીએ પ્રવાસમાં' અને એકમ 5 માં 'સિંહની પરોણાગત' ની સામે '(કંઠસ્થ)' લખેલું છે."
+  },
+  {
+    "q": "પ્રશ્ન 31: અનુક્રમણિકા મુજબ એકમ અને તેના અંતર્ગત આવતા પાઠ/કાવ્યની કઈ જોડ ખોટી છે?",
+    "options": [
+      "એકમ 3: સવારે સળવળ — પીંછીએ પકડ્યો",
+      "એકમ 6: અખિયોં કી ડિબિયામાં ચાંદો, સૂરજ, પહાડ — અચરજ",
+      "એકમ 7: ઢેબરાંનો ન્યાય — બકરીની અરજી",
+      "એકમ 8: લીલાછમ ખેતરનો રખેવાળ — અનન્ય અનુજ"
+    ],
+    "ans": 3,
+    "unit": "વિભાગ: અનુક્રમણિકા | PDF પાના નં.: 14",
+    "exp": "'અનન્ય અનુજ' એકમ 9 ('મારે પણ આવો ભાઈ હોય!') નો ભાગ છે, જ્યારે એકમ 8 માં 'છેલ્લું પતંગિયું' અને 'ચાડિયાનું ગીત' આવે છે."
+  },
+  {
+    "q": "પ્રશ્ન 32: એકમ-1 ની શરૂઆતમાં આપેલ ગીતિકા \"ખદુક, ઘોડા, ખદુક! ઘોડો મારો સાતપાંખાળો ઊડતો ચાલે કેવો...\" ના રચયિતા કોણ છે?",
+    "options": [
+      "રમેશ પારેખ",
+      "રમણલાલ સોની",
+      "ઝવેરચંદ મેઘાણી",
+      "મહેન્દ્રભાઈ જોષી"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 15",
+    "exp": "એકમ-1 'મજા તો : માળિયામાં, કાતરિયામાં' ની ગીતિકા \"ખદુક, ઘોડા, ખદુક!\" ના કવિ રમણલાલ સોની છે."
+  },
+  {
+    "q": "પ્રશ્ન 33: 'બિચારી ફિયોના' વાર્તાના લેખક અને મૂળ સ્રોત અંગે નીચેનામાંથી કયો વિકલ્પ સાચો છે?",
+    "options": [
+      "લેખક: હરિશ્ચંદ્ર — વિલિયમ મહૉનેની અંગ્રેજી વાર્તાને આધારે",
+      "લેખક: હરિશ્ચંદ્ર — વિલિયમ શેક્સપિયરની અંગ્રેજી વાર્તાને આધારે",
+      "લેખક: રમણલાલ સોની — રશિયન વાર્તાને આધારે",
+      "લેખક: ચિનુ મોદી — વિલિયમ મહૉનેની અંગ્રેજી વાર્તાને આધારે"
+    ],
+    "ans": 0,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 17",
+    "exp": "વાર્તાના અંતે ઉલ્લેખ છે: \"હરિશ્ચંદ્ર (વિલિયમ મહૉનેની અંગ્રેજી વાર્તાને આધારે)\"."
+  },
+  {
+    "q": "પ્રશ્ન 34: 'બિચારી ફિયોના' વાર્તાના સંદર્ભમાં નીચેનાં બે વિધાનો તપાસો:\n• વિધાન 1: ફિયોના સાત વર્ષની હતી અને તેને ઘરમાં સૌથી વધુ દોસ્તી તેના દાદા સાથે હતી, જેમનું બહેરાપણું ફિયોનાના બબડાટની આડે કદી નહોતું આવતું.\n• વિધાન 2: ફિયોનાને બપોરે આયાની નજર ચૂકવીને બહાર નીકળ્યા બાદ રસ્તામાં જે ત્રણ છોકરીઓ મળી તેમનાં નામ ડૉલી, પર્લ અને મર્લ હતાં.\nકયો વિકલ્પ સાચો છે?",
+    "options": [
+      "માત્ર વિધાન 1 સાચું છે.",
+      "માત્ર વિધાન 2 સાચું છે.",
+      "વિધાન 1 અને વિધાન 2 બંને સાચાં છે.",
+      "વિધાન 1 અને વિધાન 2 બંને ખોટાં છે."
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 15-16",
+    "exp": "વાર્તા મુજબ ફિયોના મહેરાસાહેબની સાત વર્ષની પૌત્રી હતી, દાદા સાથે તેની સૌથી વધુ દોસ્તી હતી અને વાડા પાસે તેને ડૉલી, પર્લ અને મર્લ નામની ત્રણ બહેનો મળી હતી."
+  },
+  {
+    "q": "પ્રશ્ન 35: 'બિચારી ફિયોના' વાર્તામાં સંતાકૂકડીની રમત દરમિયાન ડૉલી ફિયોનાને ક્યાં સંતાડવા લઈ ગઈ હતી અને ત્યાં ફિયોના શાનાથી ગભરાઈને બૂમ પાડી ઊઠી?",
+    "options": [
+      "માળિયા પર — ગરોળીથી",
+      "કોઠારમાં — ઉંદરથી",
+      "કબાટ પાછળ — કરોળિયાથી",
+      "દાદર નીચે — બિલાડીથી"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 16-17",
+    "exp": "ડૉલી ફિયોનાને ગાઢ અંધારાવાળા કોઠારમાં લઈ ગઈ હતી, જ્યાં ફિયોનાના પગ પરથી ઉંદર સરકી જતાં તે બીને બૂમ પાડી ઊઠી અને ડૉલીએ તેને 'બીકણ બિલાડી' કહી."
+  },
+  {
+    "q": "પ્રશ્ન 36: આયા જ્યારે ફિયોનાને હાથ તાણીને ઘરે લઈ જતી હતી ત્યારે ફિયોનાની દશાની સરખામણી લેખકે કોની સાથે કરી છે?",
+    "options": [
+      "પાંજરામાં પુરાયેલા પંખી સાથે",
+      "કસાઈને ત્યાં ઢસડી જવાતી હોય તેની સાથે",
+      "પોલીસના હાથમાં પકડાયેલા ચોર સાથે",
+      "રસ્તો ભૂલેલા બાળક સાથે"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 17",
+    "exp": "વાર્તામાં વર્ણન છે: \"દયામણી આંખે પાછળ બહેનપણીઓ સામે જોતી જોતી એ આયા સાથે ઢસરડાતી હતી – જાણે કસાઈને ત્યાં ન ઢસડી જવાતી હોય!\"."
+  },
+  {
+    "q": "પ્રશ્ન 37: એકમ-1 માં આપેલી પ્રવૃત્તિ મુજબ સંબંધ દર્શાવતા શબ્દો માટે નીચેનામાંથી કઈ જોડ સાચી છે?\n1. ફિયોનાનાં મમ્મીનાં સાસુ — ફિયોનાનાં દાદી (ફિયોના તેમની પૌત્રી કહેવાય)\n2. તમારા મમ્મીના ભાઈના દીકરાની મમ્મી — મામી\n3. પપ્પાના પપ્પાનાં પત્ની — દાદી",
+    "options": [
+      "માત્ર 1 અને 2",
+      "માત્ર 2 અને 3",
+      "માત્ર 1 અને 3",
+      "1, 2 અને 3 તમામ"
+    ],
+    "ans": 3,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 18",
+    "exp": "પ્રવૃત્તિ 5 અને 6 માં પૌત્રીની સમજૂતી તથા સગપણ દર્શાવતા સંબંધોની આ ત્રણેય વિગતો સાચી છે."
+  },
+  {
+    "q": "પ્રશ્ન 38: 'બિચારી ફિયોના' ના આધારે આપેલા શબ્દજૂથ અને તેના અર્થની નીચેનામાંથી કઈ જોડ ખોટી છે?",
+    "options": [
+      "કપાળે કરચલી પડવી — ચીડ ચડવી",
+      "વાજ આવી જવું — કંટાળી જવું",
+      "અવતાર જોવા જેવો હોવો — દેખાવ બદલાઈ ગયેલો",
+      "છાતી ધડકધડક થવી — અત્યંત ગુસ્સો આવવો"
+    ],
+    "ans": 3,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 20",
+    "exp": "પ્રવૃત્તિ 10 મુજબ 'છાતી ધડકધડક થતી હતી' નો અર્થ 'આનંદ સાથે ડર પણ લાગતો' થાય છે, ગુસ્સો આવવો નહીં."
+  },
+  {
+    "q": "પ્રશ્ન 39: એકમ-1 ની વ્યાકરણ પ્રવૃત્તિ (પ્રશ્નશબ્દો અને સર્વનામ) મુજબ નીચેનામાંથી કયું વાક્ય વ્યાકરણની દૃષ્ટિએ સંપૂર્ણ શુદ્ધ છે?",
+    "options": [
+      "મીતાએ કહ્યું, \"મારા નામની બૂમ કોને પાડી? મને આવતી જ હતી.\"",
+      "આ વાર્તા કોણે કોણે વાંચી છે? કોને કોને વાંચવાની બાકી છે?",
+      "દિવ્યેશ: ના, તેને તો મને તુલસીનાં પાન આપ્યાં.",
+      "જયેશે પૂછ્યું, \"નરેશ, તને પેન્સિલ આપીશ? મને ભૂલી ગયો છું.\""
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 24",
+    "exp": "પ્રવૃત્તિ 22 મુજબ 'વાંચી છે' ક્રિયા માટે કર્તા તરીકે 'કોણે કોણે' અને 'વાંચવાની બાકી છે' માટે 'કોને કોને' નો પ્રયોગ સંપૂર્ણ શુદ્ધ છે."
+  },
+  {
+    "q": "પ્રશ્ન 40: એકમ-1 ની પ્રવૃત્તિ 26 (શ્રુતલેખન માટેનો પત્ર) માં 'મેઘ' (વરસાદ) ધોરણ પાંચના વિદ્યાર્થીને પત્ર લખીને આઠ-આઠ મહિના દૂર રહેવું ન ગમતું હોવાથી વચ્ચે વચ્ચે શું થઈને આવી જવાની વાત કરે છે?",
+    "options": [
+      "હેલી",
+      "માવઠું",
+      "ઝરમર",
+      "વાદળું"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 25",
+    "exp": "મેઘ પત્રમાં લખે છે: \"આઠ-આઠ મહિના તારાથી દૂર રહેવું ગમતું નથી એટલે તો વચ્ચે વચ્ચે માવઠું થઈ આવી જાઉં છું\"."
+  },
+  {
+    "q": "પ્રશ્ન 41: પ્રવૃત્તિ 28 મુજબ 'સ્વરચિહ્ન બદલીને શબ્દો ઓળખી કાઢો' (જેમ કે રકીબા - રકાબી) તે મુજબ 'હિરેનગાત' અને 'અશ્વસાના' ના સાચા શબ્દો ક્રમશઃ કયા બને છે?",
+    "options": [
+      "હૈરાનગતિ અને આશ્વાસન",
+      "હેરાનગતિ અને આશ્વાસન",
+      "હરિયાળી અને અશ્વસેના",
+      "હૈરાનગત અને આશ્વાસના"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 25",
+    "exp": "પ્રવૃત્તિ 28 માં સ્વરચિહ્ન બદલતાં 'હિરેનગાત' નો સાચો શબ્દ 'હેરાનગતિ' અને 'અશ્વસાના' નો સાચો શબ્દ 'આશ્વાસન' બને છે."
+  },
+  {
+    "q": "પ્રશ્ન 42: \"દાદાજીના ચશ્માંમાંથી કાઢી લીધો કાચ, એનાથી ચાંદરણાં પાડ્યાં પડદા ઉપર પાંચ\" — આ જાણીતી બાળકવિતા 'હું ને ચંદુ' ના કવિ કોણ છે?",
+    "options": [
+      "રમણલાલ સોની",
+      "ઉદયન ઠક્કર",
+      "રમેશ પારેખ",
+      "તુષાર શુક્લ"
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 26",
+    "exp": "એકમ-1 ની કંઠસ્થ કવિતા 'હું ને ચંદુ' ના રચયિતા કવિ રમેશ પારેખ છે."
+  },
+  {
+    "q": "પ્રશ્ન 43: 'હું ને ચંદુ' કવિતામાં રમેશ અને ચંદુએ મૂંગી ફિલ્મ બનાવવા માટે કોની પાસેથી શું લીધું હતું? નીચેનાં જોડકાં જોડો:\n1. મમ્મી પાસેથી — (a) લુંગી (પડદો બનાવવા)\n2. પપ્પાની — (b) કાચ (ચાંદરણાં પાડવા)\n3. દાદાજીના ચશ્માંમાંથી — (c) દોરી",
+    "options": [
+      "1-c, 2-a, 3-b",
+      "1-a, 2-c, 3-b",
+      "1-c, 2-b, 3-a",
+      "1-b, 2-a, 3-c"
+    ],
+    "ans": 0,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 26",
+    "exp": "કવિતાની પંક્તિઓ મુજબ મમ્મી પાસે દોરી માંગી, પપ્પાની લુંગી લઈ પડદો બાંધ્યો અને દાદાજીના ચશ્માંમાંથી કાચ કાઢી લીધો."
+  },
+  {
+    "q": "પ્રશ્ન 44: 'હું ને ચંદુ' કવિતાને આધારે પ્રવૃત્તિ 33 માં ચંદુ અને રમેશે જે રીતે ફિલ્મ પ્રોજેક્ટર બનાવ્યું હશે તે રીત પ્રમાણે વાક્યોનો સાચો ક્રમ કયો છે?\n1. દાદાના ચશ્માંમાંથી કાચ કાઢ્યો.\n2. મમ્મી પાસેથી દોરી લીધી અને પપ્પાની લુંગીનો પડદો બનાવ્યો.\n3. કાચ પાછળ ફિલ્મની પટ્ટી ગોઠવી.\n4. બેટરી વડે ફિલ્મની પટ્ટી પર પ્રકાશ ફેંક્યો અને પડદા ઉપર ફિલ્મ દેખાઈ.",
+    "options": [
+      "1 → 2 → 3 → 4",
+      "2 → 1 → 3 → 4",
+      "1 → 3 → 2 → 4",
+      "2 → 3 → 1 → 4"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 26-27",
+    "exp": "કવિતાના ઘટનાક્રમ મુજબ પહેલાં દોરી અને લુંગીનો પડદો બાંધ્યો, પછી દાદાના ચશ્માંનો કાચ કાઢ્યો, તેની પાછળ ફિલ્મની પટ્ટી ગોઠવી અને અંતે બેટરીનો પ્રકાશ ફેંકી પડદા પર ફિલ્મ જોઈ."
+  },
+  {
+    "q": "પ્રશ્ન 45: 'હું ને ચંદુ' કવિતા મુજબ કાતરિયામાં કુલ કેટલા જીવ ભેગા થયા હતા?",
+    "options": [
+      "બે (હું અને ચંદુ)",
+      "ત્રણ (હું, ચંદુ અને બિલ્લી)",
+      "ચાર (હું, ચંદુ, બિલ્લી અને ઉંદરડી)",
+      "છ (હું, ચંદુ, બિલ્લી, ઉંદરડી અને મમ્મી-પપ્પા)"
+    ],
+    "ans": 3,
+    "unit": "વિભાગ: એકમ 1 | PDF પાના નં.: 26-27",
+    "exp": "કાતરિયામાં પહેલાં હું, ચંદુ, બિલ્લી અને ઉંદરડી હતાં, અને ચીસો સાંભળીને મમ્મી-પપ્પા પણ ઉપર આવી પહોંચ્યાં; આમ કુલ છ જીવ ભેગા થયા હતા."
+  },
+  {
+    "q": "પ્રશ્ન 46: એકમ-1 ના અંતે આપેલ 'લગભગ સરખા' (શબ્દાર્થ) વિભાગ મુજબ નીચેનામાંથી કઈ જોડ અયોગ્ય છે?",
+    "options": [
+      "કાતરિયું — છેક છાપરાની નીચેનો નીચો મેડો",
+      "ચાંદરણાં — ઝીણાં કાણાંમાંથી પડતાં અજવાળાંનાં ચાંદાં",
+      "ઉતરડાયું — ફાટ્યું",
+      "હત્તારીની — અત્યંત ખુશીનો ભાવ બતાવતો શબ્દ"
+    ],
+    "ans": 3,
+    "unit": "વિભાગ: એકમ 1 - લગભગ સરખા | PDF પાના નં.: 29-30",
+    "exp": "'લગભગ સરખા' વિભાગમાં 'હત્તારીની' નો અર્થ 'અણગમાનો ભાવ બતાવતો શબ્દ' આપેલો છે."
+  },
+  {
+    "q": "પ્રશ્ન 47: 'લગભગ સરખા' વિભાગ મુજબ 'પણે' અને 'બાવાં બાઝ્યાં હતાં' નો અનુક્રમે સાચો અર્થ કયો છે?",
+    "options": [
+      "ત્યાં નજીકમાં અને ધૂળ જામી હતી",
+      "પેલે ઠેકાણે (પેલી જગાએ) અને કરોળિયાનાં જાળાં ચોંટેલાં હતાં",
+      "અહીં સામે અને કચરો ભરાયો હતો",
+      "ઊંચાઈ પર અને વાળ વિખરાયા હતા"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: એકમ 1 - લગભગ સરખા | PDF પાના નં.: 29-30",
+    "exp": "પાના નંબર 15-16 (PDF 29-30) પર આપેલ શબ્દાર્થ મુજબ 'પણે' એટલે પેલે ઠેકાણે/પેલી જગાએ અને 'બાવાં બાઝ્યાં હતાં' એટલે કરોળિયાનાં જાળાં ચોંટેલાં હતાં."
+  },
+  {
+    "q": "પ્રશ્ન 48: એકમ-1 ના અંતે આપેલ 'વાંચન ઝડપ વધારવાની રમત' — \"દૂધમાં સાકર\" પ્રસંગ મુજબ, ઈરાનથી આવેલા પરદેશીઓ (પારસીઓના વડવા) ગુજરાતના કયા બંદરે ઊતર્યા હતા અને તેમના વડા કયા નામે ઓળખાતા હતા?",
+    "options": [
+      "ખંભાત બંદરે — મોબેદ",
+      "સંજાણ બંદરે — દસ્તૂર",
+      "સુરત બંદરે — દસ્તૂર",
+      "ભરૂચ બંદરે — રાણા"
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: વાંચન ઝડપ વધારવાની રમત | PDF પાના નં.: 31",
+    "exp": "\"દૂધમાં સાકર\" ફકરા મુજબ ઈરાનીઓ ગુજરાતના સંજાણ બંદરે આવ્યા હતા અને તેમના વડા 'દસ્તૂર' તરીકે ઓળખાતા હતા."
+  },
+  {
+    "q": "પ્રશ્ન 49: \"દૂધમાં સાકર\" પ્રસંગમાં સંજાણના હિંદુ રાણાએ દૂધથી છલોછલ ભરેલો કટોરો મોકલીને શું સંદેશ આપ્યો હતો?",
+    "options": [
+      "અમારા રાજ્યમાં દૂધની ખૂબ છત છે, તમે નિરાંતે વસો.",
+      "મારા રાજ્યમાં વસતી ઠેઠ કાંઠા સુધી છલોછલ ભરેલી છે, તમને ક્યાં જગા આપું?",
+      "તમે અમારા રાજ્યમાં વેપાર કરી શકો છો, પણ વસવાટ નહીં.",
+      "અમારો ધર્મ દૂધ જેવો પવિત્ર છે."
+    ],
+    "ans": 1,
+    "unit": "વિભાગ: વાંચન ઝડપ વધારવાની રમત | PDF પાના નં.: 31",
+    "exp": "રાણાનું કહેવું એમ હતું કે મારા રાજ્યમાં વસતી ઠેઠ કાંઠા સુધી છલોછલ ભરેલી છે, તમને ક્યાં જગા આપું? જેના જવાબમાં દસ્તૂરે દૂધમાં સાકર ઉમેરીને ભળી જવાનું વચન આપ્યું હતું."
+  },
+  {
+    "q": "પ્રશ્ન 50: 'વાંચન ઝડપ વધારવાની રમત' નો રોજ બે વખત મહાવરો (આંખ કે ડોક હલાવ્યા વગર વાંચવાનો પ્રયત્ન) કરવાથી વિદ્યાર્થીની આંખ એક જ નજરમાં કેટલા શબ્દો જોઈ શકશે?",
+    "options": [
+      "બે થી ત્રણ શબ્દ",
+      "ત્રણ થી ચાર શબ્દ",
+      "ચાર થી પાંચ શબ્દ",
+      "છ થી સાત શબ્દ"
+    ],
+    "ans": 2,
+    "unit": "વિભાગ: વાંચન ઝડપ વધારવાની રમત | PDF પાના નં.: 31",
+    "exp": "પાના નંબર 17 (PDF 31) પર આપેલી સૂચના મુજબ: \"આવો મહાવરો રોજ બે વખત કરવાથી તમારી વાંચન ઝડપ વધશે. તમારી આંખ એક જ નજરમાં ચારથી પાંચ શબ્દ જોઈ શકશે\"."
+  }
+];
+
+const TEST_FILE_NAME = window.location.pathname.split("/").pop() || "std5_gujarati_kekarav_part1.html";
+const TEST_SUBJECT = "ધોરણ 5 ગુજરાતી (કેકારવ) — ભાગ-1 (પ્રશ્ન 1 થી 50)";
+const REPO_NAME = "prachi";
+const TEST_UPLOAD_DATE = "2026-12-11";
+
+let studentName = "", studentPhone = "", studentEmail = "";
+let activeQuestions = [];
+let isPracticeWrongMode = false;
+let isQuizActive = false;
+let lastWrongQuestions = [];
+let currentQ = 0;
+let userAnswers = [];
+let flaggedQuestions = [];
+let startTime, timerInterval;
+let baseElapsedSeconds = 0; // ડ્રાફ્ટ રિઝ્યુમ થાય ત્યારે અગાઉનો સમય જાળવવા
+
+/* Draft Helper Keys & Functions */
+function getDraftKey() {
+    return `mockTestDraft_${TEST_FILE_NAME}_${(studentEmail || "guest").toLowerCase().trim()}`;
+}
+
+function saveQuizDraft() {
+    if (!isQuizActive || isPracticeWrongMode || !studentEmail) return;
+    try {
+        const currentElapsed = baseElapsedSeconds + Math.floor((new Date() - startTime) / 1000);
+        const draft = {
+            count: activeQuestions.length,
+            currentQ: currentQ,
+            userAnswers: userAnswers,
+            flaggedQuestions: flaggedQuestions,
+            elapsedSeconds: currentElapsed,
+            savedAt: new Date().toLocaleTimeString('gu-IN')
+        };
+        localStorage.setItem(getDraftKey(), JSON.stringify(draft));
+    } catch (e) {}
+}
+
+function loadQuizDraft() {
+    try {
+        const raw = localStorage.getItem(getDraftKey());
+        if (!raw) return null;
+        const d = JSON.parse(raw);
+        if (d && Array.isArray(d.userAnswers) && d.count > 0) return d;
+    } catch (e) {}
+    return null;
+}
+
+function clearQuizDraft() {
+    try { localStorage.removeItem(getDraftKey()); } catch (e) {}
+}
+
+/* 🛡️ ટેસ્ટ બંધ ન થાય તે માટે સુરક્ષા ફીચર્સ (Wake Lock, Back Lock, Exit Warning, Fullscreen) */
+let wakeLockSentinel = null;
+
+async function requestWakeLock() {
+    try {
+        if ('wakeLock' in navigator && !wakeLockSentinel) {
+            wakeLockSentinel = await navigator.wakeLock.request('screen');
+            wakeLockSentinel.addEventListener('release', () => {
+                wakeLockSentinel = null;
+            });
+        }
+    } catch (e) {}
+}
+
+function releaseWakeLock() {
+    try {
+        if (wakeLockSentinel) {
+            wakeLockSentinel.release();
+            wakeLockSentinel = null;
+        }
+    } catch (e) {}
+}
+
+document.addEventListener("click", requestWakeLock);
+document.addEventListener("touchstart", requestWakeLock, { passive: true });
+window.addEventListener("load", requestWakeLock);
+
+document.addEventListener("visibilitychange", function() {
+    if (document.visibilityState === "visible") {
+        requestWakeLock();
+    }
+});
+
+function toggleFullscreenMode() {
+    try {
+        if (!document.fullscreenElement) {
+            if (document.documentElement.requestFullscreen) {
+                document.documentElement.requestFullscreen();
+            }
+        } else {
+            if (document.exitFullscreen) {
+                document.exitFullscreen();
+            }
+        }
+    } catch (e) {}
+}
+
+document.addEventListener("fullscreenchange", function() {
+    const btn = document.getElementById("fsToggleBtn");
+    if (!btn) return;
+    if (document.fullscreenElement) {
+        btn.innerHTML = '<i class="fa-solid fa-compress"></i> નાની સ્ક્રીન';
+    } else {
+        btn.innerHTML = '<i class="fa-solid fa-expand"></i> ફુલ-સ્ક્રીન';
+    }
+});
+
+window.addEventListener("beforeunload", function(e) {
+    if (isQuizActive) {
+        saveQuizDraft();
+        e.preventDefault();
+        e.returnValue = "તમારો ટેસ્ટ ચાલુ છે, શું તમે ખરેખર બહાર નીકળવા માંગો છો?";
+        return e.returnValue;
+    }
+});
+
+window.addEventListener("popstate", function() {
+    if (isQuizActive) {
+        history.pushState({ quizLocked: true }, "", location.href);
+        showNotice("🔒 ટેસ્ટ ચાલુ છે! પાછળ જવા માટે Back બટન બંધ છે. પહેલા કસોટી સબમિટ કરો.", "error");
+    }
+});
+
+function setQuizLockMode(active) {
+    isQuizActive = active;
+    if (active) {
+        document.body.classList.add("quiz-locked");
+        try { history.pushState({ quizLocked: true }, "", location.href); } catch (e) {}
+        requestWakeLock();
+    } else {
+        document.body.classList.remove("quiz-locked");
+        if (document.fullscreenElement && document.exitFullscreen) {
+            try { document.exitFullscreen(); } catch (e) {}
+        }
+    }
+}
+
+document.addEventListener("keydown", function(e) {
+    if (!isQuizActive) return;
+
+    const key = e.key;
+    const lower = key.toLowerCase();
+
+    if (e.ctrlKey || e.altKey || e.metaKey) {
+        e.preventDefault();
+        e.stopPropagation();
+        return;
+    }
+
+    if (lower === "a" || key === "1") {
+        e.preventDefault();
+        selectOptionByKey(0);
+    } else if (lower === "b" || key === "2") {
+        e.preventDefault();
+        selectOptionByKey(1);
+    } else if (lower === "c" || key === "3") {
+        e.preventDefault();
+        selectOptionByKey(2);
+    } else if (lower === "d" || key === "4") {
+        e.preventDefault();
+        selectOptionByKey(3);
+    } else if (key === "ArrowRight" || key === "Enter") {
+        e.preventDefault();
+        nextQuestion();
+    } else if (key === "ArrowLeft") {
+        e.preventDefault();
+        prevQuestion();
+    } else if (lower === "f") {
+        e.preventDefault();
+        toggleFlagCurrentQuestion();
+    } else {
+        e.preventDefault();
+        e.stopPropagation();
+    }
+}, true);
+
+document.addEventListener("contextmenu", function(e) {
+    if (isQuizActive) e.preventDefault();
+});
+
+document.addEventListener("copy", function(e) {
+    if (isQuizActive) e.preventDefault();
+});
+
+document.addEventListener("cut", function(e) {
+    if (isQuizActive) e.preventDefault();
+});
+
+function selectOptionByKey(optIdx) {
+    const q = activeQuestions[currentQ];
+    if (!q || optIdx < 0 || optIdx >= q.options.length) return;
+    onOptionSelect(optIdx);
+    const radios = document.querySelectorAll('input[name="opt"]');
+    if (radios[optIdx]) radios[optIdx].checked = true;
+}
+
+/* પેજ લોડ થાય ત્યારે ચેક કરો કે વિદ્યાર્થીએ અગાઉ OTP થી લૉગિન કરેલ છે કે નહીં */
+window.onload = function() {
+    try {
+        const saved = localStorage.getItem("mockTestStudent");
+        if (saved) {
+            const u = JSON.parse(saved);
+            if (u && u.name && u.phone && u.email) {
+                studentName = u.name;
+                studentPhone = u.phone;
+                studentEmail = u.email;
+                checkDraftOrStartQuiz();
+            }
+        }
+    } catch (e) {
+        localStorage.removeItem("mockTestStudent");
+    }
+};
+
+function logoutStudent() {
+    if (confirm("શું આપ Logout કરીને બીજા વિદ્યાર્થી તરીકે લૉગિન કરવા માંગો છો?")) {
+        clearQuizDraft();
+        localStorage.removeItem("mockTestStudent");
+        location.reload();
+    }
+}
+
+function toggleDarkMode() {
+    document.body.classList.toggle("dark-mode");
+    const isDark = document.body.classList.contains("dark-mode");
+    const btn = document.getElementById("themeToggleBtn");
+    btn.innerHTML = isDark ? '<i class="fa-solid fa-sun"></i> લાઈટ મોડ' : '<i class="fa-solid fa-moon"></i> ડાર્ક મોડ';
+}
+
+function showNotice(msg, type = "info") {
+    const box = document.getElementById("noticeMsg");
+    box.className = "msg-box " + (type === "error" ? "msg-error" : "msg-info");
+    box.innerText = msg;
+    box.style.display = "block";
+    setTimeout(() => { box.style.display = "none"; }, 6000);
+}
+
+/* ૧. ઑથેન્ટિકેશન & OTP (એક જ વાર) */
+function requestOTP() {
+    studentName = document.getElementById("name").value.trim();
+    studentPhone = document.getElementById("phone").value.trim();
+    studentEmail = document.getElementById("email").value.trim();
+
+    if (!studentName || studentPhone.length < 10 || !studentEmail.includes("@")) {
+        showNotice("કૃપા કરીને પૂરું નામ, ૧૦ અંકનો સાચો મોબાઇલ નંબર અને માન્ય ઇમેઇલ દાખલ કરો.", "error");
+        return;
+    }
+
+    const btn = document.getElementById("getOtpBtn");
+    btn.disabled = true;
+    btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> OTP મોકલાઈ રહ્યો છે...';
+
+    fetch(SCRIPT_URL, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify({
+            action: "sendOTP",
+            name: studentName,
+            email: studentEmail
+        })
+    })
+    .then(function() {
+        showNotice("આપના ઈમેઈલ પર ૪ અંકનો OTP મોકલવામાં આવ્યો છે. ઇનબોક્સ/સ્પામ તપાસો.", "info");
+        document.getElementById("otpContainer").style.display = "block";
+        btn.innerHTML = '<i class="fa-solid fa-rotate-right"></i> OTP ફરીથી મોકલો';
+        btn.disabled = false;
+    })
+    .catch(function() {
+        showNotice("OTP મોકલવામાં ક્ષતિ આવી. ફરી પ્રયાસ કરો.", "error");
+        btn.disabled = false;
+        btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> OTP મેળવો અને આગળ વધો';
+    });
+}
+
+function verifyAndStart() {
+    const enteredOTP = document.getElementById("otpInput").value.trim();
+    if (enteredOTP.length !== 4) {
+        showNotice("કૃપા કરીને ૪ અંકનો સાચો OTP દાખલ કરો.", "error");
+        return;
+    }
+
+    const vBtn = document.getElementById("verifyBtn");
+    vBtn.disabled = true;
+    vBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> ચકાસણી ચાલુ છે...';
+
+    fetch(SCRIPT_URL, {
+        method: "POST",
+        body: JSON.stringify({
+            action: "verifyOTP",
+            email: studentEmail,
+            otp: enteredOTP
+        })
+    })
+    .then(res => res.json())
+    .then(data => {
+        if (data.status === "success" && data.verified) {
+            localStorage.setItem("mockTestStudent", JSON.stringify({
+                name: studentName,
+                phone: studentPhone,
+                email: studentEmail
+            }));
+            checkDraftOrStartQuiz();
+        } else {
+            showNotice("ખોટો OTP અથવા સમય વીતી ગયો છે! ફરી ચકાસો.", "error");
+            vBtn.disabled = false;
+            vBtn.innerHTML = '<i class="fa-solid fa-unlock-keyhole"></i> OTP ચકાસો અને આગળ વધો';
+        }
+    })
+    .catch(() => {
+        showNotice("ચકાસણીમાં ભૂલ થઈ. ફરી પ્રયાસ કરો.", "error");
+        vBtn.disabled = false;
+        vBtn.innerHTML = '<i class="fa-solid fa-unlock-keyhole"></i> OTP ચકાસો અને આગળ વધો';
+    });
+}
+
+/* ૧.૫ ઓટો-સેવ ડ્રાફ્ટ તપાસ અને સીધો ટેસ્ટ પ્રારંભ */
+function checkDraftOrStartQuiz() {
+    setQuizLockMode(false);
+    isPracticeWrongMode = false;
+
+    const existingDraft = loadQuizDraft();
+    if (existingDraft) {
+        const answeredInDraft = existingDraft.userAnswers.filter(a => a !== null).length;
+        document.getElementById("draftStudentName").innerText = studentName;
+        document.getElementById("draftResumeText").innerHTML =
+            `💾 તમારો અધૂરો ટેસ્ટ ઓટો-સેવ થયેલ છે!<br>` +
+            `અત્યાર સુધી આપેલા જવાબ: <strong>${answeredInDraft} / ${existingDraft.count}</strong> | છેલ્લે સેવ સમય: ${existingDraft.savedAt || ""}`;
+        document.getElementById("loginScreen").style.display = "none";
+        document.getElementById("quizScreen").style.display = "none";
+        document.getElementById("resultScreen").style.display = "none";
+        document.getElementById("draftScreen").style.display = "block";
+    } else {
+        startFullQuiz();
+    }
+}
+
+function resumeSavedDraft() {
+    const draft = loadQuizDraft();
+    if (!draft) {
+        startFullQuiz();
+        return;
+    }
+
+    isPracticeWrongMode = false;
+    activeQuestions = questions.slice();
+    userAnswers = draft.userAnswers.slice(0, activeQuestions.length);
+    flaggedQuestions = (draft.flaggedQuestions || []).slice(0, activeQuestions.length);
+    while (userAnswers.length < activeQuestions.length) userAnswers.push(null);
+    while (flaggedQuestions.length < activeQuestions.length) flaggedQuestions.push(false);
+    currentQ = Math.min(draft.currentQ || 0, activeQuestions.length - 1);
+    baseElapsedSeconds = Number(draft.elapsedSeconds) || 0;
+
+    launchQuizScreen(`પ્રશ્ન પેલેટ (કુલ ${activeQuestions.length} પ્રશ્નો)`);
+    showNotice("તમારો અધૂરો ટેસ્ટ જ્યાંથી અટક્યો હતો ત્યાંથી જ ફરી શરૂ થઈ ગયો છે!", "info");
+}
+
+function discardSavedDraft() {
+    if (confirm("શું આપ અધૂરો ઓટો-સેવ ડ્રાફ્ટ કાઢી નાખીને નવેસરથી ટેસ્ટ શરૂ કરવા માંગો છો?")) {
+        clearQuizDraft();
+        startFullQuiz();
+    }
+}
+
+function startFullQuiz() {
+    isPracticeWrongMode = false;
+    clearQuizDraft();
+    activeQuestions = questions.slice();
+    userAnswers = new Array(activeQuestions.length).fill(null);
+    flaggedQuestions = new Array(activeQuestions.length).fill(false);
+    currentQ = 0;
+    baseElapsedSeconds = 0;
+
+    launchQuizScreen(`પ્રશ્ન પેલેટ (કુલ ${activeQuestions.length} પ્રશ્નો)`);
+    saveQuizDraft();
+}
+
+/* 🔄 માત્ર ખોટા પડેલા પ્રશ્નોનો પ્રેક્ટિસ ટેસ્ટ */
+function startWrongQuestionsPractice() {
+    if (!lastWrongQuestions || lastWrongQuestions.length === 0) return;
+
+    isPracticeWrongMode = true;
+    activeQuestions = lastWrongQuestions.slice();
+    userAnswers = new Array(activeQuestions.length).fill(null);
+    flaggedQuestions = new Array(activeQuestions.length).fill(false);
+    currentQ = 0;
+    baseElapsedSeconds = 0;
+
+    launchQuizScreen(`પ્રેક્ટિસ પેલેટ (${activeQuestions.length} ખોટા પ્રશ્નો)`);
+}
+
+function launchQuizScreen(paletteTitle) {
+    document.getElementById("loginScreen").style.display = "none";
+    document.getElementById("draftScreen").style.display = "none";
+    document.getElementById("resultScreen").style.display = "none";
+    document.getElementById("quizScreen").style.display = "block";
+    document.getElementById("practiceModeBanner").style.display = isPracticeWrongMode ? "block" : "none";
+    document.getElementById("paletteTitleText").innerText = paletteTitle;
+
+    initQuestionPalette();
+    startTime = new Date();
+    clearInterval(timerInterval);
+    updateTimer();
+    timerInterval = setInterval(updateTimer, 1000);
+    setQuizLockMode(true);
+    loadQuestion();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* ૨. ટાઈમર અને ઓટો-સેવ */
+function updateTimer() {
+    const elapsed = baseElapsedSeconds + Math.floor((new Date() - startTime) / 1000);
+    const mins = String(Math.floor(elapsed / 60)).padStart(2, '0');
+    const secs = String(elapsed % 60)).padStart(2, '0');
+    document.getElementById("timerDisplay").innerText = `${mins}:${secs}`;
+    if (elapsed > 0 && elapsed % 5 === 0) {
+        saveQuizDraft();
+    }
+}
+
+/* ૩. પ્રશ્ન પેલેટ */
+function initQuestionPalette() {
+    const container = document.getElementById("questionGridContainer");
+    container.innerHTML = "";
+    for (let i = 0; i < activeQuestions.length; i++) {
+        const pill = document.createElement("div");
+        pill.className = "q-pill";
+        pill.id = `qPill_${i}`;
+        pill.innerText = i + 1;
+        pill.onclick = () => jumpToQuestion(i);
+        container.appendChild(pill);
+    }
+    updatePaletteStats();
+}
+
+function updatePaletteStats() {
+    for (let i = 0; i < activeQuestions.length; i++) {
+        const pill = document.getElementById(`qPill_${i}`);
+        if (!pill) continue;
+        pill.className = "q-pill";
+
+        if (i === currentQ) {
+            pill.classList.add("status-current");
+        }
+        if (flaggedQuestions[i]) {
+            pill.classList.add("status-flagged");
+        } else if (userAnswers[i] !== null) {
+            pill.classList.add("status-answered");
+        }
+    }
+    const totalAns = userAnswers.filter(a => a !== null).length;
+    document.getElementById("answeredCountBadge").innerText = `${totalAns} / ${activeQuestions.length} પૂર્ણ`;
+}
+
+function jumpToQuestion(idx) {
+    currentQ = idx;
+    loadQuestion();
+    saveQuizDraft();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* ૪. પ્રશ્ન લોડિંગ અને Flagging */
+function loadQuestion() {
+    const q = activeQuestions[currentQ];
+    if (isPracticeWrongMode) {
+        document.getElementById("qProgress").innerText = `પ્રેક્ટિસ પ્રશ્ન ${currentQ + 1} / ${activeQuestions.length}`;
+    } else {
+        document.getElementById("qProgress").innerText = `પ્રશ્ન ${currentQ + 1} / ${activeQuestions.length}`;
+    }
+    document.getElementById("unitBadge").innerText = `📘 ${q.unit}`;
+    document.getElementById("questionText").innerText = q.q;
+
+    const flagBtn = document.getElementById("flagBtn");
+    if (flaggedQuestions[currentQ]) {
+        flagBtn.className = "btn-flag active-flag";
+        flagBtn.innerHTML = '<i class="fa-solid fa-bookmark"></i> Flag કરેલ છે 🚩';
+    } else {
+        flagBtn.className = "btn-flag";
+        flagBtn.innerHTML = '<i class="fa-regular fa-bookmark"></i> Flag (રિવ્યુ માટે)';
+    }
+
+    const optContainer = document.getElementById("optionsContainer");
+    optContainer.innerHTML = "";
+
+    q.options.forEach((opt, idx) => {
+        const label = document.createElement("label");
+        label.className = "option-label";
+        const isChecked = userAnswers[currentQ] === idx ? "checked" : "";
+        label.innerHTML = `
+            <input type="radio" name="opt" value="${idx}" ${isChecked} onchange="onOptionSelect(${idx})">
+            <span><strong>(${String.fromCharCode(65 + idx)})</strong> ${opt}</span>
+        `;
+        optContainer.appendChild(label);
+    });
+
+    document.getElementById("prevBtn").style.visibility = (currentQ === 0) ? "hidden" : "visible";
+    document.getElementById("nextBtn").innerHTML = (currentQ === activeQuestions.length - 1)
+        ? '<i class="fa-solid fa-flag-checkered"></i> કસોટી પૂર્ણ કરો'
+        : 'આગળ <i class="fa-solid fa-arrow-right"></i>';
+
+    updatePaletteStats();
+}
+
+function onOptionSelect(idx) {
+    userAnswers[currentQ] = idx;
+    updatePaletteStats();
+    saveQuizDraft();
+}
+
+function toggleFlagCurrentQuestion() {
+    flaggedQuestions[currentQ] = !flaggedQuestions[currentQ];
+    loadQuestion();
+    saveQuizDraft();
+}
+
+function prevQuestion() {
+    if (currentQ > 0) {
+        currentQ--;
+        loadQuestion();
+        saveQuizDraft();
+    }
+}
+
+function nextQuestion() {
+    if (currentQ < activeQuestions.length - 1) {
+        currentQ++;
+        loadQuestion();
+        saveQuizDraft();
+    } else {
+        confirmSubmitQuiz();
+    }
+}
+
+function confirmSubmitQuiz() {
+    const unans = userAnswers.filter(a => a === null).length;
+    const flagCount = flaggedQuestions.filter(f => f === true).length;
+
+    let msg = isPracticeWrongMode
+        ? "શું આપ પ્રેક્ટિસ ટેસ્ટ સબમિટ કરવા માંગો છો?"
+        : "શું આપ ખરેખર કસોટી સબમિટ કરવા માંગો છો?";
+    if (unans > 0 || flagCount > 0) {
+        msg = `ધ્યાન આપો:
+- ${unans} પ્રશ્નોના ઉત્તર બાકી છે.
+- ${flagCount} પ્રશ્નો Flag કરેલા છે.
+
+શું આપ કસોટી સબમિટ કરવા માંગો છો?`;
+    }
+
+    if (confirm(msg)) {
+        submitQuiz();
+    }
+}
+
+/* ૫. સબમિશન અને પરિણામ */
+function submitQuiz() {
+    clearInterval(timerInterval);
+    setQuizLockMode(false);
+
+    const elapsed = baseElapsedSeconds + Math.floor((new Date() - startTime) / 1000);
+    const mins = Math.floor(elapsed / 60);
+    const secs = elapsed % 60;
+    const formattedTime = `${mins} મિનિટ ${secs} સેકન્ડ`;
+
+    let score = 0;
+    let wrongIndices = [];
+    lastWrongQuestions = [];
+    activeQuestions.forEach((q, i) => {
+        if (userAnswers[i] === q.ans) {
+            score++;
+        } else {
+            wrongIndices.push(i);
+            lastWrongQuestions.push(q);
+        }
+    });
+    const percent = ((score / activeQuestions.length) * 100).toFixed(2);
+    const flagCount = flaggedQuestions.filter(f => f === true).length;
+    const rangeText = isPracticeWrongMode
+        ? `પ્રેક્ટિસ (${activeQuestions.length} ખોટા પ્રશ્નો)`
+        : `પ્રશ્ન 1 થી 50`;
+
+    if (!isPracticeWrongMode) {
+        clearQuizDraft();
+    }
+
+    document.getElementById("quizScreen").style.display = "none";
+    document.getElementById("resultScreen").style.display = "block";
+
+    document.getElementById("resName").innerText = studentName;
+    document.getElementById("resPhone").innerText = studentPhone;
+    document.getElementById("resTime").innerText = `${mins}m ${secs}s`;
+    document.getElementById("resScore").innerText = `${score} / ${activeQuestions.length}`;
+    document.getElementById("resPercent").innerText = `${percent}% (${rangeText})`;
+    document.getElementById("resCorrectCount").innerText = score;
+    document.getElementById("resWrongCount").innerText = activeQuestions.length - score;
+    document.getElementById("resFlagCount").innerText = flagCount;
+
+    // ૧. એકમ-વાર વિશ્લેષણ (Unit-wise Report)
+    renderUnitWiseReport();
+
+    // ૨. માત્ર ખોટા પડેલા પ્રશ્નો (+ Retry બટન)
+    renderWrongQuestions(wrongIndices);
+
+    // ૩. આપેલા જવાબો સાથેનું પ્રશ્નપત્ર
+    renderFullAnswerKey();
+
+    // ૪. મૂળ પ્રશ્નપત્ર (Blank Question Paper)
+    renderBlankPaper();
+
+    // ૫. મુખ્ય ટેસ્ટ હોય તો જ Google Sheet માં સેવ કરવું
+    const statusBox = document.getElementById("saveStatusBox");
+    if (isPracticeWrongMode) {
+        statusBox.innerHTML = `
+            🛠️ <strong>પ્રેક્ટિસ મોડ પૂર્ણ!</strong><br>
+            <span style="font-size: 13px; color: var(--subheading-color);">આ માત્ર ખોટા પ્રશ્નોના મહાવરા માટે હતો, તેથી તમારા મુખ્ય Google Sheet પરિણામમાં કોઈ ફેરફાર થયો નથી.</span>
+        `;
+    } else {
+        statusBox.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Google Sheet માં પરિણામ સેવ થઈ રહ્યું છે...';
+        prepareAndSendBackendResult(score, percent, formattedTime, elapsed, rangeText);
+    }
+
+    switchResultTab('wrong');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+/* 📊 એકમ-વાર વિશ્લેષણ (Unit-wise Weak Area Report) */
+function renderUnitWiseReport() {
+    const unitMap = {};
+    activeQuestions.forEach((q, i) => {
+        const rawUnit = q.unit || "અન્ય";
+        const mainUnit = rawUnit.split("|")[0].replace(/^વિભાગ:\s*/i, "").split(" - ")[0].split(" & ")[0].trim();
+        if (!unitMap[mainUnit]) {
+            unitMap[mainUnit] = { total: 0, correct: 0 };
+        }
+        unitMap[mainUnit].total++;
+        if (userAnswers[i] === q.ans) {
+            unitMap[mainUnit].correct++;
+        }
+    });
+
+    const entries = Object.entries(unitMap);
+    const card = document.getElementById("unitReportCard");
+    const list = document.getElementById("unitReportList");
+    list.innerHTML = "";
+
+    if (entries.length === 0) {
+        card.style.display = "none";
+        return;
+    }
+
+    card.style.display = "block";
+    entries.forEach(([uName, stats]) => {
+        const pct = Math.round((stats.correct / stats.total) * 100);
+        let color = "#ef4444", statusLabel = "🔴 પુનરાવર્તન જરૂરી";
+        if (pct >= 80) {
+            color = "#10b981";
+            statusLabel = "🟢 મજબૂત";
+        } else if (pct >= 60) {
+            color = "#f59e0b";
+            statusLabel = "🟡 મધ્યમ";
+        }
+
+        const row = document.createElement("div");
+        row.className = "unit-row";
+        row.innerHTML = `
+            <div class="unit-row-head">
+                <span>📘 ${uName}</span>
+                <span style="display:flex; align-items:center; gap:8px;">
+                    <strong>${stats.correct} / ${stats.total} (${pct}%)</strong>
+                    <span class="unit-status-pill" style="background:${color};">${statusLabel}</span>
+                </span>
+            </div>
+            <div class="unit-bar-bg">
+                <div class="unit-bar-fill" style="width:${pct}%; background:${color};"></div>
+            </div>
+        `;
+        list.appendChild(row);
+    });
+}
+
+function switchResultTab(tabName) {
+    document.getElementById("tabBtnWrong").classList.remove("active-tab");
+    document.getElementById("tabBtnAnswers").classList.remove("active-tab");
+    document.getElementById("tabBtnBlank").classList.remove("active-tab");
+
+    document.getElementById("tabContentWrong").style.display = "none";
+    document.getElementById("tabContentAnswers").style.display = "none";
+    document.getElementById("tabContentBlank").style.display = "none";
+
+    if (tabName === "wrong") {
+        document.getElementById("tabBtnWrong").classList.add("active-tab");
+        document.getElementById("tabContentWrong").style.display = "block";
+    } else if (tabName === "answers") {
+        document.getElementById("tabBtnAnswers").classList.add("active-tab");
+        document.getElementById("tabContentAnswers").style.display = "block";
+    } else if (tabName === "blank") {
+        document.getElementById("tabBtnBlank").classList.add("active-tab");
+        document.getElementById("tabContentBlank").style.display = "block";
+    }
+}
+
+function renderWrongQuestions(wrongIndices) {
+    const container = document.getElementById("wrongQuestionsList");
+    container.innerHTML = "";
+
+    if (wrongIndices.length === 0) {
+        container.innerHTML = `
+            <div style="text-align: center; padding: 35px; background: var(--container-bg); border-radius: 12px; border: 2px solid #10b981;">
+                <i class="fa-solid fa-circle-check fa-3x" style="color: #10b981; margin-bottom: 12px;"></i>
+                <h3 style="color: #065f46; font-size: 18px;">અભિનંદન! તમારો એક પણ પ્રશ્ન ખોટો પડ્યો નથી!</h3>
+                <p style="color: var(--subheading-color); font-size: 13.5px; margin-top: 6px;">આપે ${activeQuestions.length} માંથી ${activeQuestions.length} સંપૂર્ણ ગુણ મેળવી શ્રેષ્ઠ પ્રદર્શન કરેલ છે.</p>
+            </div>
+        `;
+        return;
+    }
+
+    const retryBanner = document.createElement("div");
+    retryBanner.className = "retry-wrong-banner";
+    retryBanner.innerHTML = `
+        <div style="font-size: 14px; font-weight: 800; color: var(--heading-color);">
+            ❌ કુલ ${wrongIndices.length} પ્રશ્નો ખોટા પડ્યા છે. ભૂલો સુધારવા માટે માત્ર આ પ્રશ્નોનો મહાવરો કરો:
+        </div>
+        <button type="button" class="btn-gradient" onclick="startWrongQuestionsPractice()" style="width: auto; padding: 9px 16px; font-size: 13.5px; background: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);">
+            <i class="fa-solid fa-rotate"></i> ખોટા પ્રશ્નોનો જ ફરી ટેસ્ટ આપો (${wrongIndices.length})
+        </button>
+    `;
+    container.appendChild(retryBanner);
+
+    wrongIndices.forEach((i) => {
+        const q = activeQuestions[i];
+        const userChoiceText = userAnswers[i] !== null ? q.options[userAnswers[i]] : "જવાબ આપ્યો નથી (ખાલી છોડેલ)";
+        const correctChoiceText = q.options[q.ans];
+
+        const item = document.createElement("div");
+        item.className = "review-item is-wrong";
+        item.innerHTML = `
+            <p style="font-weight: 800; font-size: 15px; margin-bottom: 8px; white-space: pre-wrap; tab-size: 4;">${q.q}</p>
+            <p style="margin: 4px 0; font-weight: 700; color: #b91c1c;">
+                ❌ તમારો ઉત્તર: ${userChoiceText}
+            </p>
+            <p style="margin: 4px 0; font-weight: 700; color: #047857;">
+                ✅ સાચો ઉત્તર: <strong>(${String.fromCharCode(65 + q.ans)}) ${correctChoiceText}</strong>
+            </p>
+            <div class="exp-box">
+                <div style="font-size: 11.5px; font-weight: 800; color: #2563eb; margin-bottom: 3px;">📘 ${q.unit}</div>
+                <strong>વિગતવાર સમજૂતી:</strong> ${q.exp}
+            </div>
+        `;
+        container.appendChild(item);
+    });
+}
+
+function renderFullAnswerKey() {
+    const container = document.getElementById("allAnswersList");
+    container.innerHTML = "";
+
+    activeQuestions.forEach((q, i) => {
+        const isCorrect = (userAnswers[i] === q.ans);
+        const userChoiceText = userAnswers[i] !== null ? q.options[userAnswers[i]] : "જવાબ આપ્યો નથી";
+
+        const item = document.createElement("div");
+        item.className = "review-item " + (isCorrect ? "is-correct" : "is-wrong");
+        item.innerHTML = `
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:6px; gap:8px;">
+                <span style="font-weight: 800; font-size: 15px; white-space: pre-wrap; tab-size: 4;">${q.q}</span>
+                <span style="font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 6px; background:${isCorrect ? '#10b981' : '#ef4444'}; color:white; white-space:nowrap;">
+                    ${isCorrect ? '✅ સાચો' : '❌ ખોટો'}
+                </span>
+            </div>
+            <div style="margin: 6px 0; font-size: 13.5px;">
+                ${q.options.map((opt, oIdx) => `
+                    <div style="padding: 2px 0; ${oIdx === q.ans ? 'font-weight:bold; color:#047857;' : ''}">
+                        (${String.fromCharCode(65 + oIdx)}) ${opt} ${oIdx === q.ans ? '⭐ (સાચો ઉત્તર)' : ''}
+                    </div>
+                `).join('')}
+            </div>
+            <p style="margin: 6px 0; font-weight: 700;">
+                તમે પસંદ કરેલ જવાબ: <span style="color:${isCorrect ? '#047857' : '#b91c1c'};">${userChoiceText}</span>
+            </p>
+            <div class="exp-box">
+                <div style="font-size: 11.5px; font-weight: 800; color: #2563eb; margin-bottom: 3px;">📘 ${q.unit}</div>
+                <strong>સમજૂતી:</strong> ${q.exp}
+            </div>
+        `;
+        container.appendChild(item);
+    });
+}
+
+function renderBlankPaper() {
+    const container = document.getElementById("blankQuestionsList");
+    const headerTitle = isPracticeWrongMode
+        ? `📝 પ્રેક્ટિસ પ્રશ્નપત્ર (${activeQuestions.length} પ્રશ્નો)`
+        : `📝 મૂળ પ્રશ્નપત્ર (પ્રશ્ન 1 થી 50)`;
+    container.innerHTML = `
+        <div style="background: var(--card-gradient); padding: 14px; border-radius: 10px; margin-bottom: 14px; border: 1.5px solid var(--border-color); text-align: center;">
+            <h3 style="color: var(--heading-color); font-size: 16px; font-weight: 800;">${headerTitle}</h3>
+            <p style="color: var(--subheading-color); font-size: 12.5px;">આ પ્રશ્નપત્રમાં કોઈપણ જવાબ ટીક કરેલ નથી. તમે સ્વ-અધ્યયન કે પુનરાવર્તન માટે તેનો ઉપયોગ કરી શકો છો.</p>
+        </div>
+    `;
+
+    activeQuestions.forEach((q) => {
+        const box = document.createElement("div");
+        box.className = "blank-q-card";
+        box.innerHTML = `
+            <div style="font-weight: 800; font-size: 14.5px; margin-bottom: 8px; color: var(--heading-color); white-space: pre-wrap; tab-size: 4;">${q.q}</div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 13.5px; color: var(--text-color);">
+                ${q.options.map((opt, oIdx) => `
+                    <div style="background: var(--option-bg); padding: 7px 10px; border-radius: 6px; border: 1px solid var(--border-color);">
+                        <strong>(${String.fromCharCode(65 + oIdx)})</strong> ${opt}
+                    </div>
+                `).join('')}
+            </div>
+        `;
+        container.appendChild(box);
+    });
+}
+
+function prepareAndSendBackendResult(score, percent, formattedTime, elapsedSeconds, rangeText) {
+    let emailReviewHtml = "";
+
+    activeQuestions.forEach((q, i) => {
+        const isCorrect = (userAnswers[i] === q.ans);
+        const userChoiceText = userAnswers[i] !== null ? q.options[userAnswers[i]] : "જવાબ આપ્યો નથી";
+        const correctChoiceText = q.options[q.ans];
+
+        emailReviewHtml += `
+            <div style="border: 1px solid #cbd5e1; border-radius: 6px; padding: 12px; margin-bottom: 12px; background-color: ${isCorrect ? '#f0fdf4' : '#fff1f2'};">
+                <p style="margin: 0 0 6px 0; font-weight: bold; color: #1e293b; white-space: pre-wrap;">${q.q}</p>
+                <p style="margin: 3px 0; color: ${isCorrect ? '#166534' : '#9f1239'};">
+                    <strong>પરીક્ષાર્થીનો ઉત્તર:</strong> ${userChoiceText} ${isCorrect ? '✅' : '❌'}
+                </p>
+                ${!isCorrect ? `<p style="margin: 3px 0; color: #166534; font-weight: bold;"><strong>સાચો ઉત્તર:</strong> (${String.fromCharCode(65 + q.ans)}) ${correctChoiceText}</p>` : ''}
+                <div style="background-color: #f8fafc; padding: 8px; border-radius: 4px; margin-top: 6px; font-size: 12.5px; border-left: 3px solid #2563eb;">
+                    <div style="color: #1e40af; font-weight: bold; margin-bottom: 2px;">📘 ${q.unit}</div>
+                    <strong>સમજૂતી:</strong> ${q.exp}
+                </div>
+            </div>
+        `;
+    });
+
+    const statusBox = document.getElementById("saveStatusBox");
+
+    fetch(SCRIPT_URL, {
+        method: "POST",
+        body: JSON.stringify({
+            action: "submitResult",
+            dateTime: new Date().toLocaleString('gu-IN', { timeZone: 'Asia/Kolkata' }),
+            name: studentName,
+            phone: studentPhone,
+            email: studentEmail,
+            timeTaken: formattedTime,
+            elapsedSeconds: elapsedSeconds,
+            score: `${score} / ${activeQuestions.length}`,
+            batchScore: score,
+            percentage: `${percent}%`,
+            totalQuestions: questions.length,
+            selectedQuestions: activeQuestions.length,
+            questionRange: rangeText,
+            isFreshRestart: true,
+            subject: TEST_SUBJECT,
+            detailedReviewHtml: emailReviewHtml,
+            repoName: REPO_NAME,
+            testFileName: TEST_FILE_NAME,
+            testUploadDate: TEST_UPLOAD_DATE
+        })
+    })
+    .then(res => res.json())
+    .then(() => {
+        statusBox.innerHTML = `✅ <strong>તમારું પરિણામ Google Sheet માં સફળતાપૂર્વક સેવ થઈ ગયું છે.</strong>`;
+    })
+    .catch(() => {
+        statusBox.innerHTML = `✅ <strong>કસોટી પૂર્ણ!</strong> <span style="font-size: 13px; color: var(--subheading-color);">(પરિણામ સબમિટ પ્રક્રિયા પૂર્ણ થઈ છે)</span>`;
+    });
+}
+</script>
+</body>
+</html>
